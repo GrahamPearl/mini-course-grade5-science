@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Living Biome &amp; Germination X-Ray — CAPS Grade 3–4</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%2316a34a'/><path d='M16 24V10M16 14c-4-4-8-2-8 2 4 1 6 0 8-2zm0 0c4-4 8-2 8 2-4 1-6 0-8-2z' fill='%23dcfce7'/></svg>" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.min.js"
+      }
+    }
+  </script>
+  <script type="module">
+    import * as THREE from "three";
+    window.THREE = THREE;
+    window.dispatchEvent(new Event("three-ready"));
+  </script>
+</head>
+<body>
+  <canvas id="scene-canvas"></canvas>
+
+  <header class="hud-header">
+    <div class="badge">CAPS Life &amp; Living • Grade 3–4</div>
+    <h1>Living Biome &amp; Germination X-Ray</h1>
+    <p>Interactive 3D Soil Cutaway &amp; Plant Life Processes Lab</p>
+  </header>
+
+  <aside class="hud-panel">
+    <div class="panel-section">
+      <h2>Growth &amp; Environment</h2>
+      <div class="control">
+        <label for="day-slider">Growth Timeline <span id="day-val">Day 10</span></label>
+        <input id="day-slider" type="range" min="0" max="28" value="10" />
+      </div>
+      <div class="control">
+        <label for="water-slider">Watering / Moisture <span id="water-val">60%</span></label>
+        <input id="water-slider" type="range" min="0" max="100" value="60" />
+      </div>
+      <div class="control">
+        <label for="sun-slider">Sunlight Intensity <span id="sun-val">75%</span></label>
+        <input id="sun-slider" type="range" min="10" max="100" value="75" />
+      </div>
+      <div class="control">
+        <label for="soil-select">Soil Preset</label>
+        <select id="soil-select">
+          <option value="loam" selected>Loam Soil (Balanced)</option>
+          <option value="sandy">Sandy Soil (Fast Drain)</option>
+          <option value="clay">Clay Soil (Dense / Holds Water)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="panel-section">
+      <h2>X-Ray &amp; Inspection Layers</h2>
+      <div class="toggle-row">
+        <button id="toggle-xray" class="chip active">Soil X-Ray</button>
+        <button id="toggle-flow" class="chip active">Water Uptake</button>
+        <button id="toggle-life" class="chip">7 Life Processes</button>
+        <button id="toggle-play" class="chip">▶ Auto-Grow</button>
+      </div>
+    </div>
+
+    <div class="panel-section">
+      <h2>Focus Planter</h2>
+      <div class="stage-grid">
+        <button data-focus="all" class="active">All 3 Biomes</button>
+        <button data-focus="maize">Maize (Crop)</button>
+        <button data-focus="protea">Protea (Fynbos)</button>
+        <button data-focus="succulent">Aloe (Karoo)</button>
+      </div>
+    </div>
+
+    <div class="inquiry-card">
+      <div class="inquiry-tag" id="inquiry-tag">Predict • Observe • Explain</div>
+      <p id="inquiry-text">Slide the Growth Timeline to watch roots anchor first, then stems and leaves reach toward the light. Switch to Clay or Sandy soil to compare drainage.</p>
+    </div>
+  </aside>
+
+  <footer class="hud-telemetry">
+    <div><span>Stage</span><strong id="t-stage">Seedling</strong></div>
+    <div><span>Root Health</span><strong id="t-root">Strong</strong></div>
+    <div><span>Transpiration</span><strong id="t-trans">Steady</strong></div>
+    <div><span>Pollinators</span><strong id="t-poll">Active</strong></div>
+  </footer>
+
+  <script src="assets/biome-data.js"></script>
+  <script src="js/textures.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
