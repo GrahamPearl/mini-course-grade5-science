@@ -33,7 +33,7 @@
 
   <main class="viewport" id="viewport">
     <div class="stage" id="stage">
-      <img src="./assets/plant-scene.jpg"
+      <img src="assets/plant-scene.jpg"
         alt="Photorealistic cross-section of Maize, King Protea with honeybee, and Karoo Aloe plants in layered soil"
         id="scene-img" draggable="false" />
       <div class="hotspots" id="hotspots"></div>
@@ -49,9 +49,30 @@
       <strong>Life Process:</strong> All 7 Life Processes • <strong>Zoom:</strong> <span id="zoom-readout">100%</span>
     </div>
     <div class="process-pills" id="process-pills"></div>
+    <button id="btn-linked-drawer" class="btn linked-btn" hidden>Explore Linked Science (4 Topics)</button>
   </aside>
 
+  <section class="linked-drawer" id="linked-drawer" hidden aria-label="Linked Science Explorations">
+    <div class="drawer-head">
+      <div>
+        <div class="inspector-tag" id="drawer-band">Hotspot #1 • Linked Content</div>
+        <h2 id="drawer-title">Seed &amp; Embryo Activation</h2>
+      </div>
+      <div class="drawer-actions">
+        <button id="btn-expand-all" class="btn small">Expand All</button>
+        <button id="btn-collapse-all" class="btn small">Collapse All</button>
+        <button id="btn-close-drawer" class="btn icon" title="Close">×</button>
+      </div>
+    </div>
+    <div class="drawer-controls">
+      <input type="search" id="linked-search" class="drawer-search" placeholder="Filter topics or Grade 3–4 words..." />
+      <div class="drawer-stats" id="drawer-stats">4 modules • 24 glossary terms</div>
+    </div>
+    <div id="linked-cards" class="linked-cards"></div>
+  </section>
+
   <script src="js/hotspots.js"></script>
+  <script src="assets/seed-linked-content.js"></script>
   <script src="js/app.js"></script>
 </body>
 

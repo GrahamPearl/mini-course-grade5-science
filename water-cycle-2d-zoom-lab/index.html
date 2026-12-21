@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Water Cycles in Southern Africa — Interactive Explorer (CAPS Gr. 5)</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    /* Root map page overrides for clickable circular study zones and preview drawer */
+    .region-circle {
+      position: absolute;
+      left: var(--x);
+      top: var(--y);
+      width: calc(var(--r) * 2);
+      aspect-ratio: 1 / 1;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      border: 2.5px solid rgba(255, 255, 255, 0.9);
+      background: rgba(15, 107, 120, 0.14);
+      cursor: pointer;
+      padding: 0;
+      z-index: 10;
+      box-shadow: 0 0 0 2px rgba(10, 76, 86, 0.35), 0 6px 20px rgba(0, 0, 0, 0.28);
+      transition: background 180ms var(--ease), border-color 180ms var(--ease), box-shadow 180ms var(--ease);
+    }
+
+    .region-circle::after {
+      content: "";
+      position: absolute;
+      inset: -7px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.55);
+      opacity: 0.7;
+      pointer-events: none;
+      animation: circlePulse 2.6s infinite;
+    }
+
+    .region-circle:hover,
+    .region-circle:focus-visible,
+    .region-circle[aria-pressed="true"] {
+      background: rgba(15, 107, 120, 0.3);
+      border-color: #ffffff;
+      box-shadow: 0 0 0 4px rgba(15, 107, 120, 0.55), 0 8px 24px rgba(0, 0, 0, 0.38);
+      outline: none;
+    }
+
+    .region-circle-tag {
+      position: absolute;
+      left: 50%;
+      bottom: -0.65rem;
+      transform: translateX(-50%) scale(calc(1 / var(--zoom, 1)));
+      transform-origin: center top;
+      background: var(--accent-strong);
+      color: #ffffff;
+      font: 700 0.74rem/1 var(--font-sans);
+      padding: 0.28rem 0.6rem;
+      border-radius: 999px;
+      border: 1.5px solid #ffffff;
+      white-space: nowrap;
+      pointer-events: none;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+    }
+
+    @keyframes circlePulse {
+      0% { transform: scale(0.96); opacity: 0.75; }
+      70% { transform: scale(1.12); opacity: 0; }
+      100% { transform: scale(1.12); opacity: 0; }
+    }
+
+    .stage-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.85rem;
+    }
+
+    .stage-status {
+      font-size: 0.92rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .inspector-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      color: var(--ink);
+    }
+
+    .inspector-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.75rem;
+    }
+
+    .inspector-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+      background: var(--accent-strong);
+      padding: 0.24rem 0.55rem;
+      border-radius: 999px;
+      margin-bottom: 0.35rem;
+    }
+
+    .inspector-title {
+      margin: 0;
+      font-size: 1.25rem;
+      line-height: 1.25;
+    }
+
+    .inspector-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem;
+    }
+
+    .inspector-box h3 {
+      margin: 0 0 0.35rem;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent-strong);
+    }
+
+    .inspector-box p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .feature-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.35rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .feature-chips li {
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.25rem 0.65rem;
+    }
+
+    .inspector-actions {
+      display: flex;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+    }
+
+    .region-grid {
+      margin-top: 1.5rem;
+    }
+
+    .region-card-actions {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      margin-top: 0.75rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .region-circle::after { animation: none; }
+      .region-circle { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand" href="./index.html">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <path d="M12 2.5C12 2.5 5 10.6 5 15.2C5 19.1 8.1 22 12 22C15.9 22 19 19.1 19 15.2C19 10.6 12 2.5 12 2.5Z" fill="#0f6b78" />
+          <path d="M9.5 15.5C9.5 17.1 10.6 18.3 12.2 18.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span id="siteBrandTitle">Water Cycles in Southern Africa</span>
+      </a>
+      <div class="nav-right">
+        <div id="regionNavBar" class="region-bar" aria-label="Region switcher"></div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-head">
+      <h1 id="pageTitle">Water Cycles in Southern Africa</h1>
+      <p id="pageSubtitle">Click any circular study zone on the map—or use the region navigation bar—to zoom in and explore each basin.</p>
+    </header>
+
+    <div class="stage-toolbar">
+      <span id="stageStatus" class="stage-status" role="status" aria-live="polite">Overview (1.0x) — Select a region circle</span>
+      <button id="resetZoomBtn" class="btn" type="button" disabled>Reset Map</button>
+    </div>
+
+    <section class="explorer-shell" aria-label="Southern Africa Water Cycle Map">
+      <div class="map-viewport" id="mapViewport">
+        <div class="map-canvas" id="mapCanvas" style="--zoom: 1; --origin: 50% 50%;">
+          <img
+            id="southernAfricaMapImg"
+            src="./images/southern-africa-water-cycles.jpg"
+            alt="Photorealistic relief map of Southern Africa with circular highlights for KwaZulu-Natal, Western and Eastern Cape, Highveld and Vaal, Orange-Senqu Basin, and Okavango Delta"
+          />
+          <div id="regionCircleLayer"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="region-grid" aria-label="All study regions">
+      <div id="regionCards" class="grid-cards"></div>
+    </section>
+  </main>
+
+  <aside
+    id="inspectorDrawer"
+    class="inspector"
+    aria-label="Selected region details"
+    aria-hidden="true"
+  >
+    <div id="inspectorContent" class="inspector-card"></div>
+  </aside>
+
+  <script src="./data.js"></script>
+  <script>
+    (function () {
+      const data = window.SOUTHERN_AFRICA_MAP_DATA;
+      if (!data || !Array.isArray(data.regions)) return;
+
+      const meta = data.meta || {};
+      const siteTitle = meta.siteTitle || "Water Cycles in Southern Africa";
+
+      document.title = `${siteTitle} — Interactive Explorer (${meta.grade || "Grade 5"})`;
+      document.getElementById("siteBrandTitle").textContent = siteTitle;
+      document.getElementById("pageTitle").textContent = siteTitle;
+
+      const mapImg = document.getElementById("southernAfricaMapImg");
+      if (meta.mapImageSrc) {
+        mapImg.src = meta.mapImageSrc;
+      }
+
+      const mapCanvas = document.getElementById("mapCanvas");
+      const circleLayer = document.getElementById("regionCircleLayer");
+      const navBar = document.getElementById("regionNavBar");
+      const regionCards = document.getElementById("regionCards");
+      const drawer = document.getElementById("inspectorDrawer");
+      const inspectorContent = document.getElementById("inspectorContent");
+      const resetZoomBtn = document.getElementById("resetZoomBtn");
+      const stageStatus = document.getElementById("stageStatus");
+
+      let activeRegionId = null;
+
+      function resetMap() {
+        activeRegionId = null;
+        mapCanvas.style.setProperty("--zoom", String(meta.defaultZoom || 1));
+        mapCanvas.style.setProperty("--origin", meta.defaultOrigin || "50% 50%");
+
+        drawer.classList.remove("is-open");
+        drawer.setAttribute("aria-hidden", "true");
+        resetZoomBtn.disabled = true;
+        stageStatus.textContent = "Overview (1.0x) — Select a region circle";
+
+        circleLayer.querySelectorAll(".region-circle").forEach((btn) => {
+          btn.setAttribute("aria-pressed", "false");
+        });
+
+        navBar.querySelectorAll(".region-pill").forEach((pill) => {
+          pill.removeAttribute("aria-current");
+        });
+      }
+
+      function focusRegion(region) {
+        activeRegionId = region.id;
+        const zoom = region.zoomScale || 2.0;
+        const origin = region.origin || `${region.circle.x}% ${region.circle.y}%`;
+
+        mapCanvas.style.setProperty("--zoom", String(zoom));
+        mapCanvas.style.setProperty("--origin", origin);
+
+        circleLayer.querySelectorAll(".region-circle").forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn.dataset.regionId === region.id));
+        });
+
+        navBar.querySelectorAll(".region-pill").forEach((pill) => {
+          if (pill.dataset.regionId === region.id) {
+            pill.setAttribute("aria-current", "true");
+          } else {
+            pill.removeAttribute("aria-current");
+          }
+        });
+
+        const featuresHtml = Array.isArray(region.keyFeatures) && region.keyFeatures.length
+          ? `<ul class="feature-chips">${region.keyFeatures.map((feat) => `<li>${feat}</li>`).join("")}</ul>`
+          : "";
+
+        inspectorContent.innerHTML = `
+          <div class="inspector-header">
+            <div>
+              <span class="inspector-badge">${region.shortLabel} Study Zone</span>
+              <h2 class="inspector-title">${region.name}</h2>
+            </div>
+            <button type="button" class="btn" id="drawerCloseBtn" aria-label="Reset map and close">Reset Map</button>
+          </div>
+          <div class="inspector-box">
+            <h3>Water Cycle Focus</h3>
+            <p>${region.summary}</p>
+          </div>
+          <div class="inspector-box">
+            <h3>Key Landmarks &amp; Features</h3>
+            ${featuresHtml}
+          </div>
+          <div class="inspector-actions">
+            <a class="btn btn-primary" href="${region.href}">Open Region Explorer</a>
+            <a class="btn" href="${region.theoryHref}">Theory</a>
+            <a class="btn" href="${region.glossaryHref}">Glossary</a>
+          </div>
+        `;
+
+        drawer.classList.add("is-open");
+        drawer.setAttribute("aria-hidden", "false");
+        resetZoomBtn.disabled = false;
+        stageStatus.textContent = `Focused: ${region.name} (${zoom.toFixed(1)}x)`;
+
+        document.getElementById("drawerCloseBtn").addEventListener("click", resetMap);
+      }
+
+      data.regions.forEach((region) => {
+        // 1. Clickable circular hotspot on the map
+        const circleBtn = document.createElement("button");
+        circleBtn.type = "button";
+        circleBtn.className = "region-circle";
+        circleBtn.dataset.regionId = region.id;
+        circleBtn.setAttribute("aria-label", `Zoom to ${region.name}`);
+        circleBtn.setAttribute("aria-pressed", "false");
+        circleBtn.style.setProperty("--x", `${region.circle.x}%`);
+        circleBtn.style.setProperty("--y", `${region.circle.y}%`);
+        circleBtn.style.setProperty("--r", `${region.circle.radius}%`);
+
+        const tag = document.createElement("span");
+        tag.className = "region-circle-tag";
+        tag.textContent = region.shortLabel;
+        circleBtn.appendChild(tag);
+
+        circleBtn.addEventListener("click", () => {
+          if (activeRegionId === region.id) {
+            resetMap();
+          } else {
+            focusRegion(region);
+          }
+        });
+        circleLayer.appendChild(circleBtn);
+
+        // 2. Top nav region switcher link (supports direct navigation & keyboard access)
+        const pill = document.createElement("a");
+        pill.className = "region-pill";
+        pill.href = region.href;
+        pill.dataset.regionId = region.id;
+        pill.textContent = region.shortLabel;
+        navBar.appendChild(pill);
+
+        // 3. Summary card below the map for quick offline browsing
+        const card = document.createElement("article");
+        card.className = "card";
+        card.innerHTML = `
+          <h2>${region.name}</h2>
+          <p class="muted">${region.summary}</p>
+          <div class="region-card-actions">
+            <button type="button" class="btn btn-primary" data-zoom-region="${region.id}">Zoom on Map</button>
+            <a class="btn" href="${region.href}">Open Explorer</a>
+          </div>
+        `;
+        card.querySelector(`[data-zoom-region="${region.id}"]`).addEventListener("click", () => {
+          focusRegion(region);
+          document.getElementById("mapViewport").scrollIntoView({ behavior: "smooth", block: "center" });
+        });
+        regionCards.appendChild(card);
+      });
+
+      resetZoomBtn.addEventListener("click", resetMap);
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && activeRegionId !== null) {
+          resetMap();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

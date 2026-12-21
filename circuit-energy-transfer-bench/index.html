@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Circuit &amp; Energy Transfer Bench — CAPS Grade 3–4</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23eab308'/><path d='M18 4L8 18h7l-1 10 10-14h-7z' fill='%230f172a'/></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="badge">CAPS Energy &amp; Change • Systems &amp; Control</span>
+      <h1>Circuit &amp; Energy Transfer Bench</h1>
+    </div>
+    <div class="mission-tabs">
+      <button class="tab active" data-mission="bulb">1. Light the Bulb</button>
+      <button class="tab" data-mission="buzzer">2. Sound the Buzzer</button>
+      <button class="tab" data-mission="conductors">3. Conductors &amp; Insulators</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <!-- Left: Interactive 2D Workbench -->
+    <section class="bench-area">
+      <div class="mission-banner" id="mission-banner">
+        <strong>Mission 1: Light the Bulb</strong> — Click any two brass terminals to connect an alligator jumper wire, then flip the <em>Knife Switch</em> closed!
+      </div>
+
+      <div class="bench-canvas-wrap">
+        <svg id="bench-svg" viewBox="0 0 1000 560" width="100%" height="100%">
+          <defs>
+            <linearGradient id="woodDesk" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#8b5a2b"/>
+              <stop offset="50%" stop-color="#7c4d25"/>
+              <stop offset="100%" stop-color="#5c381a"/>
+            </linearGradient>
+            <radialGradient id="bulbGlow" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0%" stop-color="#fef08a" stop-opacity="0.95"/>
+              <stop offset="45%" stop-color="#facc15" stop-opacity="0.5"/>
+              <stop offset="100%" stop-color="#facc15" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="drop" x="-10%" y="-10%" width="120%" height="120%">
+              <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.4"/>
+            </filter>
+          </defs>
+
+          <!-- Realistic Wooden Classroom Workbench -->
+          <rect width="1000" height="560" rx="14" fill="url(#woodDesk)"/>
+          <g stroke="#4a2c12" stroke-opacity="0.25" stroke-width="2">
+            <line x1="0" y1="90" x2="1000" y2="90"/>
+            <line x1="0" y1="190" x2="1000" y2="190"/>
+            <line x1="0" y1="290" x2="1000" y2="290"/>
+            <line x1="0" y1="390" x2="1000" y2="390"/>
+            <line x1="0" y1="490" x2="1000" y2="490"/>
+          </g>
+
+          <!-- 1.5V D-Cell Battery Pack (3V total) -->
+          <g transform="translate(80, 175)" filter="url(#drop)">
+            <rect x="0" y="0" width="210" height="110" rx="12" fill="#1e293b" stroke="#475569" stroke-width="3"/>
+            <rect x="18" y="18" width="160" height="74" rx="8" fill="#eab308"/>
+            <rect x="18" y="18" width="55" height="74" rx="8" fill="#0f172a"/>
+            <text x="115" y="52" fill="#0f172a" font-size="20" font-weight="800" text-anchor="middle">1.5V × 2</text>
+            <text x="115" y="74" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle">ENERGY SOURCE</text>
+            <text x="36" y="62" fill="#f8fafc" font-size="24" font-weight="800" text-anchor="middle">−</text>
+            <text x="158" y="62" fill="#dc2626" font-size="22" font-weight="800" text-anchor="middle">+</text>
+          </g>
+
+          <!-- Knife Switch (Interactive) -->
+          <g id="switch-obj" transform="translate(385, 360)" filter="url(#drop)" style="cursor:pointer;">
+            <rect x="0" y="0" width="170" height="90" rx="10" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+            <text x="85" y="76" fill="#e2e8f0" font-size="13" font-weight="700" text-anchor="middle">KNIFE SWITCH (Click)</text>
+            <line id="switch-blade" x1="30" y1="36" x2="128" y2="6" stroke="#f59e0b" stroke-width="8" stroke-linecap="round"/>
+            <circle id="switch-handle" cx="128" cy="6" r="10" fill="#dc2626"/>
+          </g>
+
+          <!-- Bulb Socket -->
+          <g transform="translate(650, 95)" filter="url(#drop)">
+            <circle id="bulb-glow" cx="85" cy="45" r="78" fill="url(#bulbGlow)" opacity="0"/>
+            <rect x="10" y="90" width="150" height="75" rx="10" fill="#e2e8f0" stroke="#64748b" stroke-width="3"/>
+            <circle cx="85" cy="48" r="36" fill="#f1f5f9" fill-opacity="0.75" stroke="#94a3b8" stroke-width="3"/>
+            <path d="M72 78 L72 52 Q85 36 98 52 L98 78" fill="none" stroke="#475569" stroke-width="3" id="bulb-filament"/>
+            <text x="85" y="148" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle">LIGHT BULB</text>
+          </g>
+
+          <!-- Buzzer -->
+          <g transform="translate(650, 320)" filter="url(#drop)">
+            <rect x="10" y="0" width="150" height="105" rx="12" fill="#0f172a" stroke="#64748b" stroke-width="3"/>
+            <circle cx="85" cy="45" r="30" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+            <circle cx="85" cy="45" r="10" fill="#ef4444" id="buzzer-core"/>
+            <text x="85" y="92" fill="#f8fafc" font-size="13" font-weight="700" text-anchor="middle">BUZZER (Sound)</text>
+          </g>
+
+          <!-- Material Test Gap (Mission 3) -->
+          <g id="test-slot" transform="translate(385, 115)" filter="url(#drop)">
+            <rect x="0" y="0" width="170" height="80" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4"/>
+            <text x="85" y="24" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">TEST GAP</text>
+            <text id="placed-material-label" x="85" y="52" fill="#fef08a" font-size="15" font-weight="800" text-anchor="middle">Empty</text>
+          </g>
+
+          <!-- Active Wires Layer -->
+          <g id="wires-layer"></g>
+
+          <!-- Interactive Brass Terminals -->
+          <g id="terminals-layer"></g>
+        </svg>
+      </div>
+
+      <div class="bench-controls">
+        <button id="btn-auto-wire" class="btn primary">Auto-Wire Hint</button>
+        <button id="btn-clear-wires" class="btn">Clear All Wires</button>
+        <div class="status-pill" id="circuit-status">Circuit: <strong>Open</strong></div>
+        <div class="status-pill" id="energy-readout">Output: <strong>None</strong></div>
+      </div>
+
+      <!-- Material Tray for Mission 3 -->
+      <div class="material-tray" id="material-tray">
+        <span class="tray-title">Test Materials (Click to place in Test Gap):</span>
+        <button class="mat-btn" data-mat="iron">🔩 Iron Nail</button>
+        <button class="mat-btn" data-mat="copper">🪙 Copper Coin</button>
+        <button class="mat-btn" data-mat="foil">✨ Aluminium Foil</button>
+        <button class="mat-btn" data-mat="wood">🪵 Wood Stick</button>
+        <button class="mat-btn" data-mat="plastic">🥤 Plastic Straw</button>
+        <button class="mat-btn" data-mat="rubber">🧽 Rubber Eraser</button>
+      </div>
+    </section>
+
+    <!-- Right: Grade 3-4 CAPS Glossary -->
+    <aside class="glossary-panel">
+      <h2>Science Dictionary (Gr 3–4)</h2>
+      <p class="glossary-sub">Bilingual English / Afrikaans terms</p>
+      <input type="text" id="glossary-search" placeholder="Search a word (e.g. circuit)..." />
+      <div class="glossary-list" id="glossary-list"></div>
+    </aside>
+  </main>
+
+  <script src="js/glossary.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

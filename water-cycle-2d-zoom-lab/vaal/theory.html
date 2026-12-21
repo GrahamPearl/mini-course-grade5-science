@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theory: The Water Cycle — Highveld &amp; Vaal Catchment (CAPS Gr. 5)</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .theory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .theory-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      scroll-margin-top: 84px;
+    }
+
+    .stage-pill {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+      background: var(--accent-strong);
+      padding: 0.22rem 0.55rem;
+      border-radius: 999px;
+    }
+
+    .theory-card h2 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+
+    .theory-card p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .theory-list {
+      margin: 0;
+      padding-left: 1.2rem;
+      font-size: 0.92rem;
+    }
+
+    .callout-box {
+      background: var(--surface-alt);
+      border-left: 4px solid var(--accent-strong);
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.9rem;
+    }
+
+    .callout-box strong {
+      color: var(--accent-strong);
+    }
+
+    .cycle-steps {
+      margin-top: 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem;
+    }
+
+    .cycle-steps h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    .step-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+
+    .step-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem;
+    }
+
+    .step-item strong {
+      display: block;
+      color: var(--accent-strong);
+      margin-bottom: 0.25rem;
+    }
+
+    .page-actions {
+      display: flex;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+      margin: 1rem 0 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand" href="./index.html">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <path d="M12 2.5C12 2.5 5 10.6 5 15.2C5 19.1 8.1 22 12 22C15.9 22 19 19.1 19 15.2C19 10.6 12 2.5 12 2.5Z" fill="#0f6b78" />
+          <path d="M9.5 15.5C9.5 17.1 10.6 18.3 12.2 18.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span>Vaal Water Cycle (CAPS Gr. 5)</span>
+      </a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="./index.html">Home / Explore</a></li>
+          <li><a href="./theory.html" aria-current="page">Theory</a></li>
+          <li><a href="./glossary.html">Glossary</a></li>
+        </ul>
+        <div class="region-bar" aria-label="Region switcher">
+          <a class="region-pill" href="../index.html">Map</a>
+          <a class="region-pill" href="../kzn/index.html">KZN</a>
+          <a class="region-pill" href="../cape/index.html">Cape</a>
+          <a class="region-pill" href="./index.html" aria-current="true">Vaal</a>
+          <a class="region-pill" href="../orange/index.html">Orange</a>
+          <a class="region-pill" href="../okavango/index.html">Okavango</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-head">
+      <h1>Theory: Inland Convection, Summer Storms &amp; the Vaal Dam</h1>
+      <p>How strong afternoon sunshine creates Highveld thunderstorms, localized rain curtains, and vital water storage for Gauteng.</p>
+      <div class="page-actions">
+        <a class="btn btn-primary" href="./index.html">&larr; Back to Vaal Explorer</a>
+        <a class="btn" href="./glossary.html">Open Vaal Glossary</a>
+        <a class="btn" href="../index.html">Southern Africa Map</a>
+      </div>
+    </header>
+
+    <section id="theoryCards" class="theory-grid" aria-label="Core water cycle stages on the Highveld"></section>
+
+    <section class="cycle-steps" aria-label="Afternoon Highveld thunderstorm timeline">
+      <h2>How a Highveld Summer Storm Forms (Hour by Hour)</h2>
+      <p class="muted">Because the Highveld sits high inland far from the sea, daily heating drives fast-growing convective clouds.</p>
+      <div class="step-row">
+        <div class="step-item">
+          <strong>1. Morning Heat</strong>
+          Bright sunlight warms open grasslands, tarred roads, and wide stretches of the Vaal Dam, starting steady evaporation.
+        </div>
+        <div class="step-item">
+          <strong>2. Midday Uplift</strong>
+          Warm, moist air becomes lighter than surrounding air and rises steeply in upward currents called <em>convection</em>.
+        </div>
+        <div class="step-item">
+          <strong>3. Afternoon Condensation</strong>
+          High up where the air is cold, vapour condenses into tall cumulus clouds with bright tops and dark, heavy bases.
+        </div>
+        <div class="step-item">
+          <strong>4. Evening Downpour</strong>
+          Rain curtains (and sometimes hail) fall quickly onto rocky ridges, rushing downhill as surface runoff toward the Vaal River.
+        </div>
+      </div>
+    </section>
+
+    <section class="cycle-steps" aria-label="Water supply and catchment care">
+      <h2>Spotlight: Shallow Reservoirs &amp; Water Transfers</h2>
+      <p>The Vaal Dam is wide and relatively shallow across flat Highveld terrain. That gives it a large surface area exposed to sun and wind, so <strong>evaporation loss</strong> is high during hot, dry spells. To keep Gauteng towns, factories, and farms supplied, engineers also transfer extra water into the Vaal system from the Tugela (KZN) and Lesotho Highlands (<a href="../orange/theory.html">Orange–Senqu Basin</a>).</p>
+      <div class="callout-box" style="margin-top:0.75rem;">
+        <strong>Compare Regions:</strong> Unlike <a href="../okavango/theory.html">Okavango Delta</a> wetlands that spread out naturally, the Vaal relies on engineered dam walls and spillways to control river flow year-round.
+      </div>
+    </section>
+  </main>
+
+  <script src="./data.js"></script>
+  <script>
+    (function () {
+      const data = window.VAAL_WATER_CYCLE_DATA;
+      const container = document.getElementById("theoryCards");
+      if (!data || !Array.isArray(data.theory)) return;
+
+      data.theory.forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "theory-card";
+        card.id = item.id;
+        const points = Array.isArray(item.keyPoints)
+          ? `<ul class="theory-list">${item.keyPoints.map((p) => `<li>${p}</li>`).join("")}</ul>`
+          : "";
+        card.innerHTML = `
+          <span class="stage-pill">${item.id}</span>
+          <h2>${item.title}</h2>
+          <p>${item.summary}</p>
+          ${points}
+          ${item.kznExample ? `<div class="callout-box"><strong>Regional Link:</strong> ${item.kznExample}</div>` : ""}
+        `;
+        container.appendChild(card);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -5,6 +5,7 @@ window.PlantHotspots = [
     tag: "Maize • Germination",
     title: "Seed & Embryo Activation",
     process: "Growth & Sensitivity",
+    linkedModuleKey: "seed",
     desc: "When soil moisture and warmth reach the maize seed, the seed coat softens. The tiny root pushes downward (sensing gravity) while the shoot grows upward toward light."
   },
   {

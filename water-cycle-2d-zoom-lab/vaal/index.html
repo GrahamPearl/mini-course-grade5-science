@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore The Water Cycle — Highveld &amp; Vaal Catchment (CAPS Gr. 5)</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    /* Page-local overrides for high-contrast inspector card and reset toolbar */
+    .stage-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.85rem;
+    }
+
+    .stage-status {
+      font-size: 0.92rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .inspector-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      color: var(--ink);
+    }
+
+    .inspector-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.75rem;
+    }
+
+    .inspector-stage {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+      background: var(--accent-strong);
+      padding: 0.25rem 0.55rem;
+      border-radius: 999px;
+      margin-bottom: 0.35rem;
+    }
+
+    .inspector-title {
+      margin: 0;
+      font-size: 1.2rem;
+      line-height: 1.25;
+    }
+
+    .inspector-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem;
+    }
+
+    .inspector-box h3 {
+      margin: 0 0 0.3rem;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent-strong);
+    }
+
+    .inspector-box p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .inspector-list {
+      margin: 0.35rem 0 0;
+      padding-left: 1.15rem;
+      font-size: 0.92rem;
+    }
+
+    .inspector-actions {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-top: 0.25rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand" href="./index.html">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <path d="M12 2.5C12 2.5 5 10.6 5 15.2C5 19.1 8.1 22 12 22C15.9 22 19 19.1 19 15.2C19 10.6 12 2.5 12 2.5Z" fill="#0f6b78" />
+          <path d="M9.5 15.5C9.5 17.1 10.6 18.3 12.2 18.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span>Vaal Water Cycle (CAPS Gr. 5)</span>
+      </a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="./index.html" aria-current="page">Home / Explore</a></li>
+          <li><a href="./theory.html">Theory</a></li>
+          <li><a href="./glossary.html">Glossary</a></li>
+        </ul>
+        <div class="region-bar" aria-label="Region switcher">
+          <a class="region-pill" href="../kzn/index.html">KZN</a>
+          <a class="region-pill" href="../cape/index.html">Cape</a>
+          <a class="region-pill" href="./index.html" aria-current="true">Vaal</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-head">
+      <h1>Interactive Water Cycle Explorer — Highveld &amp; Vaal Catchment</h1>
+      <p>Click any of the 5 Gauteng / Vaal landscape pins to zoom in on convective summer clouds, localized rain curtains, escarpment runoff, and Vaal Dam storage.</p>
+    </header>
+
+    <div class="stage-toolbar">
+      <span id="stageStatus" class="stage-status" role="status" aria-live="polite">Overview (1.0x) — Select a hotspot pin</span>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+        <a class="btn" href="../kzn/index.html">Compare with KZN</a>
+        <a class="btn" href="../cape/index.html">Compare with Cape</a>
+        <button id="resetZoomBtn" class="btn" type="button" disabled>Zoom Out / Reset View</button>
+      </div>
+    </div>
+
+    <section class="explorer-shell" aria-label="Highveld and Vaal Catchment Water Cycle Map">
+      <div class="map-viewport" id="mapViewport">
+        <div class="map-canvas" id="mapCanvas" style="--zoom: 1; --origin: 50% 50%;">
+          <img
+            id="landscapeImg"
+            src="./images/vaal-water-cycle-bg.jpg"
+            alt="Panoramic Highveld and Vaal River landscape showing cumulus clouds, a localized rain curtain, rocky escarpment, dam wall, and river basin"
+          />
+          <div id="hotspotLayer"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside
+    id="inspectorDrawer"
+    class="inspector"
+    aria-label="Hotspot details"
+    aria-hidden="true"
+  >
+    <div id="inspectorContent" class="inspector-card"></div>
+  </aside>
+
+  <script src="./data.js"></script>
+  <script>
+    (function () {
+      const data = window.VAAL_WATER_CYCLE_DATA;
+      if (!data) return;
+
+      const hotspotLayer = document.getElementById("hotspotLayer");
+      const mapCanvas = document.getElementById("mapCanvas");
+      const landscapeImg = document.getElementById("landscapeImg");
+      const drawer = document.getElementById("inspectorDrawer");
+      const inspectorContent = document.getElementById("inspectorContent");
+      const resetZoomBtn = document.getElementById("resetZoomBtn");
+      const stageStatus = document.getElementById("stageStatus");
+
+      if (data.meta && data.meta.imageSrc) {
+        landscapeImg.src = data.meta.imageSrc;
+      }
+
+      const theoryById = new Map((data.theory || []).map((item) => [item.id, item]));
+      let activeHotspotId = null;
+
+      function closeInspector() {
+        activeHotspotId = null;
+        mapCanvas.style.setProperty("--zoom", "1");
+        mapCanvas.style.setProperty("--origin", "50% 50%");
+
+        drawer.classList.remove("is-open");
+        drawer.setAttribute("aria-hidden", "true");
+        resetZoomBtn.disabled = true;
+        stageStatus.textContent = "Overview (1.0x) — Select a hotspot pin";
+
+        hotspotLayer.querySelectorAll(".hotspot").forEach((btn) => {
+          btn.setAttribute("aria-pressed", "false");
+        });
+      }
+
+      function openHotspot(hotspot, buttonEl) {
+        const theory = theoryById.get(hotspot.stage);
+        activeHotspotId = hotspot.id;
+
+        mapCanvas.style.setProperty("--zoom", String(hotspot.zoomScale || 1.65));
+        mapCanvas.style.setProperty("--origin", hotspot.origin || `${hotspot.left}% ${hotspot.top}%`);
+
+        hotspotLayer.querySelectorAll(".hotspot").forEach((btn) => {
+          btn.setAttribute("aria-pressed", String(btn === buttonEl));
+        });
+
+        const keyPointsHtml = theory && Array.isArray(theory.keyPoints)
+          ? `<ul class="inspector-list">${theory.keyPoints.map((pt) => `<li>${pt}</li>`).join("")}</ul>`
+          : "";
+
+        const kznHref = (data.meta && data.meta.linkedRegionHref) || "../kzn/index.html";
+        const capeHref = (data.meta && data.meta.capeRegionHref) || "../cape/index.html";
+
+        inspectorContent.innerHTML = `
+          <div class="inspector-header">
+            <div>
+              <span class="inspector-stage">${theory ? theory.title : hotspot.stage}</span>
+              <h2 class="inspector-title">${hotspot.label}</h2>
+            </div>
+            <button type="button" class="btn" id="drawerCloseBtn" aria-label="Zoom out and close">Zoom Out / Close</button>
+          </div>
+          <div class="inspector-box">
+            <h3>What Happens Here</h3>
+            <p>${hotspot.explanation}</p>
+          </div>
+          <div class="inspector-box">
+            <h3>CAPS Theory Summary</h3>
+            <p>${theory ? theory.summary : hotspot.shortNote}</p>
+            ${keyPointsHtml}
+          </div>
+          <div class="inspector-box">
+            <h3>Cross-Province Link (KZN &amp; Cape)</h3>
+            <p>${theory ? theory.kznExample : hotspot.shortNote}</p>
+          </div>
+          <div class="inspector-actions">
+            <a class="btn btn-primary" href="./theory.html#${hotspot.stage}">Full Theory Lesson</a>
+            <a class="btn" href="${kznHref}">KZN Explorer</a>
+            <a class="btn" href="${capeHref}">Cape Explorer</a>
+            <button type="button" class="btn" id="drawerZoomOutBtn">Zoom Out / Close</button>
+          </div>
+        `;
+
+        drawer.classList.add("is-open");
+        drawer.setAttribute("aria-hidden", "false");
+        resetZoomBtn.disabled = false;
+        stageStatus.textContent = `Focused: ${hotspot.label} (${(hotspot.zoomScale || 1.65).toFixed(1)}x)`;
+
+        document.getElementById("drawerCloseBtn").addEventListener("click", closeInspector);
+        document.getElementById("drawerZoomOutBtn").addEventListener("click", closeInspector);
+      }
+
+      (data.hotspots || []).forEach((hotspot) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "hotspot";
+        btn.textContent = hotspot.label;
+        btn.style.setProperty("--x", `${hotspot.left}%`);
+        btn.style.setProperty("--y", `${hotspot.top}%`);
+        btn.setAttribute("aria-pressed", "false");
+        btn.addEventListener("click", () => {
+          if (activeHotspotId === hotspot.id) {
+            closeInspector();
+          } else {
+            openHotspot(hotspot, btn);
+          }
+        });
+        hotspotLayer.appendChild(btn);
+      });
+
+      resetZoomBtn.addEventListener("click", closeInspector);
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && activeHotspotId !== null) {
+          closeInspector();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
