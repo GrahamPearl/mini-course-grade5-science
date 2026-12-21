@@ -189,7 +189,7 @@
         <span id="siteBrandTitle">Water Cycles in Southern Africa</span>
       </a>
       <div class="nav-right">
-        <div id="regionNavBar" class="region-bar" aria-label="Region switcher"></div>
+        <<div id="regionNavBar" class="region-bar" aria-label="Region switcher" data-root-prefix="./" data-active-region="root"></div>
       </div>
     </nav>
   </header>
@@ -233,6 +233,7 @@
   </aside>
 
   <script src="./data.js"></script>
+  <script src="./nav.js"></script>
   <script>
     (function () {
       const data = window.SOUTHERN_AFRICA_MAP_DATA;
@@ -360,14 +361,6 @@
           }
         });
         circleLayer.appendChild(circleBtn);
-
-        // 2. Top nav region switcher link (supports direct navigation & keyboard access)
-        const pill = document.createElement("a");
-        pill.className = "region-pill";
-        pill.href = region.href;
-        pill.dataset.regionId = region.id;
-        pill.textContent = region.shortLabel;
-        navBar.appendChild(pill);
 
         // 3. Summary card below the map for quick offline browsing
         const card = document.createElement("article");

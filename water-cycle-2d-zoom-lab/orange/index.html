@@ -132,14 +132,8 @@
           <li><a href="./theory.html">Theory</a></li>
           <li><a href="./glossary.html">Glossary</a></li>
         </ul>
-        <div class="region-bar" aria-label="Region switcher">
-          <a class="region-pill" href="../index.html">Map</a>
-          <a class="region-pill" href="../kzn/index.html">KZN</a>
-          <a class="region-pill" href="../cape/index.html">Cape</a>
-          <a class="region-pill" href="../vaal/index.html">Vaal</a>
-          <a class="region-pill" href="./index.html" aria-current="true">Orange</a>
-          <a class="region-pill" href="../okavango/index.html">Okavango</a>
-        </div>
+        <div id="regionNavBar" class="region-bar" aria-label="Region switcher" data-root-prefix="../"
+            data-active-region="orange"></div>
       </div>
     </nav>
   </header>
@@ -197,6 +191,8 @@
   </aside>
 
   <script src="./data.js"></script>
+  <script src="../data.js"></script>
+  <script src="../nav.js"></script>
   <script>
     (function () {
       const data = window.ORANGE_WATER_CYCLE_DATA;

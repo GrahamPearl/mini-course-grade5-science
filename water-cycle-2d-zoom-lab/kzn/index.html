@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-ZA">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -91,12 +92,14 @@
     }
   </style>
 </head>
+
 <body>
   <header class="site-header">
     <nav class="nav-inner" aria-label="Primary navigation">
       <a class="brand" href="./index.html">
         <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none">
-          <path d="M12 2.5C12 2.5 5 10.6 5 15.2C5 19.1 8.1 22 12 22C15.9 22 19 19.1 19 15.2C19 10.6 12 2.5 12 2.5Z" fill="#0f6b78" />
+          <path d="M12 2.5C12 2.5 5 10.6 5 15.2C5 19.1 8.1 22 12 22C15.9 22 19 19.1 19 15.2C19 10.6 12 2.5 12 2.5Z"
+            fill="#0f6b78" />
           <path d="M9.5 15.5C9.5 17.1 10.6 18.3 12.2 18.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
         </svg>
         <span>KZN Water Cycle (CAPS Gr. 5)</span>
@@ -108,9 +111,8 @@
           <li><a href="./glossary.html">Glossary</a></li>
         </ul>
         <div class="region-bar" aria-label="Region switcher">
-          <a class="region-pill" href="./index.html" aria-current="true">KZN</a>
-          <a class="region-pill" href="../cape/index.html">Cape</a>
-          <a class="region-pill" href="../vaal/index.html">Vaal</a>
+          <div id="regionNavBar" class="region-bar" aria-label="Region switcher" data-root-prefix="../"
+            data-active-region="kzn"></div>
         </div>
       </div>
     </nav>
@@ -119,11 +121,13 @@
   <main class="container">
     <header class="page-head">
       <h1>Interactive Water Cycle Explorer</h1>
-      <p>Select any of the 5 KwaZulu-Natal landscape pins to zoom in and view CAPS Grade 5 Natural Sciences &amp; Technology explanations.</p>
+      <p>Select any of the 5 KwaZulu-Natal landscape pins to zoom in and view CAPS Grade 5 Natural Sciences &amp;
+        Technology explanations.</p>
     </header>
 
     <div class="stage-toolbar">
-      <span id="stageStatus" class="stage-status" role="status" aria-live="polite">Overview (1.0x) — Select a hotspot pin</span>
+      <span id="stageStatus" class="stage-status" role="status" aria-live="polite">Overview (1.0x) — Select a hotspot
+        pin</span>
       <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
         <a class="btn" href="../cape/index.html">Compare with Cape</a>
         <a class="btn" href="../vaal/index.html">Compare with Vaal</a>
@@ -134,26 +138,21 @@
     <section class="explorer-shell" aria-label="KwaZulu-Natal Water Cycle Map">
       <div class="map-viewport" id="mapViewport">
         <div class="map-canvas" id="mapCanvas" style="--zoom: 1; --origin: 50% 50%;">
-          <img
-            src="./images/water-cycle-bg.jpg"
-            alt="Panoramic KwaZulu-Natal landscape from the Drakensberg mountains and rivers to the Indian Ocean"
-          />
+          <img src="./images/water-cycle-bg.jpg"
+            alt="Panoramic KwaZulu-Natal landscape from the Drakensberg mountains and rivers to the Indian Ocean" />
           <div id="hotspotLayer"></div>
         </div>
       </div>
     </section>
   </main>
 
-  <aside
-    id="inspectorDrawer"
-    class="inspector"
-    aria-label="Hotspot details"
-    aria-hidden="true"
-  >
+  <aside id="inspectorDrawer" class="inspector" aria-label="Hotspot details" aria-hidden="true">
     <div id="inspectorContent" class="inspector-card"></div>
   </aside>
 
   <script src="./data.js"></script>
+  <script src="../data.js"></script>
+  <script src="../nav.js"></script>
   <script>
     (function () {
       const data = window.WATER_CYCLE_DATA;
@@ -263,4 +262,5 @@
     })();
   </script>
 </body>
+
 </html>

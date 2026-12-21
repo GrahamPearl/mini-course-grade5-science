@@ -1,11 +1,14 @@
 // Root index dataset for "Water Cycles in Southern Africa"
 // Coordinates align with the circular study rings on ./images/southern-africa-water-cycles.jpg
 const circleFixes = {
-  okavango: { x: 46.0, y: 24.5, radius: 7.5 },
-  vaal:     { x: 61.5, y: 50.0, radius: 7.5 },
-  orange:   { x: 46.3, y: 22.6, radius: 7.5 },
-  kzn:      { x: 74.0, y: 63.8, radius: 7.2 },
-  cape:     { x: 33.0, y: 85.5, radius: 8.2 }
+  okavango: { x: 46.0, y: 23.0, radius: 4.9 },
+  vaal:     { x: 60.0, y: 50.0, radius: 4.9 },
+  orange:   { x: 39.0, y: 63.2, radius: 4.9 },
+  kzn:      { x: 71.8, y: 63.15, radius: 4.9 },
+  cape:     { x: 33.2, y: 85.8, radius: 5.9 },
+  cuvelai:  { x: 26.5, y: 20.5, radius: 4.9 },
+  zambezi:  { x: 63.5, y: 18.5, radius: 4.9 },
+  limpopo:  { x: 72.5, y: 38.0, radius: 4.9 }
 };
 
 window.SOUTHERN_AFRICA_MAP_DATA = {
@@ -25,7 +28,7 @@ window.SOUTHERN_AFRICA_MAP_DATA = {
       href: "./kzn/index.html",
       theoryHref: "./kzn/theory.html",
       glossaryHref: "./kzn/glossary.html",
-      circle: { x: 71.8, y: 63.15, radius: 4.9 } ,
+      circle: { x: 71.8, y: 63.15, radius: 4.9 },
       zoomScale: 2.1,
       origin: "74% 63%",
       summary: "Warm Indian Ocean evaporation, Drakensberg cloud uplift, summer storms, and the uMngeni catchment.",
@@ -82,6 +85,45 @@ window.SOUTHERN_AFRICA_MAP_DATA = {
       origin: "46% 26%",
       summary: "Seasonal inland floodwaters that spread, infiltrate, and evaporate rather than reaching the sea.",
       keyFeatures: ["Panhandle inflow", "Seasonal floodplains", "Evapotranspiration"]
+    },
+    {
+      id: "cuvelai",
+      name: "Cuvelai–Etosha Basin",
+      shortLabel: "Cuvelai",
+      href: "./cuvelai/index.html",
+      theoryHref: "./cuvelai/theory.html",
+      glossaryHref: "./cuvelai/glossary.html",
+      circle: { x: 27.45, y: 19.4, radius: 4.9 },
+      zoomScale: 2.0,
+      origin: "26.5% 20.5%",
+      summary: "Seasonal oshana flood channels, pan evaporation, and salt-crust formation across northern Namibia.",
+      keyFeatures: ["Oshana channels", "Etosha pan edge", "Ephemeral runoff"]
+    },
+    {
+      id: "zambezi",
+      name: "Zambezi Basin",
+      shortLabel: "Zambezi",
+      href: "./zambezi/index.html",
+      theoryHref: "./zambezi/theory.html",
+      glossaryHref: "./zambezi/glossary.html",
+      circle: { x: 59.25, y: 17.5, radius: 4.9 },
+      zoomScale: 2.0,
+      origin: "63.5% 18.5%",
+      summary: "Large transboundary river system, waterfall spray plumes, gorge flow, and reservoir regulation.",
+      keyFeatures: ["Upper channels", "Waterfall gorge", "Reservoir storage"]
+    },
+    {
+      id: "limpopo",
+      name: "Limpopo Basin",
+      shortLabel: "Limpopo",
+      href: "./limpopo/index.html",
+      theoryHref: "./limpopo/theory.html",
+      glossaryHref: "./limpopo/glossary.html",
+      circle: { x: 67.5, y: 36.55, radius: 4.9 },
+      zoomScale: 2.0,
+      origin: "72.5% 38.0%",
+      summary: "Semi-arid bushveld catchment with sandbars, weirs, and shared cross-border runoff.",
+      keyFeatures: ["Rocky kopjes", "River weirs", "Sandy bends"]
     }
   ]
 };
