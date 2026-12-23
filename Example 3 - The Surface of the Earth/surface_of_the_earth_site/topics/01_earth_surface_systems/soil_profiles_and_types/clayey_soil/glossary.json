@@ -1,0 +1,11 @@
+{
+  "nodeId": "clayey_soil",
+  "terms": [
+    {
+      "id": "water_retention",
+      "term": "Water Retention",
+      "definition": "The ability of soil to hold onto water inside its tiny pore spaces instead of letting it drain away.",
+      "example": "Clayey soil has very high water retention because its tiny particles trap moisture tightly."
+    }
+  ]
+}

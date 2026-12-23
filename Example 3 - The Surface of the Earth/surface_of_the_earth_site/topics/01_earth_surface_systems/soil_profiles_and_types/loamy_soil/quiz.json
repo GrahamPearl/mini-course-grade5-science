@@ -1,0 +1,29 @@
+{
+  "nodeId": "loamy_soil",
+  "title": "Loamy Soil & Humus — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_loam_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Which mixture makes up loamy soil?",
+      "options": [
+        "Sand, silt, clay, and humus",
+        "Only pure pebbles and sand",
+        "Only solid bedrock and water",
+        "Only dry clay powder"
+      ],
+      "correctIndex": 0,
+      "explanation": "Loam is a balanced blend of sand, silt, clay, and nutrient-rich humus."
+    },
+    {
+      "id": "q_loam_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "What gives loamy soil its dark colour and rich plant nutrients?",
+      "options": ["Humus", "Quartz sand", "Clean rainwater", "Solid limestone"],
+      "correctIndex": 0,
+      "explanation": "Humus is dark decayed organic matter that enriches soil with essential nutrients."
+    }
+  ]
+}

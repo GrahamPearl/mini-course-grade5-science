@@ -1,0 +1,34 @@
+{
+  "nodeId": "preservation_conditions",
+  "title": "Conditions for Fossilisation — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_pres_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Which environment gives the best chance for fossilisation?",
+      "options": [
+        "Rapid burial in fine mud with low oxygen",
+        "Exposed on a sunny rocky ridge for decades",
+        "Inside flowing molten magma",
+        "Constantly churned by strong surf"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quick burial in fine sediment slows decay and protects remains long enough for preservation."
+    },
+    {
+      "id": "q_pres_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "Why are most ancient organisms NOT preserved as fossils?",
+      "options": [
+        "Scavengers, decay, and erosion usually destroy remains before burial",
+        "Animals in the past had no hard parts",
+        "Sedimentary rock never forms underwater",
+        "Fossils only form in freezing glaciers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Most remains are recycled by scavengers, microbes, or weathering before they can be buried and mineralised."
+    }
+  ]
+}

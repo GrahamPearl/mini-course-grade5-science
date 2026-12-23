@@ -1,0 +1,30 @@
+{
+  "nodeId": "sandy_soil",
+  "title": "Sandy Soil — Theory",
+  "sections": [
+    {
+      "heading": "Structure of Sandy Soil",
+      "body": "Sandy soil feels gritty between your fingers. Its large quartz grains do not pack tightly, giving it plenty of air spaces and very rapid drainage."
+    },
+    {
+      "heading": "Everyday Uses & Challenges",
+      "body": "Sandy soil warms up quickly and rarely gets waterlogged, but it struggles to hold moisture and nutrients during dry spells."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_sandy_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Why does water drain very quickly through sandy soil?",
+      "options": [
+        "Its large grains leave wide gaps between particles",
+        "It is made of sticky wet clay",
+        "It contains too much humus",
+        "It has no air spaces at all"
+      ],
+      "correctIndex": 0,
+      "explanation": "Large sand grains create wide pore spaces that let gravity pull water downward quickly."
+    }
+  ]
+}

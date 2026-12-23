@@ -1,0 +1,34 @@
+{
+  "nodeId": "clayey_soil",
+  "title": "Clayey Soil — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_clay_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "What happens to clayey soil when it becomes wet?",
+      "options": [
+        "It feels sticky and holds water tightly",
+        "It turns into loose dry gravel",
+        "Water drains straight through in seconds",
+        "It floats away like dust"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tiny clay particles bind water tightly, making wet clay smooth, heavy, and sticky."
+    },
+    {
+      "id": "q_clay_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "Why can too much water in clayey soil be a problem for some plants?",
+      "options": [
+        "Roots cannot get enough air in waterlogged soil",
+        "Clay contains zero water even after rain",
+        "Large rocks block every root immediately",
+        "The soil turns directly into sand"
+      ],
+      "correctIndex": 0,
+      "explanation": "When all tiny pores in clay fill with water, very little air remains for healthy plant roots."
+    }
+  ]
+}

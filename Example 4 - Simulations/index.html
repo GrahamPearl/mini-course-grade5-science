@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>South African Natural Sciences Explorer - Grade 5 CAPS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 1. STAGING / LOGIN LANDING PAGE -->
+    <div id="login-screen" class="screen-container">
+        <div class="login-card">
+            <div class="login-header">
+                <div class="flag-badge">🇿🇦</div>
+                <h1>NATURAL SCIENCES EXPLORER</h1>
+                <p class="subtitle">Grade 5 CAPS • South African Schools Offline LAN</p>
+            </div>
+            
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="student-name">Learner Full Name:</label>
+                    <input type="text" id="student-name" placeholder="e.g. Sipho Khumalo" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="student-class">Class / Section:</label>
+                    <select id="student-class" required>
+                        <option value="" disabled selected>-- Select your class --</option>
+                        <option value="Grade 5A">Grade 5A</option>
+                        <option value="Grade 5B">Grade 5B</option>
+                        <option value="Grade 5C">Grade 5C</option>
+                        <option value="Grade 5D">Grade 5D</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="student-number">Learner Number (Optional):</label>
+                    <input type="text" id="student-number" placeholder="e.g. 5024">
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">🚀 Enter Learning Hub</button>
+            </form>
+
+            <div class="offline-notice">
+                <span>🟢 Connected to Local Classroom Server (Offline LAN)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. MODULE SELECTION HUB -->
+    <div id="hub-screen" class="screen-container hidden">
+        <header class="app-header">
+            <div class="header-branding">
+                <div class="flag-badge">🇿🇦</div>
+                <div>
+                    <h1>NATURAL SCIENCES EXPLORER</h1>
+                    <p class="subtitle">Grade 5 CAPS • Courseware Hub</p>
+                </div>
+            </div>
+            <div class="user-pill">
+                <span class="user-avatar">🧑‍🎓</span>
+                <div class="user-meta">
+                    <strong id="hub-user-name">Learner</strong>
+                    <span id="hub-user-class" class="school-tag">Grade 5</span>
+                </div>
+                <button id="btn-logout" class="btn btn-logout" title="Switch Learner">Log Out ↩</button>
+            </div>
+        </header>
+
+        <section class="hub-welcome">
+            <h2>Welcome, <span id="welcome-name">Explorer</span>!</h2>
+            <p>Select a Natural Sciences CAPS topic below to launch your simulation laboratory:</p>
+        </section>
+
+        <!-- Topic Strand Navigation Cards -->
+        <div class="strand-grid">
+            <!-- Strand 1: Life and Living -->
+            <div class="strand-card active-strand">
+                <div class="strand-header strand-life">
+                    <span class="strand-icon">🌱</span>
+                    <h3>Life and Living (Term 1)</h3>
+                </div>
+                <div class="strand-body">
+                    <h4>Topic: Food Chains & Ecosystems</h4>
+                    <p>Build food chains, explore herbivores and predators, and manage energy flow in the Kruger National Park savanna.</p>
+                    <div class="module-meta">
+                        <span class="badge badge-cap">CAPS Sim 1</span>
+                        <span class="badge badge-time">⏱️ 15 Mins</span>
+                    </div>
+                    <button class="btn btn-primary btn-full launch-sim-btn" data-sim-id="sim_1_kruger_food_chain">
+                        Launch Simulator 🔬
+                    </button>
+                </div>
+            </div>
+
+            <!-- Strand 2: Matter and Materials -->
+            <div class="strand-card active-strand">
+                <div class="strand-header strand-matter">
+                    <span class="strand-icon">🪨</span>
+                    <h3>Matter and Materials (Term 2)</h3>
+                </div>
+                <div class="strand-body">
+                    <h4>Topic: Metals & Non-Metals Testing Rig</h4>
+                    <p>Test South African materials for malleability with an impact mallet, electrical conductivity, magnetism, and heat conductivity.</p>
+                    <div class="module-meta">
+                        <span class="badge badge-cap">CAPS Sim 2</span>
+                        <span class="badge badge-time">⏱️ 20 Mins</span>
+                    </div>
+                    <button class="btn btn-primary btn-full launch-sim-btn" data-sim-id="sim_2_metals_non_metals">
+                        Launch Simulator 🔬
+                    </button>
+                </div>
+            </div>
+
+            <!-- Strand 3: Energy and Change -->
+            <div class="strand-card active-strand">
+                <div class="strand-header strand-energy">
+                    <span class="strand-icon">⚡</span>
+                    <h3>Energy and Change (Term 3)</h3>
+                </div>
+                <div class="strand-body">
+                    <h4>Topic: Simple Circuits & Conductors</h4>
+                    <p>Connect cells, knife switches, copper wires, light bulbs, and buzzers. Test circuit gaps with conductors and insulators.</p>
+                    <div class="module-meta">
+                        <span class="badge badge-cap">CAPS Sim 3</span>
+                        <span class="badge badge-time">⏱️ 20 Mins</span>
+                    </div>
+                    <button class="btn btn-primary btn-full launch-sim-btn" data-sim-id="sim_3_electric_circuits">
+                        Launch Simulator 🔬
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. SIMULATOR INTERACTIVE WORKSPACE (DYNAMIC) -->
+    <div id="sim-screen" class="screen-container hidden">
+        <header class="app-header">
+            <div class="header-branding">
+                <button id="btn-back-hub" class="btn btn-secondary">⬅ Back to Hub</button>
+                <div class="divider-line"></div>
+                <div>
+                    <h1 id="header-sim-title">Kruger Savanna Food Chain Builder</h1>
+                    <p id="header-sim-strand" class="subtitle">Strand 1: Life and Living • CAPS Grade 5</p>
+                </div>
+            </div>
+            <div class="learner-status">
+                <div class="learner-info">
+                    <span class="avatar">🧑‍🎓</span>
+                    <div>
+                        <strong id="learner-name">Student Name</strong>
+                        <span id="learner-class" class="school-tag">Grade 5A</span>
+                    </div>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-bar-wrapper">
+                        <div id="progress-fill" class="progress-fill" style="width: 0%;"></div>
+                    </div>
+                    <span id="progress-text" class="progress-percentage">0% Complete</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="sim-container">
+            <!-- Workspace panel -->
+            <section class="workspace-panel">
+                <header class="task-header">
+                    <div class="task-badge" id="task-progress">Task 1 of 3</div>
+                    <h2 id="task-title">Task 1</h2>
+                    <p class="task-prompt" id="task-prompt">Prompt text</p>
+                </header>
+
+                <!-- DYNAMIC SIMULATOR MAIN AREA -->
+                <div id="sim-interactive-area">
+                    <!-- Target Slots (Sim 1 & Sim 3 default format) -->
+                    <div class="slots-area" id="slots-container"></div>
+
+                    <!-- Sim 2: Materials Test Apparatus (Shown only for Sim 2) -->
+                    <div id="sim2-test-rig" class="hidden">
+                        <div class="test-bench">
+                            <div class="apparatus-container">
+                                <div class="apparatus-box" id="rig-mallet">
+                                    <span class="app-icon">🔨</span>
+                                    <h4>Impact Mallet</h4>
+                                    <p class="app-status">Ready to Strike</p>
+                                </div>
+                                <div class="apparatus-box" id="rig-circuit">
+                                    <span class="app-icon">💡</span>
+                                    <h4>Circuit Probes</h4>
+                                    <p class="app-status">Bulb: Unlit</p>
+                                </div>
+                                <div class="apparatus-box" id="rig-magnet">
+                                    <span class="app-icon">🧲</span>
+                                    <h4>Magnetic Bar</h4>
+                                    <p class="app-status">No Attraction</p>
+                                </div>
+                                <div class="apparatus-box" id="rig-heater">
+                                    <span class="app-icon">🔥</span>
+                                    <h4>Heat Probe</h4>
+                                    <p class="app-status">22°C (Room Temp)</p>
+                                </div>
+                            </div>
+                            <div class="active-testing-zone" id="active-test-zone">
+                                <p class="zone-prompt">Drag a material here to test it with a tool above</p>
+                                <div id="tested-item-display"></div>
+                            </div>
+                        </div>
+                        <div class="sorting-bins-container" id="sim2-bins">
+                            <!-- Bins generated dynamically -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <div class="control-actions">
+                    <button id="hint-btn" class="btn btn-secondary">💡 Need a Hint?</button>
+                    <button id="reset-btn" class="btn btn-warning">🔄 Reset</button>
+                    <button id="check-btn" class="btn btn-primary">✅ Check My Answer</button>
+                    <button id="next-btn" class="btn btn-success hidden">➡️ Next Task</button>
+                </div>
+
+                <!-- Organism / Material Pool -->
+                <section class="pool-section">
+                    <h3 id="pool-section-title">Available Lab Items (Drag into Slots or Click to Study)</h3>
+                    <div class="organism-pool" id="organism-pool"></div>
+                </section>
+            </section>
+
+            <!-- Sidebar -->
+            <aside class="sidebar-panel">
+                <!-- Sim 1 Environmental Controls -->
+                <div class="sidebar-section environmental-controls" id="sidebar-sim1-controls">
+                    <h3>Savanna Environmental Factors</h3>
+                    <p class="section-desc">Adjust conditions to see how energy input shifts:</p>
+                    <div class="slider-group">
+                        <label for="slider-sunlight">
+                            <span>☀️ Sunlight Input</span>
+                            <strong id="val-sunlight">80%</strong>
+                        </label>
+                        <input type="range" id="slider-sunlight" min="10" max="100" value="80">
+                    </div>
+                    <div class="slider-group">
+                        <label for="slider-rainfall">
+                            <span>🌧️ Seasonal Rainfall</span>
+                            <strong id="val-rainfall">50%</strong>
+                        </label>
+                        <input type="range" id="slider-rainfall" min="10" max="100" value="50">
+                    </div>
+                    <div class="slider-group">
+                        <label for="slider-herbivore">
+                            <span>🦌 Herbivore Population</span>
+                            <strong id="val-herbivore">50%</strong>
+                        </label>
+                        <input type="range" id="slider-herbivore" min="10" max="100" value="50">
+                    </div>
+                </div>
+
+                <!-- Sim 2 & 3 Educational Summary Panel -->
+                <div class="sidebar-section environmental-controls hidden" id="sidebar-caps-summary">
+                    <h3 id="caps-summary-title">CAPS Scientific Summary</h3>
+                    <div class="caps-notes-box" id="caps-notes-content">
+                        <p>Perform tests to gather evidence and complete your laboratory assignment.</p>
+                    </div>
+                </div>
+
+                <!-- Shared Energy Graph (Only for Sim 1 & 3) -->
+                <div class="sidebar-section energy-visualization" id="sidebar-graph-section">
+                    <h3 id="graph-title">Energy Transfer Graph (10% Ecological Rule)</h3>
+                    <canvas id="energy-graph" width="340" height="180"></canvas>
+                    <div class="energy-legend" id="graph-legend">
+                        <span class="legend-item"><span class="dot"></span> Kilojoules (kJ) transferred</span>
+                    </div>
+                </div>
+
+                <!-- Detailed Investigation Fact Card -->
+                <div id="info-card" class="info-card hidden">
+                    <div class="info-card-header">
+                        <h4>CAPS Laboratory Fact File</h4>
+                        <button id="info-close" class="close-btn">&times;</button>
+                    </div>
+                    <div class="info-card-content">
+                        <img id="info-image" src="" alt="Item image">
+                        <h5 id="info-name">Name</h5>
+                        <em id="info-sci-name">Scientific/Material Classification</em>
+                        <span id="info-role" class="badge">CAPS Category</span>
+                        <p id="info-desc">Description</p>
+                        <h6>Key CAPS Information:</h6>
+                        <ul id="info-fact"></ul>
+                    </div>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <!-- Feedback Overlay -->
+    <div id="feedback-overlay" class="feedback-overlay hidden">
+        <div class="feedback-box">
+            <h3 id="feedback-title">Feedback Title</h3>
+            <p id="feedback-message">Feedback message details.</p>
+            <div id="feedback-badge" class="score-badge hidden">+100 Points</div>
+            <button id="close-feedback" class="btn btn-primary">Continue</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

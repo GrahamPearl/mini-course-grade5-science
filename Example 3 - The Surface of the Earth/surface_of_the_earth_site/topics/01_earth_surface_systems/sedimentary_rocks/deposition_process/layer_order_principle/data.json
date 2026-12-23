@@ -1,0 +1,24 @@
+{
+  "nodeId": "layer_order_principle",
+  "depth": 4,
+  "title": "Oldest at the Bottom",
+  "subtitle": "Reading time from undisturbed rock strata",
+  "summary": "In undisturbed sedimentary rock layers, the oldest layer lies at the bottom and each layer above it is younger.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Undisturbed vertical sedimentary cliff showing parallel rock strata stacked oldest at the bottom to youngest at top",
+  "hotspots": [],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "The Law of Superposition",
+      "body": "Because new sediment layers settle on top of older ones, the oldest rock layer is found at the bottom of an undisturbed cliff, while the youngest is at the top."
+    },
+    {
+      "type": "callout",
+      "heading": "Reading Earth's History Book",
+      "body": "Geologists use this principle to figure out the order in which ancient plants, animals, and climate changes occurred, layer by layer."
+    }
+  ],
+  "glossaryRefs": ["strata", "deposition"],
+  "quizRefs": ["q_order_01", "q_order_02"]
+}

@@ -1,0 +1,30 @@
+{
+  "nodeId": "grain_size_drainage",
+  "title": "Grain Size & Water Flow — Theory",
+  "sections": [
+    {
+      "heading": "The Science of Pore Spaces",
+      "body": "Think of soil like a jar filled with marbles (sand), dry peas (silt), or flour (clay). The marbles leave huge gaps so water rushes straight to the bottom. Flour packs tightly together so water slows down and gets trapped."
+    },
+    {
+      "heading": "Fair Testing in the Classroom",
+      "body": "To compare drainage fairly, use the exact same volume of dry soil, the exact same amount of water, and start a timer at the same moment for each funnel. Measure how much water collects in each cylinder after one minute."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_grain_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "In a drainage test with equal amounts of soil and water, which soil will let the MOST water pass through in one minute?",
+      "options": [
+        "Sandy soil",
+        "Loamy soil",
+        "Clayey soil",
+        "All three will drain the exact same amount"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sandy soil has the largest grains and widest pore spaces, so water drains through it fastest."
+    }
+  ]
+}

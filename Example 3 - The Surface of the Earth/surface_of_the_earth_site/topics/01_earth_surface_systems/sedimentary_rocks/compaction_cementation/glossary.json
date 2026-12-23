@@ -1,0 +1,17 @@
+{
+  "nodeId": "compaction_cementation",
+  "terms": [
+    {
+      "id": "compaction",
+      "term": "Compaction",
+      "definition": "The process where the heavy weight of overlying sediment layers squeezes loose grains tightly together, driving out water.",
+      "example": "Deeply buried mud squeezed into dense, flat shale layers."
+    },
+    {
+      "id": "cementation",
+      "term": "Cementation",
+      "definition": "The process where dissolved minerals in groundwater crystallise between sediment grains, gluing them into solid rock.",
+      "example": "Natural silica coating sand grains and gluing them into hard sandstone."
+    }
+  ]
+}

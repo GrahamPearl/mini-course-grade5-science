@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theory: The Water Cycle — Zambezi River Basin (CAPS Gr. 5)</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .theory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .theory-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      scroll-margin-top: 84px;
+    }
+
+    .stage-pill {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+      background: var(--accent-strong);
+      padding: 0.22rem 0.55rem;
+      border-radius: 999px;
+    }
+
+    .theory-card h2 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+
+    .theory-card p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .theory-list {
+      margin: 0;
+      padding-left: 1.2rem;
+      font-size: 0.92rem;
+    }
+
+    .callout-box {
+      background: var(--surface-alt);
+      border-left: 4px solid var(--accent-strong);
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.9rem;
+    }
+
+    .panel {
+      margin-top: 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem;
+    }
+
+    .panel h2 {
+      margin: 0 0 0.45rem;
+      font-size: 1.1rem;
+    }
+
+    .page-actions {
+      display: flex;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+      margin: 1rem 0 0;
+    }
+  </style>
+</head>
+<body data-region-id="zambezi">
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand" href="./index.html">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <path d="M12 2.5C12 2.5 5 10.6 5 15.2C5 19.1 8.1 22 12 22C15.9 22 19 19.1 19 15.2C19 10.6 12 2.5 12 2.5Z" fill="#0f6b78" />
+          <path d="M9.5 15.5C9.5 17.1 10.6 18.3 12.2 18.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span>Zambezi Water Cycle (CAPS Gr. 5)</span>
+      </a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="./index.html">Home / Explore</a></li>
+          <li><a href="./theory.html" aria-current="page">Theory</a></li>
+          <li><a href="./glossary.html">Glossary</a></li>
+        </ul>
+        <div
+          id="regionNavBar"
+          class="region-bar"
+          aria-label="Region switcher"
+          data-root-prefix="../"
+          data-active-region="zambezi"
+        ></div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-head">
+      <h1>Theory: Spray Plumes, Basalt Gorges &amp; Reservoirs</h1>
+      <p>How high-energy waterfalls, mist clouds, and large impoundments shape Southern Africa's largest transboundary river.</p>
+      <div class="page-actions">
+        <a class="btn btn-primary" href="./index.html">&larr; Back to Zambezi Explorer</a>
+        <a class="btn" href="./glossary.html">Open Zambezi Glossary</a>
+        <a class="btn" href="../index.html">Southern Africa Map</a>
+      </div>
+    </header>
+
+    <section class="panel" aria-label="Learner goals">
+      <h2>Learner Goals</h2>
+      <ul id="learnerGoals" class="theory-list"></ul>
+    </section>
+
+    <section id="theoryCards" class="theory-grid" aria-label="Core water cycle stages in the Zambezi Basin"></section>
+
+    <section class="panel" aria-label="Spray microclimate spotlight">
+      <h2>Spotlight: Microclimates Around Waterfall Gorges</h2>
+      <p>When millions of litres plunge into a rocky gorge, fine spray increases air humidity and encourages rapid evaporation. Surrounding riverine forests stay lush even when nearby plateaus experience dry spells.</p>
+      <div class="callout-box" style="margin-top:0.75rem;">
+        <strong>Compare Basins:</strong> Contrast Zambezi's high-discharge gorges and hydropower storage with <a href="../okavango/theory.html">Okavango's</a> low-gradient inland floodplains.
+      </div>
+    </section>
+  </main>
+
+  <script src="../data.js"></script>
+  <script src="../nav.js"></script>
+  <script src="./data.js"></script>
+  <script>
+    (function () {
+      const data = window.ZAMBEZI_WATER_CYCLE_DATA;
+      if (!data) return;
+
+      const goalsList = document.getElementById("learnerGoals");
+      (data.learnerGoals || []).forEach((goal) => {
+        const li = document.createElement("li");
+        li.textContent = goal;
+        goalsList.appendChild(li);
+      });
+
+      const container = document.getElementById("theoryCards");
+      (data.theory || []).forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "theory-card";
+        card.id = item.id;
+        const points = Array.isArray(item.keyPoints)
+          ? `<ul class="theory-list">${item.keyPoints.map((p) => `<li>${p}</li>`).join("")}</ul>`
+          : "";
+        card.innerHTML = `
+          <span class="stage-pill">${item.id}</span>
+          <h2>${item.title}</h2>
+          <p>${item.summary}</p>
+          ${points}
+          ${item.kznExample ? `<div class="callout-box"><strong>Regional Link:</strong> ${item.kznExample}</div>` : ""}
+        `;
+        container.appendChild(card);
+      });
+    })();
+  </script>
+</body>
+</html>

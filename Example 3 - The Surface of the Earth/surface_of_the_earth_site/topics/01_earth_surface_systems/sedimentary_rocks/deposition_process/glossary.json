@@ -1,0 +1,17 @@
+{
+  "nodeId": "deposition_process",
+  "terms": [
+    {
+      "id": "deposition",
+      "term": "Deposition",
+      "definition": "The settling or dropping of carried rock particles and sediment in layers when water, wind, or ice slows down.",
+      "example": "Sand dropping from river water to form a sandbar as the river enters a calm lake."
+    },
+    {
+      "id": "sediment",
+      "term": "Sediment",
+      "definition": "Loose particles of sand, mud, pebbles, and organic matter that settle at the bottom of water or on land.",
+      "example": "Mud deposited at the bottom of a pond after heavy rain."
+    }
+  ]
+}

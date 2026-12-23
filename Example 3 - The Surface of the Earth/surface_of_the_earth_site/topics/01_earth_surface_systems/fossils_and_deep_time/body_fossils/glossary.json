@@ -1,0 +1,17 @@
+{
+  "nodeId": "body_fossils",
+  "terms": [
+    {
+      "id": "body_fossil",
+      "term": "Body Fossil",
+      "definition": "Preserved physical remains or mineralized copies of an ancient organism's body parts, such as bones, shells, teeth, or leaves.",
+      "example": "A fossilized ammonite shell or fern imprint in shale."
+    },
+    {
+      "id": "mineralisation",
+      "term": "Mineralisation",
+      "definition": "The slow process in which minerals carried by groundwater fill pores or replace original tissues in buried remains, turning them into stone.",
+      "example": "Ancient bone gradually turning into rock-hard fossilised bone."
+    }
+  ]
+}

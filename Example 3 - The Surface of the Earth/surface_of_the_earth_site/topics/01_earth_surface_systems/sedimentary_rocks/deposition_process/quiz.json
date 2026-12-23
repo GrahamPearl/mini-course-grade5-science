@@ -1,0 +1,34 @@
+{
+  "nodeId": "deposition_process",
+  "title": "Deposition in Layers — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_depo_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "What causes sediment to settle out of moving water?",
+      "options": [
+        "Water speed slows down and loses carrying energy",
+        "The water boils and evaporates instantly",
+        "Fish push the sand into neat piles",
+        "The sun turns mud into liquid lava"
+      ],
+      "correctIndex": 0,
+      "explanation": "When water slows down, it can no longer keep particles suspended, causing them to settle due to gravity."
+    },
+    {
+      "id": "q_depo_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "Which type of sediment would you expect to settle out first as a fast river enters a calm lake?",
+      "options": [
+        "Heavier pebbles and coarse sand",
+        "Microscopic clay particles",
+        "Dissolved water vapor",
+        "Floating plant leaves"
+      ],
+      "correctIndex": 0,
+      "explanation": "Heavier, larger particles like pebbles and sand require the most energy to move, so they drop first when water slows."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+/science-explorer/
+├── index.html                   <-- (Unified staging, hub, and sim viewer)
+├── styles.css                   <-- (Comprehensive styles for sims 1, 2, & 3)
+├── app.js                       <-- (App logic, circuit simulation, & LAN result logging)
+├── topic_tree.json              <-- (Updated 5-level master curriculum tree with Sim 3)
+├── energy_change_data.json      <-- (NEW Sim 3: Electric Circuits dataset)
+├── matter_materials_data.json   <-- (Sim 2: Metals & Non-Metals dataset)
+├── kruger_savanna_data.json     <-- (Sim 1: Food Chains dataset)
+├── learner_progress_schema.json <-- (Offline progression tracking schema)
+└── assets/
+    └── images/
+        ├── organisms/           <-- (Sim 1 photographic assets)
+        ├── materials/           <-- (Sim 2 photographic assets)
+        └── circuit_components/  <-- (NEW Sim 3 photographic assets)
+            ├── cell_battery.jpg  <-- South African single cell (1.5V PM9 style / alkaline)
+            ├── insulated_wire.jpg <-- Stripped copper connection wire
+            ├── switch_open.jpg   <-- Brass knife switch / toggle in open state
+            ├── light_bulb.jpg    <-- Small incandescent test bulb in screw socket
+            ├── electric_buzzer.jpg <-- 3V electrical test buzzer
+            ├── steel_paperclip.jpg <-- Conductive test item (steel)
+            ├── plastic_ruler.jpg  <-- Insulating test item (plastic)
+            └── wooden_skewer.jpg <-- Insulating test item (wood)

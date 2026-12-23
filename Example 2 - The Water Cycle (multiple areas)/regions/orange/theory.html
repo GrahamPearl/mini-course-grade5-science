@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theory: The Water Cycle — Orange–Senqu Basin (CAPS Gr. 5)</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .theory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .theory-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      scroll-margin-top: 84px;
+    }
+
+    .stage-pill {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+      background: var(--accent-strong);
+      padding: 0.22rem 0.55rem;
+      border-radius: 999px;
+    }
+
+    .theory-card h2 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+
+    .theory-card p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .theory-list {
+      margin: 0;
+      padding-left: 1.2rem;
+      font-size: 0.92rem;
+    }
+
+    .callout-box {
+      background: var(--surface-alt);
+      border-left: 4px solid var(--accent-strong);
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.9rem;
+    }
+
+    .misconception-box {
+      background: #fff7ed;
+      border: 1px solid #fdba74;
+      border-left: 4px solid #c2410c;
+      border-radius: 8px;
+      padding: 0.7rem 0.9rem;
+      font-size: 0.88rem;
+      color: #431407;
+    }
+
+    .goals-panel,
+    .journey-panel {
+      margin-top: 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem;
+    }
+
+    .goals-panel h2,
+    .journey-panel h2 {
+      margin: 0 0 0.45rem;
+      font-size: 1.1rem;
+    }
+
+    .journey-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+
+    .journey-step {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.85rem;
+    }
+
+    .journey-step strong {
+      display: block;
+      color: var(--accent-strong);
+      margin-bottom: 0.25rem;
+    }
+
+    .page-actions {
+      display: flex;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+      margin: 1rem 0 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand" href="./index.html">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <path d="M12 2.5C12 2.5 5 10.6 5 15.2C5 19.1 8.1 22 12 22C15.9 22 19 19.1 19 15.2C19 10.6 12 2.5 12 2.5Z" fill="#0f6b78" />
+          <path d="M9.5 15.5C9.5 17.1 10.6 18.3 12.2 18.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span>Orange Water Cycle (CAPS Gr. 5)</span>
+      </a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="./index.html">Home / Explore</a></li>
+          <li><a href="./theory.html" aria-current="page">Theory</a></li>
+          <li><a href="./glossary.html">Glossary</a></li>
+        </ul>
+        <div class="region-bar" aria-label="Region switcher">
+          <a class="region-pill" href="../index.html">Map</a>
+          <a class="region-pill" href="../kzn/index.html">KZN</a>
+          <a class="region-pill" href="../cape/index.html">Cape</a>
+          <a class="region-pill" href="../vaal/index.html">Vaal</a>
+          <a class="region-pill" href="./index.html" aria-current="true">Orange</a>
+          <a class="region-pill" href="../okavango/index.html">Okavango</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-head">
+      <h1>Theory: Mountain Snowmelt to the Atlantic Coast</h1>
+      <p>How Southern Africa's longest river connects high-altitude snow and rain in Lesotho to dry Karoo plains, Gariep Dam, and Alexander Bay.</p>
+      <div class="page-actions">
+        <a class="btn btn-primary" href="./index.html">&larr; Back to Orange Explorer</a>
+        <a class="btn" href="./glossary.html">Open Orange Glossary</a>
+        <a class="btn" href="../index.html">Southern Africa Map</a>
+      </div>
+    </header>
+
+    <section class="goals-panel" aria-label="Learner goals">
+      <h2>What You Should Be Able to Do</h2>
+      <ul id="learnerGoals" class="theory-list"></ul>
+    </section>
+
+    <section id="theoryCards" class="theory-grid" aria-label="Core water cycle stages in the Orange-Senqu Basin"></section>
+
+    <section class="journey-panel" aria-label="Three states of water across the basin">
+      <h2>Spotlight: Three States of Water in One River Basin</h2>
+      <p class="muted">The Orange–Senqu Basin is ideal for seeing solid, liquid, and gas water working together in the same catchment.</p>
+      <div class="journey-grid">
+        <div class="journey-step">
+          <strong>Solid (Snow &amp; Ice)</strong>
+          Winter snow in the Maloti-Drakensberg holds fresh water frozen on high peaks until spring warmth melts it slowly into headwater streams.
+        </div>
+        <div class="journey-step">
+          <strong>Liquid (Rivers &amp; Dams)</strong>
+          Meltwater and summer rain flow downhill into reservoirs like Gariep Dam, cross the Northern Cape, and enter the Atlantic at Alexander Bay.
+        </div>
+        <div class="journey-step">
+          <strong>Gas (Water Vapour)</strong>
+          Hot, dry winds over the Karoo and Richtersveld turn open river water into invisible water vapour that rises back into the atmosphere.
+        </div>
+      </div>
+      <div class="callout-box" style="margin-top:0.85rem;">
+        <strong>Cross-Basin Connection:</strong> Inter-basin transfer tunnels link the Orange–Senqu catchment to both the <a href="../vaal/theory.html">Vaal system</a> (for Gauteng) and the Eastern Cape.
+      </div>
+    </section>
+  </main>
+
+  <script src="./data.js"></script>
+  <script>
+    (function () {
+      const data = window.ORANGE_WATER_CYCLE_DATA;
+      if (!data) return;
+
+      const goalsList = document.getElementById("learnerGoals");
+      (data.learnerGoals || []).forEach((goal) => {
+        const li = document.createElement("li");
+        li.textContent = goal;
+        goalsList.appendChild(li);
+      });
+
+      const container = document.getElementById("theoryCards");
+      (data.theory || []).forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "theory-card";
+        card.id = item.id;
+        const points = Array.isArray(item.keyPoints)
+          ? `<ul class="theory-list">${item.keyPoints.map((p) => `<li>${p}</li>`).join("")}</ul>`
+          : "";
+        card.innerHTML = `
+          <span class="stage-pill">${item.id}</span>
+          <h2>${item.title}</h2>
+          <p>${item.summary}</p>
+          ${points}
+          ${item.kznExample ? `<div class="callout-box"><strong>Regional Link:</strong> ${item.kznExample}</div>` : ""}
+          ${item.misconception ? `<div class="misconception-box"><strong>Watch Out!</strong> ${item.misconception}</div>` : ""}
+        `;
+        container.appendChild(card);
+      });
+    })();
+  </script>
+</body>
+</html>

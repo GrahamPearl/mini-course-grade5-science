@@ -1,0 +1,51 @@
+{
+  "nodeId": "earth_surface_systems",
+  "depth": 1,
+  "title": "Earth's Surface Systems",
+  "subtitle": "How rocks, soil, water, air, and living things interact on the Earth's crust",
+  "summary": "The surface of the Earth is made up of rocks and soil. It supports life by providing habitats, nutrients, water, and air, and it constantly changes over long periods through weathering, erosion, and deposition.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Cross-section diagram showing Earth's surface, soil layer, sedimentary rock strata, water, and embedded fossils",
+  "hotspots": [
+    {
+      "targetNodeId": "soil_profiles_and_types",
+      "label": "Soil Profiles & Types",
+      "xPercent": 28,
+      "yPercent": 52
+    },
+    {
+      "targetNodeId": "sedimentary_rocks",
+      "label": "Sedimentary Rocks",
+      "xPercent": 55,
+      "yPercent": 68
+    },
+    {
+      "targetNodeId": "fossils_and_deep_time",
+      "label": "Fossils & Deep Time",
+      "xPercent": 78,
+      "yPercent": 74
+    }
+  ],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "What Makes Up the Surface?",
+      "body": "Earth's outer layer is a thin skin of solid rock covered in many places by soil and water. Living things depend on the thin layer where soil, air, water, and sunlight meet."
+    },
+    {
+      "type": "callout",
+      "heading": "System Connection",
+      "body": "Wind, rain, and rivers slowly break rocks into tiny pieces (weathering), move them (erosion), and settle them into layers that can form new rock and trap fossils over millions of years."
+    }
+  ],
+  "glossaryRefs": [
+    "biosphere",
+    "landform",
+    "weathering",
+    "erosion"
+  ],
+  "quizRefs": [
+    "q_root_01",
+    "q_root_02"
+  ]
+}

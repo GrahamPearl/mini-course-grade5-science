@@ -1,0 +1,31 @@
+{
+  "nodeId": "sandy_soil",
+  "depth": 3,
+  "title": "Sandy Soil",
+  "subtitle": "Large coarse grains with fast drainage",
+  "summary": "Sandy soil has big spaces between grains, so water drains through very quickly and it holds fewer nutrients.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Macro photograph of dry golden-brown sandy soil particles showing individual rounded quartz grains and large air gaps",
+  "hotspots": [
+    {
+      "targetNodeId": "grain_size_drainage",
+      "label": "Grain Size & Water Flow",
+      "xPercent": 50,
+      "yPercent": 50
+    }
+  ],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "Coarse Grains & Large Air Spaces",
+      "body": "Sand particles are much larger than silt or clay particles. They do not stick together well, which leaves wide gaps (pores) for air and water to pass straight through."
+    },
+    {
+      "type": "callout",
+      "heading": "How It Affects Plants",
+      "body": "Because water and dissolved nutrients wash away quickly, plants in sandy soil can dry out fast unless compost or humus is mixed in."
+    }
+  ],
+  "glossaryRefs": ["drainage", "permeability"],
+  "quizRefs": ["q_sandy_01", "q_sandy_02"]
+}

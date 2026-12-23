@@ -1,0 +1,23 @@
+{
+  "nodeId": "soil_profiles_and_types",
+  "terms": [
+    {
+      "id": "soil_profile",
+      "term": "Soil Profile",
+      "definition": "A vertical cross-section showing the different horizontal layers of soil from the surface down to solid bedrock.",
+      "example": "A riverbank cut revealing dark topsoil, brown subsoil, and rocky bedrock beneath."
+    },
+    {
+      "id": "humus",
+      "term": "Humus",
+      "definition": "Dark, rich organic matter formed when dead leaves, plants, and animals decay in the soil.",
+      "example": "Fallen leaves broken down by earthworms and microbes add humus to garden beds."
+    },
+    {
+      "id": "topsoil",
+      "term": "Topsoil",
+      "definition": "The uppermost layer of soil that contains the most humus, air, water, and plant roots.",
+      "example": "Farmers protect topsoil from erosion because it holds the nutrients crops need to grow."
+    }
+  ]
+}

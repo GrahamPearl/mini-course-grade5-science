@@ -1,0 +1,50 @@
+{
+  "nodeId": "soil_profiles_and_types",
+  "depth": 2,
+  "title": "Soil Profiles & Types",
+  "subtitle": "Topsoil, subsoil, bedrock, and the three main soil textures",
+  "summary": "Soil forms slowly from weathered rock mixed with organic matter (humus). Different mixes of sand, silt, clay, and humus give soils distinct drainage and fertility properties.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Vertical soil profile cross-section cut into a riverbank showing dark topsoil with roots, lighter brown subsoil, and weathered bedrock below",
+  "hotspots": [
+    {
+      "targetNodeId": "sandy_soil",
+      "label": "Sandy Soil",
+      "xPercent": 25,
+      "yPercent": 45
+    },
+    {
+      "targetNodeId": "clayey_soil",
+      "label": "Clayey Soil",
+      "xPercent": 50,
+      "yPercent": 60
+    },
+    {
+      "targetNodeId": "loamy_soil",
+      "label": "Loamy Soil & Humus",
+      "xPercent": 75,
+      "yPercent": 40
+    }
+  ],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "Layers of a Soil Profile",
+      "body": "A vertical cut through soil reveals distinct horizons: dark topsoil rich in humus and roots at the top, lighter subsoil with less organic matter in the middle, and solid weathered bedrock at the bottom."
+    },
+    {
+      "type": "callout",
+      "heading": "Why Texture Matters",
+      "body": "The ratio of large sand grains, medium silt particles, and microscopic clay particles determines how fast water drains, how much air reaches roots, and how easily plants absorb nutrients."
+    }
+  ],
+  "glossaryRefs": [
+    "soil_profile",
+    "humus",
+    "topsoil"
+  ],
+  "quizRefs": [
+    "q_soil_01",
+    "q_soil_02"
+  ]
+}

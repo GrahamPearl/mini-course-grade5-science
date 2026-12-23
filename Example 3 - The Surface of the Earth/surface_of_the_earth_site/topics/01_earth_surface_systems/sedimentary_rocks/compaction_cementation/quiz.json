@@ -1,0 +1,34 @@
+{
+  "nodeId": "compaction_cementation",
+  "title": "Compaction & Cementation — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_comp_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "What acts as the 'glue' that binds loose sediment grains into solid rock?",
+      "options": [
+        "Dissolved minerals crystallising between grains",
+        "Plant roots and leaves wrapping around sand",
+        "Sticky wet mud that never dries",
+        "Molten lava from volcanic eruptions"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dissolved minerals carried by groundwater crystallise between packed sediment grains, gluing them into solid rock."
+    },
+    {
+      "id": "q_comp_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "Which process directly reduces the empty space between sediment grains by squeezing out water?",
+      "options": [
+        "Compaction",
+        "Weathering",
+        "Erosion",
+        "Evaporation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Compaction squeezes particles tightly together under extreme pressure from above."
+    }
+  ]
+}

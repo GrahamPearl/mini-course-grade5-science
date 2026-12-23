@@ -1,0 +1,31 @@
+{
+  "nodeId": "deposition_process",
+  "depth": 3,
+  "title": "Deposition in Layers",
+  "subtitle": "Sediment settles when wind or water slows down",
+  "summary": "Rivers, wind, and waves drop carried sand, mud, and pebbles in flat layers at the bottom of lakes, deltas, and seas.",
+  "imageFile": "image.jpg",
+  "imageAlt": "River delta showing settling sand, silt, and gravel forming flat layers as the current slows",
+  "hotspots": [
+    {
+      "targetNodeId": "layer_order_principle",
+      "label": "Which Layer Is Oldest?",
+      "xPercent": 50,
+      "yPercent": 60
+    }
+  ],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "Slowing Currents Drop Sediment",
+      "body": "Fast-moving water can carry sand, pebbles, and mud. When water slows down entering a lake, ocean, or gentle river bend, it loses energy and drops its load in flat horizontal sheets."
+    },
+    {
+      "type": "callout",
+      "heading": "Natural Sorting",
+      "body": "Heavier pebbles and sand grains settle first near river mouths, while tiny mud and clay particles travel further and settle in calm, deep waters."
+    }
+  ],
+  "glossaryRefs": ["deposition", "sediment"],
+  "quizRefs": ["q_depo_01", "q_depo_02"]
+}

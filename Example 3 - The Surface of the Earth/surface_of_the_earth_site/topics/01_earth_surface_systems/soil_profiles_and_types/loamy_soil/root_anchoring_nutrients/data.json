@@ -1,0 +1,24 @@
+{
+  "nodeId": "root_anchoring_nutrients",
+  "depth": 4,
+  "title": "Root Anchoring & Nutrients",
+  "subtitle": "How living organisms enrich and hold soil together",
+  "summary": "Plant roots anchor soil against erosion while earthworms and microbes break down dead leaves into nutrient-rich humus.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Cross-section photograph of healthy grass roots gripping dark humus-rich loamy soil with a visible earthworm tunnel",
+  "hotspots": [],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "Roots Hold Soil in Place",
+      "body": "Fibrous plant roots form a dense underground network that binds loose soil crumbs together, preventing wind and rain from washing fertile topsoil away (erosion)."
+    },
+    {
+      "type": "callout",
+      "heading": "Earthworms and Soil Health",
+      "body": "Earthworms act as natural ploughs. They tunnel through loam, bringing air and water deep into the root zone, mixing dead organic matter, and enriching soil through nutrient-rich worm castings."
+    }
+  ],
+  "glossaryRefs": ["humus", "topsoil"],
+  "quizRefs": ["q_anchoring_01", "q_anchoring_02"]
+}

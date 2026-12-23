@@ -1,0 +1,30 @@
+{
+  "nodeId": "body_fossils",
+  "title": "Body Fossils — Theory",
+  "sections": [
+    {
+      "heading": "What Body Fossils Tell Scientists",
+      "body": "Body fossils show the shape, size, and structure of ancient organisms—helping scientists reconstruct skeletons, leaf shapes, and evolutionary relationships."
+    },
+    {
+      "heading": "Why Shells and Bones Dominate",
+      "body": "Soft tissue decays rapidly, whereas shells and bones resist breakdown long enough for sediment burial and mineralisation to occur."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_body_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Which item is a body fossil?",
+      "options": [
+        "A fossilized ammonite shell in shale",
+        "A dinosaur footprint in sandstone",
+        "An animal burrow in mud",
+        "A fossilised bird nest"
+      ],
+      "correctIndex": 0,
+      "explanation": "A shell is part of an organism's body, so its preserved remains are a body fossil."
+    }
+  ]
+}

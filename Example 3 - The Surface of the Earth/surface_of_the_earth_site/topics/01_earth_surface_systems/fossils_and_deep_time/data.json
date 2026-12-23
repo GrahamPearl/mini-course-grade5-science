@@ -1,0 +1,44 @@
+{
+  "nodeId": "fossils_and_deep_time",
+  "depth": 2,
+  "title": "Fossils & Deep Time",
+  "subtitle": "Preserved evidence of ancient plants and animals in rock layers",
+  "summary": "Fossils form when living things are buried quickly by sediment and preserved over millions of years. South Africa is world-famous for its rich Karoo and Cradle of Humankind fossil sites.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Karoo mudstone outcrop showing partially exposed fossilized ancient skeleton and leaf imprints beside a geologist hammer",
+  "hotspots": [
+    {
+      "targetNodeId": "body_fossils",
+      "label": "Body Fossils",
+      "xPercent": 32,
+      "yPercent": 55
+    },
+    {
+      "targetNodeId": "trace_fossils",
+      "label": "Trace Fossils",
+      "xPercent": 70,
+      "yPercent": 55
+    }
+  ],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "Two Main Categories of Fossils",
+      "body": "Body fossils preserve actual parts of an organism such as bones, teeth, shells, or leaves. Trace fossils preserve evidence of activity, including footprints, burrows, and nests."
+    },
+    {
+      "type": "callout",
+      "heading": "South African Fossil Heritage",
+      "body": "South Africa's Karoo Basin preserves ancient reptiles and plants from millions of years ago, while the Cradle of Humankind preserves crucial early hominin fossils."
+    }
+  ],
+  "glossaryRefs": [
+    "fossil",
+    "fossilisation",
+    "deep_time"
+  ],
+  "quizRefs": [
+    "q_fossil_01",
+    "q_fossil_02"
+  ]
+}

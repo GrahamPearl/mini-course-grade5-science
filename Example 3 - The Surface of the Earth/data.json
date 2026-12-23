@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "packId": "caps_gr5_nst_surface_of_the_earth",
+    "title": "The Surface of the Earth",
+    "curriculum": "CAPS",
+    "grade": 5,
+    "subject": "Natural Sciences and Technology",
+    "strand": "Planet Earth and Beyond",
+    "version": "1.0.0",
+    "maxDepth": 4
+  },
+  "rootNodeId": "earth_surface_systems",
+  "nodes": [
+    {
+      "id": "earth_surface_systems",
+      "parentId": null,
+      "depth": 1,
+      "title": "Earth's Surface Systems",
+      "subtitle": "How rocks, soil, water, air, and living things interact on the Earth's crust",
+      "summary": "The surface of the Earth is made up of rocks and soil. It supports life by providing habitats, nutrients, water, and air, and it constantly changes over long periods through weathering, erosion, and deposition.",
+      "zoomMedia": {
+        "type": "interactive-map",
+        "src": "assets/surface_of_the_earth_overview.svg",
+        "alt": "Cross-section diagram showing Earth's surface, soil layer, sedimentary rock strata, water, and embedded fossils",
+        "hotspots": [
+          {
+            "targetNodeId": "soil_profiles_and_types",
+            "label": "Soil Profiles & Types",
+            "xPercent": 28,
+            "yPercent": 52
+          },
+          {
+            "targetNodeId": "sedimentary_rocks",
+            "label": "Sedimentary Rocks",
+            "xPercent": 55,
+            "yPercent": 68
+          },
+          {
+            "targetNodeId": "fossils_and_deep_time",
+            "label": "Fossils & Deep Time",
+            "xPercent": 78,
+            "yPercent": 74
+          }
+        ]
+      },
+      "contentBlocks": [
+        {
+          "type": "keyConcept",
+          "heading": "What Makes Up the Surface?",
+          "body": "Earth's outer layer is a thin skin of solid rock covered in many places by soil and water. Living things depend on the thin layer where soil, air, water, and sunlight meet."
+        },
+        {
+          "type": "callout",
+          "heading": "System Connection",
+          "body": "Wind, rain, and rivers slowly break rocks into tiny pieces (weathering), move them (erosion), and settle them into layers that can form new rock and trap fossils over millions of years."
+        }
+      ],
+      "childNodeIds": [
+        "soil_profiles_and_types",
+        "sedimentary_rocks",
+        "fossils_and_deep_time"
+      ],
+      "glossaryRefs": [
+        "biosphere",
+        "landform",
+        "weathering",
+        "erosion"
+      ],
+      "quiz": [
+        {
+          "id": "q_root_01",
+          "type": "multiple_choice",
+          "difficulty": "foundation",
+          "prompt": "Which four basic elements on Earth's surface support most living things?",
+          "options": [
+            "Soil, air, water, and sunlight",
+            "Lava, metal, glass, and sand",
+            "Clay, fossils, coal, and wind",
+            "Ice, rock, salt, and shadow"
+          ],
+          "correctIndex": 0,
+          "explanation": "Living organisms on Earth rely on soil (for anchoring and nutrients), air, water, and sunlight."
+        },
+        {
+          "id": "q_root_02",
+          "type": "multiple_choice",
+          "difficulty": "application",
+          "prompt": "What is the slow process called when wind, water, and temperature changes break big rocks into smaller pieces?",
+          "options": [
+            "Compaction",
+            "Weathering",
+            "Fossilisation",
+            "Evaporation"
+          ],
+          "correctIndex": 1,
+          "explanation": "Weathering breaks down rocks into smaller particles that eventually help form soil and sediment."
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "biosphere": {
+      "term": "Biosphere",
+      "definition": "The part of Earth's surface, water, and air where living things exist.",
+      "example": "A grassland, a river, and the soil beneath them are all part of the biosphere."
+    },
+    "landform": {
+      "term": "Landform",
+      "definition": "A natural shape or feature on the Earth's surface.",
+      "example": "Mountains, valleys, plains, and cliffs are landforms."
+    },
+    "weathering": {
+      "term": "Weathering",
+      "definition": "The slow breaking down of rock into smaller pieces by wind, water, ice, or living things.",
+      "example": "Rainwater seeping into rock cracks and breaking fragments loose over time."
+    },
+    "erosion": {
+      "term": "Erosion",
+      "definition": "The movement of broken rock particles and soil from one place to another.",
+      "example": "A fast-flowing river carrying sand and pebbles downstream."
+    }
+  }
+}

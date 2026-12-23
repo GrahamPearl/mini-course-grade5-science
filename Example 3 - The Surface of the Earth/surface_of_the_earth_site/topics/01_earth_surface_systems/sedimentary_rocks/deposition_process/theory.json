@@ -1,0 +1,30 @@
+{
+  "nodeId": "deposition_process",
+  "title": "Deposition in Layers — Theory",
+  "sections": [
+    {
+      "heading": "How Deposition Happens",
+      "body": "Water and wind act as natural transport belts. Whenever their speed decreases, gravity pulls the carried sediment down. This creates thin, parallel horizontal blankets of material that accumulate over vast stretches of time."
+    },
+    {
+      "heading": "Forming New Strata",
+      "body": "As seasons change and floods come and go, new layers of different materials (such as mud following sand) are deposited on top of older layers, creating the distinctive stripes seen in sedimentary cliffs."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_depo_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "What causes sediment to settle out of moving water?",
+      "options": [
+        "Water speed slows down and loses carrying energy",
+        "The water boils and evaporates instantly",
+        "Fish push the sand into neat piles",
+        "The sun turns mud into liquid lava"
+      ],
+      "correctIndex": 0,
+      "explanation": "When water slows down, it can no longer keep particles suspended, causing them to settle due to gravity."
+    }
+  ]
+}

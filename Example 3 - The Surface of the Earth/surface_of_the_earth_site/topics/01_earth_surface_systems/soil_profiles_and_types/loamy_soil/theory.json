@@ -1,0 +1,30 @@
+{
+  "nodeId": "loamy_soil",
+  "title": "Loamy Soil & Humus — Theory",
+  "sections": [
+    {
+      "heading": "Why Plants Thrive in Loam",
+      "body": "Plant roots need three things underground: water, air, and mineral nutrients. Loamy soil provides all three without becoming bone-dry like pure sand or waterlogged like heavy clay."
+    },
+    {
+      "heading": "Living Soil Helpers",
+      "body": "Earthworms tunnel through loamy soil to mix organic matter and create air channels while bacteria and fungi decompose dead plant material into humus."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_loam_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Which mixture makes up loamy soil?",
+      "options": [
+        "Sand, silt, clay, and humus",
+        "Only pure pebbles and sand",
+        "Only solid bedrock and water",
+        "Only dry clay powder"
+      ],
+      "correctIndex": 0,
+      "explanation": "Loam is a balanced blend of sand, silt, clay, and nutrient-rich humus."
+    }
+  ]
+}

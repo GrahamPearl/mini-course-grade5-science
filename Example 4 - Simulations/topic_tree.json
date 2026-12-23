@@ -1,0 +1,62 @@
+{
+  "curriculum": "South African CAPS - Grade 5",
+  "subject": "Natural Sciences and Technology",
+  "level_1": {
+    "id": "gr5_ns",
+    "title": "Grade 5 Natural Sciences",
+    "level_2_strands": [
+      {
+        "id": "strand_1_life_and_living",
+        "title": "Life and Living (Term 1)",
+        "level_3_topics": [
+          {
+            "id": "food_chains_ecosystems",
+            "title": "Food Chains & Ecosystems",
+            "level_4_contexts": [
+              {
+                "id": "kruger_savanna",
+                "title": "Kruger National Park Savanna",
+                "level_5_simulations": [
+                  {
+                    "sim_id": "sim_1_kruger_food_chain",
+                    "title": "Sim 1: Kruger Savanna Food Chain Builder",
+                    "type": "food_chain_builder",
+                    "difficulty": "Grade 5 Baseline",
+                    "estimated_time_mins": 15,
+                    "data_file": "kruger_savanna_data.json"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "strand_2_matter_and_materials",
+        "title": "Matter and Materials (Term 2)",
+        "level_3_topics": [
+          {
+            "id": "metals_and_non_metals",
+            "title": "Properties of Metals & Non-Metals",
+            "level_4_contexts": [
+              {
+                "id": "sa_materials_test_rig",
+                "title": "South African Materials Testing Laboratory",
+                "level_5_simulations": [
+                  {
+                    "sim_id": "sim_2_metals_non_metals",
+                    "title": "Sim 2: Metals & Non-Metals Testing Rig",
+                    "type": "materials_test_rig",
+                    "difficulty": "Grade 5 CAPS Target",
+                    "estimated_time_mins": 20,
+                    "data_file": "matter_materials_data.json"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

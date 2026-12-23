@@ -1,0 +1,23 @@
+{
+  "nodeId": "sedimentary_rocks",
+  "terms": [
+    {
+      "id": "sediment",
+      "term": "Sediment",
+      "definition": "Loose pieces of weathered rock, sand, mud, pebbles, or shells carried and dropped by water, wind, or ice.",
+      "example": "Fine sand and pebbles settling on the bed of a slow-moving river."
+    },
+    {
+      "id": "strata",
+      "term": "Strata",
+      "definition": "Distinct horizontal layers of sedimentary rock stacked on top of one another.",
+      "example": "Visible bands of tan sandstone and grey shale along a cliff face."
+    },
+    {
+      "id": "sandstone",
+      "term": "Sandstone",
+      "definition": "A sedimentary rock formed when loose sand grains are pressed and cemented together over long periods.",
+      "example": "Warm tan sandstone cliffs common across parts of South Africa."
+    }
+  ]
+}

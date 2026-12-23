@@ -1,0 +1,17 @@
+{
+  "nodeId": "root_anchoring_nutrients",
+  "terms": [
+    {
+      "id": "humus",
+      "term": "Humus",
+      "definition": "Dark, decayed organic matter in soil made from decomposed plant and animal material.",
+      "example": "Earthworms breaking down fallen grass roots and leaves produce fertile humus."
+    },
+    {
+      "id": "topsoil",
+      "term": "Topsoil",
+      "definition": "The uppermost, most fertile layer of soil where roots and living soil organisms are most active.",
+      "example": "The dark, root-rich upper 20 cm of grassland soil."
+    }
+  ]
+}

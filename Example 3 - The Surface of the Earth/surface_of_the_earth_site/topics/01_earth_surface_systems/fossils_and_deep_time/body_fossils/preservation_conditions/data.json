@@ -1,0 +1,24 @@
+{
+  "nodeId": "preservation_conditions",
+  "depth": 4,
+  "title": "Conditions for Fossilisation",
+  "subtitle": "Why rapid burial and low oxygen matter",
+  "summary": "Most dead organisms decay completely. Fossils form best when remains are buried quickly in fine mud or silt without oxygen and slowly replaced by minerals.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Fish skeleton settling into fine soft mud beneath calm water as silt covers it",
+  "hotspots": [],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "Rapid Burial First",
+      "body": "Floods, mudslides, or calm lake silt can cover remains quickly, shielding them from scavengers, waves, and sun."
+    },
+    {
+      "type": "callout",
+      "heading": "Low Oxygen & Time",
+      "body": "Fine-grained sediment limits oxygen so bacteria break down tissue much more slowly, giving minerals time to preserve the remains."
+    }
+  ],
+  "glossaryRefs": ["fossilisation", "mineralisation"],
+  "quizRefs": ["q_pres_01", "q_pres_02"]
+}

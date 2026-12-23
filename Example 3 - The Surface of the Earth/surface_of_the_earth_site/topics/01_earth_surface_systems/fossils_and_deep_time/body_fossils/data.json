@@ -1,0 +1,31 @@
+{
+  "nodeId": "body_fossils",
+  "depth": 3,
+  "title": "Body Fossils",
+  "subtitle": "Preserved bones, teeth, shells, and leaves",
+  "summary": "Body fossils are the actual remains or mineralized copies of an organism's body parts.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Mineralized fossilized ammonite shell and fern leaf embedded in fine-grained grey shale",
+  "hotspots": [
+    {
+      "targetNodeId": "preservation_conditions",
+      "label": "How Preservation Happens",
+      "xPercent": 50,
+      "yPercent": 50
+    }
+  ],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "Hard vs. Soft Parts",
+      "body": "Bones, teeth, shells, and woody stems survive fossilisation much more often than soft organs because minerals can replace or coat hard structures before they rot."
+    },
+    {
+      "type": "callout",
+      "heading": "Moulds, Casts & Mineralisation",
+      "body": "Sometimes a shell dissolves and leaves a hollow impression (mould); when minerals fill that space, a solid copy (cast) forms."
+    }
+  ],
+  "glossaryRefs": ["body_fossil", "mineralisation"],
+  "quizRefs": ["q_body_01", "q_body_02"]
+}

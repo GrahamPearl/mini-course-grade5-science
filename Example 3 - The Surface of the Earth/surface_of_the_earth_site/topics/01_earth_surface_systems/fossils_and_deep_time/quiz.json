@@ -1,0 +1,48 @@
+{
+  "nodeId": "fossils_and_deep_time",
+  "title": "Fossils & Deep Time — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_fossil_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Why does rapid burial in fine mud help a fossil form?",
+      "options": [
+        "It keeps oxygen and scavengers away so decay slows down",
+        "It melts the bones into liquid lava",
+        "It washes the remains out into the open air",
+        "It turns mud into sandy soil overnight"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quick burial protects remains from scavengers and oxygen, giving minerals time to preserve them."
+    },
+    {
+      "id": "q_fossil_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "Which of the following is an example of a trace fossil?",
+      "options": [
+        "A dinosaur footprint pressed into hardened sandstone",
+        "A fossilized shark tooth",
+        "A mineralized ammonite shell",
+        "A preserved fern leaf"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trace fossils record animal activity (like footprints or burrows) rather than actual body parts."
+    },
+    {
+      "id": "q_fossil_03",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "In which type of rock are fossils almost always found?",
+      "options": [
+        "Sedimentary rock",
+        "Molten lava",
+        "Pure quartz crystal",
+        "Loose beach sand"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sedimentary rock forms in layers at Earth's surface without extreme heat, allowing remains and tracks to survive."
+    }
+  ]
+}

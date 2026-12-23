@@ -1,0 +1,30 @@
+{
+  "nodeId": "earth_surface_systems",
+  "title": "Earth's Surface Systems — Theory",
+  "sections": [
+    {
+      "heading": "The Thin Zone of Life",
+      "body": "Most life on Earth exists where rock, soil, water, air, and sunlight overlap. Soil anchors plant roots and stores moisture, while weathering gradually supplies fresh mineral grains."
+    },
+    {
+      "heading": "From Surface Change to the Rock Record",
+      "body": "Weathering breaks rock down, erosion transports the fragments, and deposition lays them in horizontal sheets. Over long timescales, these layers become sedimentary rock and can preserve fossils."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_root_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Which four basic elements on Earth's surface support most living things?",
+      "options": [
+        "Soil, air, water, and sunlight",
+        "Lava, metal, glass, and sand",
+        "Clay, fossils, coal, and wind",
+        "Ice, rock, salt, and shadow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Living organisms on Earth rely on soil (for anchoring and nutrients), air, water, and sunlight."
+    }
+  ]
+}

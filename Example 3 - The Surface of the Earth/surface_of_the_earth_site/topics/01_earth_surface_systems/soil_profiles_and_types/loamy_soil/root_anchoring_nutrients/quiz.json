@@ -1,0 +1,34 @@
+{
+  "nodeId": "root_anchoring_nutrients",
+  "title": "Root Anchoring & Nutrients — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_anchoring_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "How do plant roots directly protect topsoil on a hillside?",
+      "options": [
+        "They weave an underground net that anchors soil against erosion",
+        "They turn the soil into solid rock instantly",
+        "They stop all rainwater from ever reaching the ground",
+        "They dissolve loose soil particles into water"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plant roots bind loose soil crumbs together, forming a natural mesh that holds topsoil against wind and runoff."
+    },
+    {
+      "id": "q_anchoring_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "Why are earthworm tunnels beneficial to plant roots in loamy soil?",
+      "options": [
+        "They create pathways for air, water, and new roots to penetrate deeper",
+        "They fill the soil with hard cement",
+        "They stop roots from absorbing any water",
+        "They cause the soil to dry out completely"
+      ],
+      "correctIndex": 0,
+      "explanation": "Worm burrows act as natural channels that aerate the soil, allow water to soak in, and give roots space to grow."
+    }
+  ]
+}

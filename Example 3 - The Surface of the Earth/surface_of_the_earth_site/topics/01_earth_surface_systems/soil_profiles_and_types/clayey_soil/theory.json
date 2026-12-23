@@ -1,0 +1,30 @@
+{
+  "nodeId": "clayey_soil",
+  "title": "Clayey Soil — Theory",
+  "sections": [
+    {
+      "heading": "Why Clay Holds Water",
+      "body": "Clayey soil has tiny spaces between particles that hold water tightly. This high water retention helps prevent drying out quickly, though too much water can drown plant roots."
+    },
+    {
+      "heading": "Cracking When Dry",
+      "body": "As clayey soil loses moisture in hot weather, the tightly packed particles shrink together, creating hard crusts and surface cracks."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_clay_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "What happens to clayey soil when it becomes wet?",
+      "options": [
+        "It feels sticky and holds water tightly",
+        "It turns into loose dry gravel",
+        "Water drains straight through in seconds",
+        "It floats away like dust"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tiny clay particles bind water tightly, making wet clay smooth, heavy, and sticky."
+    }
+  ]
+}

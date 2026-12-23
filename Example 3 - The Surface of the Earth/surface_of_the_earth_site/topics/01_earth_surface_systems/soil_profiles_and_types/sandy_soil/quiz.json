@@ -1,0 +1,29 @@
+{
+  "nodeId": "sandy_soil",
+  "title": "Sandy Soil — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_sandy_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Why does water drain very quickly through sandy soil?",
+      "options": [
+        "Its large grains leave wide gaps between particles",
+        "It is made of sticky wet clay",
+        "It contains too much humus",
+        "It has no air spaces at all"
+      ],
+      "correctIndex": 0,
+      "explanation": "Large sand grains create wide pore spaces that let gravity pull water downward quickly."
+    },
+    {
+      "id": "q_sandy_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "How does sandy soil usually feel when rubbed between your fingers?",
+      "options": ["Smooth and soapy", "Gritty and loose", "Sticky like paste", "Hard like glass"],
+      "correctIndex": 1,
+      "explanation": "Because sand particles are relatively large and coarse, sandy soil feels gritty."
+    }
+  ]
+}

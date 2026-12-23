@@ -1,0 +1,48 @@
+{
+  "nodeId": "earth_surface_systems",
+  "title": "Earth's Surface Systems — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_root_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Which four basic elements on Earth's surface support most living things?",
+      "options": [
+        "Soil, air, water, and sunlight",
+        "Lava, metal, glass, and sand",
+        "Clay, fossils, coal, and wind",
+        "Ice, rock, salt, and shadow"
+      ],
+      "correctIndex": 0,
+      "explanation": "Living organisms on Earth rely on soil (for anchoring and nutrients), air, water, and sunlight."
+    },
+    {
+      "id": "q_root_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "What is the slow process called when wind, water, and temperature changes break big rocks into smaller pieces?",
+      "options": [
+        "Compaction",
+        "Weathering",
+        "Fossilisation",
+        "Evaporation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Weathering breaks down rocks into smaller particles that eventually help form soil and sediment."
+    },
+    {
+      "id": "q_root_03",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "Which term best describes a river carrying sand and mud away from a hillside?",
+      "options": [
+        "Erosion",
+        "Cementation",
+        "Biosphere",
+        "Mineralisation"
+      ],
+      "correctIndex": 0,
+      "explanation": "Erosion is the transport of weathered rock and soil particles from one location to another."
+    }
+  ]
+}

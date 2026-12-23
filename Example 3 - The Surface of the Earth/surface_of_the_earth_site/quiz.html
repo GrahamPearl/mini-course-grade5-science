@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz — The Surface of the Earth</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="quiz">
+  <header class="topbar">
+    <div class="brand">
+      <span class="badge">CAPS Gr 5 NST</span>
+      <h1 id="site-title">The Surface of the Earth</h1>
+    </div>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a id="nav-topic" href="index.html">Explorer</a>
+      <a id="nav-glossary" href="glossary.html">Glossary</a>
+      <a id="nav-theory" href="theory.html">Theory</a>
+      <a id="nav-quiz" href="quiz.html" class="active">Quiz</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Topic Tree">
+      <h2>Topic Tree</h2>
+      <div id="topic-tree"></div>
+    </aside>
+
+    <main class="content">
+      <nav id="breadcrumbs" class="breadcrumbs" aria-label="Breadcrumb"></nav>
+
+      <section class="page-header">
+        <span id="node-depth" class="depth-pill">Quiz</span>
+        <h2 id="quiz-title">Topic Quiz</h2>
+        <p id="quiz-subtitle" class="subtitle">Assessment questions loaded dynamically for the selected topic.</p>
+        <div class="quiz-actions">
+          <a id="back-to-theory" class="btn-secondary" href="theory.html">Back to Theory</a>
+          <button id="submit-quiz-btn" type="button" class="btn-primary">Submit Quiz</button>
+          <button id="reset-quiz-btn" type="button" class="btn-secondary" hidden>Retake Quiz</button>
+        </div>
+      </section>
+
+      <section id="quiz-score-banner" class="score-banner" hidden aria-live="polite"></section>
+
+      <section id="quiz-questions" class="quiz-list"></section>
+    </main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

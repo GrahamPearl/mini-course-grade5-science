@@ -1,0 +1,30 @@
+{
+  "nodeId": "preservation_conditions",
+  "title": "Conditions for Fossilisation — Theory",
+  "sections": [
+    {
+      "heading": "The Fossilisation Bottleneck",
+      "body": "On land, decay and scavengers usually recycle dead organisms completely. Preservation requires an unusual chain of events: quick burial, low oxygen, stable sediment, and mineral-rich water."
+    },
+    {
+      "heading": "Why Fine Sediment Wins",
+      "body": "Fine mud and silt seal out air and capture delicate details far better than coarse, shifting gravel."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_pres_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Which environment gives the best chance for fossilisation?",
+      "options": [
+        "Rapid burial in fine mud with low oxygen",
+        "Exposed on a sunny rocky ridge for decades",
+        "Inside flowing molten magma",
+        "Constantly churned by strong surf"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quick burial in fine sediment slows decay and protects remains long enough for preservation."
+    }
+  ]
+}

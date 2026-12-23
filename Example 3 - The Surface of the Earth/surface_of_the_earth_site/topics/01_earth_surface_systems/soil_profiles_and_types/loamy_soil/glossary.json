@@ -1,0 +1,17 @@
+{
+  "nodeId": "loamy_soil",
+  "terms": [
+    {
+      "id": "humus",
+      "term": "Humus",
+      "definition": "Dark, rich organic matter formed when dead leaves, plants, and animals decay in the soil.",
+      "example": "Decayed leaves in a garden bed turn into crumbly black humus."
+    },
+    {
+      "id": "loam",
+      "term": "Loam",
+      "definition": "A balanced mixture of sand, silt, clay, and humus that is ideal for growing most plants.",
+      "example": "Dark, crumbly garden topsoil that drains well yet stays slightly moist."
+    }
+  ]
+}

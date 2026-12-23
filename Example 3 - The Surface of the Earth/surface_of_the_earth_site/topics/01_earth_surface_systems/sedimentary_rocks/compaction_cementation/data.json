@@ -1,0 +1,31 @@
+{
+  "nodeId": "compaction_cementation",
+  "depth": 3,
+  "title": "Compaction & Cementation",
+  "subtitle": "Turning loose mud and sand into solid rock",
+  "summary": "The weight of upper layers squeezes water out (compaction) while natural minerals glue the grains together (cementation).",
+  "imageFile": "image.jpg",
+  "imageAlt": "Macro view of sandstone rock edge showing tightly pressed sand grains bound by natural mineral cement",
+  "hotspots": [
+    {
+      "targetNodeId": "layer_order_principle",
+      "label": "Deep Layer Pressure",
+      "xPercent": 50,
+      "yPercent": 50
+    }
+  ],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "Step 1: Compaction (Squeezing)",
+      "body": "As new sediment piles on top, the heavy weight presses down on the lower layers. Water is squeezed out from between the grains, packing them very tightly."
+    },
+    {
+      "type": "callout",
+      "heading": "Step 2: Cementation (Gluing)",
+      "body": "Groundwater carrying dissolved minerals (like silica, calcite, or iron) seeps through the remaining tiny spaces. These minerals crystallise and act like natural glue, sticking the grains into solid rock."
+    }
+  ],
+  "glossaryRefs": ["compaction", "cementation"],
+  "quizRefs": ["q_comp_01", "q_comp_02"]
+}

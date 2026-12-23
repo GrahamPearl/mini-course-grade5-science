@@ -1,0 +1,31 @@
+{
+  "nodeId": "grain_size_drainage",
+  "depth": 4,
+  "title": "Grain Size & Water Flow",
+  "subtitle": "Comparing pore spaces in sand, silt, and clay",
+  "summary": "Larger particles leave wider gaps so gravity pulls water down rapidly, whereas microscopic clay particles trap water tightly.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Side-by-side scientific bench photograph of three clear glass funnels holding sandy, loamy, and clayey soil with graduated cylinders underneath showing different amounts of drained water",
+  "hotspots": [],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "Why Pore Size Controls Drainage",
+      "body": "Sand grains are relatively large and round, leaving wide gaps (pores) between them. When water is poured onto sandy soil, gravity pulls it straight through quickly. Clay particles are microscopic and pack tightly together, leaving tiny pores that hold water back."
+    },
+    {
+      "type": "callout",
+      "heading": "Comparing the Three Soil Types",
+      "body": "In a drainage test using equal amounts of water: sandy soil lets the most water drain through in the shortest time, loamy soil drains steadily while staying moist, and clayey soil lets very little water pass through."
+    }
+  ],
+  "glossaryRefs": [
+    "drainage",
+    "permeability",
+    "water_retention"
+  ],
+  "quizRefs": [
+    "q_grain_01",
+    "q_grain_02"
+  ]
+}

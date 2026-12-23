@@ -1,0 +1,17 @@
+{
+  "nodeId": "preservation_conditions",
+  "terms": [
+    {
+      "id": "fossilisation",
+      "term": "Fossilisation",
+      "definition": "The rare, slow process in which buried remains or traces are preserved in rock over geological time.",
+      "example": "Rapid mud burial followed by mineralisation in a lakebed."
+    },
+    {
+      "id": "mineralisation",
+      "term": "Mineralisation",
+      "definition": "Replacement or infilling of buried organic structures by dissolved minerals.",
+      "example": "Silica or calcite preserving fine shell and bone details."
+    }
+  ]
+}

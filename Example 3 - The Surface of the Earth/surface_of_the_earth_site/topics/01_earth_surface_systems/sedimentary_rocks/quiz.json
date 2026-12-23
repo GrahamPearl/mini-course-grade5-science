@@ -1,0 +1,48 @@
+{
+  "nodeId": "sedimentary_rocks",
+  "title": "Sedimentary Rocks — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_rock_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "What are the horizontal layers visible inside a sedimentary rock cliff called?",
+      "options": [
+        "Strata",
+        "Humus",
+        "Topsoil",
+        "Biosphere"
+      ],
+      "correctIndex": 0,
+      "explanation": "Strata are the stacked layers formed as sediment is deposited over long periods."
+    },
+    {
+      "id": "q_rock_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "In an undisturbed cliff of sedimentary rock strata, where is the oldest layer found?",
+      "options": [
+        "At the very top",
+        "At the very bottom",
+        "In the middle layer only",
+        "All layers formed on the exact same day"
+      ],
+      "correctIndex": 1,
+      "explanation": "Newer sediment always settles on top of earlier layers, so the oldest undisturbed layer lies at the bottom."
+    },
+    {
+      "id": "q_rock_03",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "Which process squeezes water out of buried sediment layers due to the weight of rock above?",
+      "options": [
+        "Weathering",
+        "Evaporation",
+        "Compaction",
+        "Erosion"
+      ],
+      "correctIndex": 2,
+      "explanation": "Compaction presses loose grains closer together under the weight of overlying layers before minerals cement them."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "nodeId": "fossils_and_deep_time",
+  "title": "Fossils & Deep Time — Theory",
+  "sections": [
+    {
+      "heading": "Why Fossilisation Is Rare",
+      "body": "Most dead organisms are eaten by scavengers or decay quickly when exposed to air. Fossilisation happens best when remains are buried rapidly in fine mud or silt with little oxygen."
+    },
+    {
+      "heading": "Reading Past Environments",
+      "body": "Fossils act as clues to ancient habitats. Finding fossilized sea shells high in a mountain layer tells scientists that the area was once covered by water."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_fossil_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Why does rapid burial in fine mud help a fossil form?",
+      "options": [
+        "It keeps oxygen and scavengers away so decay slows down",
+        "It melts the bones into liquid lava",
+        "It washes the remains out into the open air",
+        "It turns mud into sandy soil overnight"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quick burial protects remains from scavengers and oxygen, giving minerals time to preserve them."
+    }
+  ]
+}

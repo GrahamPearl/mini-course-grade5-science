@@ -1,0 +1,31 @@
+{
+  "nodeId": "clayey_soil",
+  "depth": 3,
+  "title": "Clayey Soil",
+  "subtitle": "Tiny packed particles that hold water tightly",
+  "summary": "Clayey soil feels sticky when wet and hard when dry. Its tiny particles pack tightly together, slowing water drainage.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Close-up photograph of wet reddish-brown clayey soil clumps beside dried cracked clay",
+  "hotspots": [
+    {
+      "targetNodeId": "grain_size_drainage",
+      "label": "Compare Water Retention",
+      "xPercent": 50,
+      "yPercent": 50
+    }
+  ],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "Microscopic Particles & Slow Drainage",
+      "body": "Clay particles are extremely small and flat. They pack so tightly together that water moves through very slowly and often pools near the surface."
+    },
+    {
+      "type": "callout",
+      "heading": "Wet vs. Dry Behaviour",
+      "body": "When wet, clayey soil becomes heavy and sticky; when it dries out, it shrinks and forms hard clumps with deep cracks."
+    }
+  ],
+  "glossaryRefs": ["water_retention"],
+  "quizRefs": ["q_clay_01", "q_clay_02"]
+}

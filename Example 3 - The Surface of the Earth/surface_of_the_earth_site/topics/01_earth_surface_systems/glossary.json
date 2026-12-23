@@ -1,0 +1,29 @@
+{
+  "nodeId": "earth_surface_systems",
+  "terms": [
+    {
+      "id": "biosphere",
+      "term": "Biosphere",
+      "definition": "The part of Earth's surface, water, and air where living things exist.",
+      "example": "A grassland, a river, and the soil beneath them are all part of the biosphere."
+    },
+    {
+      "id": "landform",
+      "term": "Landform",
+      "definition": "A natural shape or feature on the Earth's surface.",
+      "example": "Mountains, valleys, plains, and cliffs are landforms."
+    },
+    {
+      "id": "weathering",
+      "term": "Weathering",
+      "definition": "The slow breaking down of rock into smaller pieces by wind, water, ice, or living things.",
+      "example": "Rainwater seeping into rock cracks and breaking fragments loose over time."
+    },
+    {
+      "id": "erosion",
+      "term": "Erosion",
+      "definition": "The movement of broken rock particles and soil from one place to another.",
+      "example": "A fast-flowing river carrying sand and pebbles downstream."
+    }
+  ]
+}

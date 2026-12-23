@@ -1,0 +1,30 @@
+{
+  "nodeId": "soil_profiles_and_types",
+  "title": "Soil Profiles & Types — Theory",
+  "sections": [
+    {
+      "heading": "How Soil Forms Over Time",
+      "body": "Weathering breaks solid bedrock into smaller mineral grains. Over hundreds to thousands of years, dead plants and animals decay into humus and mix with those grains, water, and air to create fertile soil."
+    },
+    {
+      "heading": "Comparing the Three Main Soil Types",
+      "body": "Sandy soil has large grains with wide air spaces and drains quickly. Clayey soil has tiny, tightly packed particles that hold water tightly and feel sticky when wet. Loamy soil blends sand, silt, clay, and humus for balanced drainage and plant nutrition."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_soil_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Which layer of a soil profile contains the most humus and plant roots?",
+      "options": [
+        "Topsoil",
+        "Subsoil",
+        "Bedrock",
+        "Sandstone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Topsoil is the uppermost layer where decayed organic matter (humus) and plant roots are concentrated."
+    }
+  ]
+}

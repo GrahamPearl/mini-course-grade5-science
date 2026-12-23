@@ -1,0 +1,30 @@
+{
+  "nodeId": "sedimentary_rocks",
+  "title": "Sedimentary Rocks — Theory",
+  "sections": [
+    {
+      "heading": "The Four-Step Formation Sequence",
+      "body": "Sedimentary rock forms through weathering (breaking rock apart), erosion (moving fragments), deposition (dropping fragments in layers), and compaction plus cementation (pressing and gluing layers into solid rock)."
+    },
+    {
+      "heading": "Why Fossils Appear in Sedimentary Rock",
+      "body": "Because sediments settle gently in layers without extreme melting heat, dead plants, bones, shells, and footprints can be buried and preserved inside sedimentary strata."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_rock_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "What are the horizontal layers visible inside a sedimentary rock cliff called?",
+      "options": [
+        "Strata",
+        "Humus",
+        "Topsoil",
+        "Biosphere"
+      ],
+      "correctIndex": 0,
+      "explanation": "Strata are the stacked layers formed as sediment is deposited over long periods."
+    }
+  ]
+}

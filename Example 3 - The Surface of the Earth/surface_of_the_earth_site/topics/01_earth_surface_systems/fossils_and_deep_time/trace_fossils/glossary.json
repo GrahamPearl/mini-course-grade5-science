@@ -1,0 +1,11 @@
+{
+  "nodeId": "trace_fossils",
+  "terms": [
+    {
+      "id": "trace_fossil",
+      "term": "Trace Fossil",
+      "definition": "Preserved evidence of an ancient organism's behaviour or movement—such as footprints, burrows, trails, or nests—rather than its body.",
+      "example": "Three-toed dinosaur trackways hardened in sandstone."
+    }
+  ]
+}

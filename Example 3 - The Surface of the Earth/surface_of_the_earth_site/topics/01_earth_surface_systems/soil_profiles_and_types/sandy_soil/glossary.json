@@ -1,0 +1,17 @@
+{
+  "nodeId": "sandy_soil",
+  "terms": [
+    {
+      "id": "drainage",
+      "term": "Drainage",
+      "definition": "How quickly water moves downward through the spaces in a soil.",
+      "example": "Sandy soil has very fast drainage because its particles leave large gaps."
+    },
+    {
+      "id": "permeability",
+      "term": "Permeability",
+      "definition": "The ability of soil or rock to let water and air pass through it.",
+      "example": "Coarse sand has high permeability compared to tightly packed clay."
+    }
+  ]
+}

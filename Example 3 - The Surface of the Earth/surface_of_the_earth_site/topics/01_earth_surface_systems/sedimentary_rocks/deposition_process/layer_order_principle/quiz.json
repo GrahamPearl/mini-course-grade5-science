@@ -1,0 +1,34 @@
+{
+  "nodeId": "layer_order_principle",
+  "title": "Oldest at the Bottom — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_order_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "If you look at an undisturbed stack of four rock layers, where is the oldest layer located?",
+      "options": [
+        "At the very bottom (Layer 1)",
+        "At the very top (Layer 4)",
+        "Exactly in the middle",
+        "Layer age has no connection to position"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because each new layer settles on top of existing layers, the bottom layer was deposited first and is the oldest."
+    },
+    {
+      "id": "q_order_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "If a geologist finds a fossilized footprint in a lower layer and a fossilized tooth in the layer directly above it, which event happened earliest?",
+      "options": [
+        "The footprint was made first",
+        "The tooth was buried first",
+        "Both happened at the exact same moment",
+        "The top layer must have formed before the bottom layer"
+      ],
+      "correctIndex": 0,
+      "explanation": "The lower layer was deposited before the upper layer, meaning the footprint in the bottom layer is older than the tooth above it."
+    }
+  ]
+}

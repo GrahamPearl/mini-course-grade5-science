@@ -1,0 +1,34 @@
+{
+  "nodeId": "trace_fossils",
+  "title": "Trace Fossils — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_trace_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "What do trace fossils mainly record?",
+      "options": [
+        "Ancient behaviour or movement, such as footprints or burrows",
+        "Only the chemical colour of living skin",
+        "Modern factory tools",
+        "Volcanic gas bubbles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trace fossils preserve signs of activity (tracks, burrows, nests) rather than body parts."
+    },
+    {
+      "id": "q_trace_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "What can a line of fossilised footprints tell scientists?",
+      "options": [
+        "How an animal moved and its approximate stride spacing",
+        "The exact temperature of the Earth's core",
+        "Whether a plant had flowers",
+        "How fast a river evaporated"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trackways reveal stride length, direction, and whether animals travelled alone or in groups."
+    }
+  ]
+}

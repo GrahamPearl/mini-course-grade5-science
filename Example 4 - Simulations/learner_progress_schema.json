@@ -1,0 +1,49 @@
+{
+  "school_context": {
+    "system": "South African LAN Classroom Network",
+    "curriculum_phase": "Intermediate Phase (Grade 5)",
+    "local_storage_key": "gr5_ns_explorer_progress"
+  },
+  "learner_profile_schema": {
+    "learner_id": "string (unique LAN identifier)",
+    "learner_name": "string",
+    "grade_class": "string (e.g., 5A, 5B)",
+    "current_strand": "strand_1_life_and_living",
+    "overall_completion_pct": "number (0-100)"
+  },
+  "simulation_progress_schema": {
+    "sim_id": "sim_1_kruger_food_chain",
+    "status": "not_started | in_progress | completed",
+    "tasks": [
+      {
+        "task_id": "task_1_simple_chain",
+        "completed": "boolean",
+        "attempts": "integer",
+        "time_taken_seconds": "integer",
+        "score_awarded": "integer (0-100)",
+        "stars": "integer (1-3)",
+        "last_attempt_sequence": ["string (organism_ids)"]
+      },
+      {
+        "task_id": "task_2_predator_chain",
+        "completed": "boolean",
+        "attempts": "integer",
+        "time_taken_seconds": "integer",
+        "score_awarded": "integer (0-100)",
+        "stars": "integer (1-3)",
+        "last_attempt_sequence": ["string (organism_ids)"]
+      },
+      {
+        "task_id": "task_3_full_cycle",
+        "completed": "boolean",
+        "attempts": "integer",
+        "time_taken_seconds": "integer",
+        "score_awarded": "integer (0-100)",
+        "stars": "integer (1-3)",
+        "last_attempt_sequence": ["string (organism_ids)"]
+      }
+    ],
+    "total_sim_score": "integer (0-300)",
+    "badge_earned": "string ('Kruger Savanna Eco-Master')"
+  }
+}

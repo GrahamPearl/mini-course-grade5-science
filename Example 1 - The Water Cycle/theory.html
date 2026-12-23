@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAPS Theory — The Water Cycle (Grade 5 NST)</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    /* Page-local styling for distinct CAPS study cards and exam-tip reveals */
+    .theory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .theory-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--stage-color, var(--accent));
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      box-shadow: 0 6px 20px rgba(19, 34, 38, 0.06);
+      scroll-margin-top: 84px;
+    }
+
+    .stage-badge {
+      align-self: flex-start;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+      background: var(--stage-color, var(--accent));
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .theory-card h2 {
+      margin: 0;
+      font-size: 1.3rem;
+      line-height: 1.25;
+    }
+
+    .theory-summary {
+      margin: 0;
+      font-size: 0.98rem;
+      color: var(--ink);
+    }
+
+    .theory-points {
+      margin: 0;
+      padding-left: 1.2rem;
+      color: var(--ink);
+      font-size: 0.94rem;
+    }
+
+    .theory-points li + li {
+      margin-top: 0.3rem;
+    }
+
+    .kzn-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.92rem;
+    }
+
+    .kzn-box strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent-strong);
+      margin-bottom: 0.2rem;
+    }
+
+    .quick-check-wrap {
+      margin-top: auto;
+      padding-top: 0.35rem;
+    }
+
+    .exam-tip {
+      margin-top: 0.65rem;
+      padding: 0.8rem 0.9rem;
+      border-radius: 8px;
+      border-left: 4px solid var(--stage-color, var(--accent));
+      background: #f6faf9;
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+
+    .exam-tip[hidden] {
+      display: none;
+    }
+
+    .exam-tip strong {
+      color: var(--accent-strong);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand" href="./index.html">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <path d="M12 2.5C12 2.5 5 10.6 5 15.2C5 19.1 8.1 22 12 22C15.9 22 19 19.1 19 15.2C19 10.6 12 2.5 12 2.5Z" fill="#0f6b78" />
+          <path d="M9.5 15.5C9.5 17.1 10.6 18.3 12.2 18.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span>KZN Water Cycle (CAPS Gr. 5)</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="./index.html">Home / Explore</a></li>
+        <li><a href="./theory.html" aria-current="page">Theory</a></li>
+        <li><a href="./glossary.html">Glossary</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-head">
+      <h1>Examinable CAPS Theory: The Water Cycle</h1>
+      <p>Grade 5 Natural Sciences &amp; Technology study cards anchored to KwaZulu-Natal landscapes, with Quick Check exam prompts.</p>
+    </header>
+
+    <section id="theoryGrid" class="theory-grid" aria-label="Water cycle theory sections"></section>
+  </main>
+
+  <script src="./data.js"></script>
+  <script>
+    (function () {
+      const data = window.WATER_CYCLE_DATA;
+      const grid = document.getElementById("theoryGrid");
+      if (!data || !Array.isArray(data.theory) || !grid) return;
+
+      const stageStyles = {
+        evaporation: {
+          color: "#c86d14",
+          tag: "Stage 1 · Heat & Gas",
+          prompt: "Why does evaporation speed up on a hot, windy Durban beach day?",
+          tip: "State both factors: heat energy from the Sun gives surface water particles energy to escape as water vapour, and wind moves humid air away so more water can evaporate."
+        },
+        condensation: {
+          color: "#0f6b78",
+          tag: "Stage 2 · Cooling & Clouds",
+          prompt: "What change of state happens when rising water vapour forms clouds over KZN?",
+          tip: "Always name both states of matter: gas (water vapour) cools and condenses into tiny liquid water droplets—never say clouds are made of 'steam' or 'smoke' in a CAPS answer."
+        },
+        precipitation: {
+          color: "#2b5c8f",
+          tag: "Stage 3 · Falling Water",
+          prompt: "How can precipitation look different in KZN during summer versus winter?",
+          tip: "Link temperature to form: warm air produces liquid rain (common in coastal summer storms), while freezing high-altitude air on the Drakensberg can produce snow or hail."
+        },
+        collection: {
+          color: "#2c7a5b",
+          tag: "Stage 4 · Return & Storage",
+          prompt: "What are the two main paths rainwater takes after hitting the ground?",
+          tip: "Mention surface runoff (flowing into rivers like the uMngeni/Tugela, dams, wetlands, and the Indian Ocean) and infiltration (soaking into soil as groundwater)."
+        }
+      };
+
+      data.theory.forEach((section, index) => {
+        const meta = stageStyles[section.id] || {
+          color: "#0f6b78",
+          tag: `Stage ${index + 1}`,
+          prompt: `Recall the main process of ${section.title}.`,
+          tip: `Use clear CAPS terms and include a local example such as ${section.kznExample}`
+        };
+
+        const card = document.createElement("article");
+        card.className = "theory-card";
+        card.id = section.id;
+        card.style.setProperty("--stage-color", meta.color);
+
+        const pointsHtml = Array.isArray(section.keyPoints)
+          ? `<ul class="theory-points">${section.keyPoints.map((pt) => `<li>${pt}</li>`).join("")}</ul>`
+          : "";
+
+        const tipId = `tip-${section.id}`;
+
+        card.innerHTML = `
+          <span class="stage-badge">${meta.tag}</span>
+          <h2>${index + 1}. ${section.title}</h2>
+          <p class="theory-summary">${section.summary}</p>
+          ${pointsHtml}
+          <div class="kzn-box">
+            <strong>KwaZulu-Natal Example</strong>
+            <span>${section.kznExample}</span>
+          </div>
+          <div class="quick-check-wrap">
+            <button
+              type="button"
+              class="btn btn-primary"
+              aria-expanded="false"
+              aria-controls="${tipId}"
+            >Quick Check</button>
+            <div id="${tipId}" class="exam-tip" hidden>
+              <p><strong>Self-Check:</strong> ${meta.prompt}</p>
+              <p><strong>CAPS Exam Tip:</strong> ${meta.tip}</p>
+            </div>
+          </div>
+        `;
+
+        const btn = card.querySelector("button");
+        const tipBox = card.querySelector(`#${tipId}`);
+        btn.addEventListener("click", () => {
+          const isOpen = !tipBox.hidden;
+          tipBox.hidden = isOpen;
+          btn.setAttribute("aria-expanded", String(!isOpen));
+          btn.textContent = isOpen ? "Quick Check" : "Hide Exam Tip";
+        });
+
+        grid.appendChild(card);
+      });
+    })();
+  </script>
+</body>
+</html>

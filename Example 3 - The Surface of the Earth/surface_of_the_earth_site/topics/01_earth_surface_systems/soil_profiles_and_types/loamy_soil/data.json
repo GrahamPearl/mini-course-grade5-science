@@ -1,0 +1,31 @@
+{
+  "nodeId": "loamy_soil",
+  "depth": 3,
+  "title": "Loamy Soil & Humus",
+  "subtitle": "Balanced mixture ideal for plant roots",
+  "summary": "Loamy soil blends sand, silt, clay, and rich dark humus so it holds enough water and air for healthy plant growth.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Macro photograph of dark crumbly loamy garden soil held in hands with fine white plant roots and organic humus",
+  "hotspots": [
+    {
+      "targetNodeId": "root_anchoring_nutrients",
+      "label": "Roots & Nutrients",
+      "xPercent": 50,
+      "yPercent": 55
+    }
+  ],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "The Best of All Worlds",
+      "body": "Loam combines large sand grains (for drainage and air), medium silt, tiny clay particles (for holding moisture), and dark humus (for nutrients)."
+    },
+    {
+      "type": "callout",
+      "heading": "Powered by Humus",
+      "body": "Earthworms, fungi, and microbes break down dead leaves and roots into humus, keeping loamy soil soft, crumbly, and fertile."
+    }
+  ],
+  "glossaryRefs": ["humus", "loam"],
+  "quizRefs": ["q_loam_01", "q_loam_02"]
+}

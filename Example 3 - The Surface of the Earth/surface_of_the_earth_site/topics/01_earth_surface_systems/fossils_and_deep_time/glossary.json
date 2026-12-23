@@ -1,0 +1,23 @@
+{
+  "nodeId": "fossils_and_deep_time",
+  "terms": [
+    {
+      "id": "fossil",
+      "term": "Fossil",
+      "definition": "The preserved remains, impression, or trace of a plant or animal that lived long ago in Earth's past.",
+      "example": "A fossilized skeleton or leaf imprint found inside mudstone or shale."
+    },
+    {
+      "id": "fossilisation",
+      "term": "Fossilisation",
+      "definition": "The rare, slow process in which buried organic remains or traces are preserved in rock over millions of years.",
+      "example": "Rapid burial in fine mud slows decay and allows minerals to replace bone over time."
+    },
+    {
+      "id": "deep_time",
+      "term": "Deep Time",
+      "definition": "The vast timescale of millions to billions of years over which Earth's rocks, landscapes, and life have changed.",
+      "example": "Thick sedimentary rock cliffs in the Karoo represent millions of years of gradual deposition."
+    }
+  ]
+}

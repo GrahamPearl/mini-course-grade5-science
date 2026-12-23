@@ -1,0 +1,31 @@
+{
+  "nodeId": "trace_fossils",
+  "depth": 3,
+  "title": "Trace Fossils",
+  "subtitle": "Footprints, burrows, and nests left behind",
+  "summary": "Trace fossils record the activity or behaviour of ancient animals rather than their bones or shells.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Ancient three-toed dinosaur footprints pressed into hardened reddish-tan sandstone",
+  "hotspots": [
+    {
+      "targetNodeId": "preservation_conditions",
+      "label": "Rapid Burial Conditions",
+      "xPercent": 50,
+      "yPercent": 50
+    }
+  ],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "Behaviour Frozen in Stone",
+      "body": "Even when no bones survive, footprints, trackways, burrows, and feeding marks show how ancient animals walked, hunted, or lived in groups."
+    },
+    {
+      "type": "callout",
+      "heading": "Clues to Speed & Movement",
+      "body": "Spacing between fossilised footprints lets scientists estimate whether an animal was walking calmly or running."
+    }
+  ],
+  "glossaryRefs": ["trace_fossil"],
+  "quizRefs": ["q_trace_01", "q_trace_02"]
+}

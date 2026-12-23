@@ -1,0 +1,34 @@
+{
+  "nodeId": "body_fossils",
+  "title": "Body Fossils — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_body_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Which item is a body fossil?",
+      "options": [
+        "A fossilized ammonite shell in shale",
+        "A dinosaur footprint in sandstone",
+        "An animal burrow in mud",
+        "A fossilised bird nest"
+      ],
+      "correctIndex": 0,
+      "explanation": "A shell is part of an organism's body, so its preserved remains are a body fossil."
+    },
+    {
+      "id": "q_body_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "What happens during mineralisation?",
+      "options": [
+        "Groundwater minerals fill or replace buried remains over time",
+        "Wind blows bones across a desert",
+        "Sunlight bleaches shells white in a day",
+        "Lava melts fossils into glass"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mineralisation deposits minerals into or in place of buried remains, preserving their structure in rock."
+    }
+  ]
+}

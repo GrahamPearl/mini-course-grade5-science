@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glossary — The Water Cycle (CAPS Grade 5 NST)</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <style>
+    /* Page-local styling for glossary search bar, cards, and 4-field hierarchy */
+    .glossary-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.25rem;
+    }
+
+    .glossary-toolbar .search-bar {
+      margin-bottom: 0;
+      flex: 1 1 300px;
+    }
+
+    .glossary-count {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .glossary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 1rem;
+    }
+
+    .glossary-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem;
+      box-shadow: 0 4px 16px rgba(19, 34, 38, 0.05);
+    }
+
+    .glossary-term {
+      margin: 0;
+      font-size: 1.18rem;
+      color: var(--ink);
+    }
+
+    .glossary-pronunciation {
+      margin: 0;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent-strong);
+    }
+
+    .glossary-field {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .glossary-label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 0.12rem;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand" href="./index.html">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <path d="M12 2.5C12 2.5 5 10.6 5 15.2C5 19.1 8.1 22 12 22C15.9 22 19 19.1 19 15.2C19 10.6 12 2.5 12 2.5Z" fill="#0f6b78" />
+          <path d="M9.5 15.5C9.5 17.1 10.6 18.3 12.2 18.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span>KZN Water Cycle (CAPS Gr. 5)</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="./index.html">Home / Explore</a></li>
+        <li><a href="./theory.html">Theory</a></li>
+        <li><a href="./glossary.html" aria-current="page">Glossary</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-head">
+      <h1>Water Cycle Glossary</h1>
+      <p>Search CAPS Grade 5 Natural Sciences &amp; Technology terms by word, pronunciation, simple meaning, or formal definition.</p>
+    </header>
+
+    <div class="glossary-toolbar">
+      <label for="glossarySearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Search glossary terms</label>
+      <input
+        id="glossarySearch"
+        class="search-bar"
+        type="search"
+        placeholder="Filter terms (e.g., evaporation, gas, runoff)..."
+        autocomplete="off"
+      />
+      <span id="glossaryCount" class="glossary-count" role="status" aria-live="polite"></span>
+    </div>
+
+    <section id="glossaryGrid" class="glossary-grid" aria-label="Glossary terms"></section>
+  </main>
+
+  <script src="./data.js"></script>
+  <script>
+    (function () {
+      const data = window.WATER_CYCLE_DATA;
+      const grid = document.getElementById("glossaryGrid");
+      const searchInput = document.getElementById("glossarySearch");
+      const countLabel = document.getElementById("glossaryCount");
+      if (!data || !Array.isArray(data.glossary) || !grid || !searchInput) return;
+
+      const terms = [...data.glossary].sort((a, b) => a.word.localeCompare(b.word));
+
+      function escapeHtml(value) {
+        return String(value ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function renderGlossary(query) {
+        const q = query.trim().toLowerCase();
+        const filtered = q
+          ? terms.filter((item) =>
+              [item.word, item.pronunciation, item.meaning, item.definition]
+                .some((field) => String(field || "").toLowerCase().includes(q))
+            )
+          : terms;
+
+        countLabel.textContent = `${filtered.length} of ${terms.length} terms`;
+
+        if (filtered.length === 0) {
+          grid.innerHTML = `<div class="empty-state">No glossary terms match "<strong>${escapeHtml(query.trim())}</strong>".</div>`;
+          return;
+        }
+
+        grid.innerHTML = filtered
+          .map(
+            (item) => `
+              <article class="glossary-card">
+                <h2 class="glossary-term">${escapeHtml(item.word)}</h2>
+                <p class="glossary-pronunciation">/${escapeHtml(item.pronunciation)}/</p>
+                <p class="glossary-field">
+                  <span class="glossary-label">Simple Meaning</span>
+                  ${escapeHtml(item.meaning)}
+                </p>
+                <p class="glossary-field">
+                  <span class="glossary-label">Formal CAPS Definition</span>
+                  ${escapeHtml(item.definition)}
+                </p>
+              </article>
+            `
+          )
+          .join("");
+      }
+
+      searchInput.addEventListener("input", (event) => {
+        renderGlossary(event.target.value);
+      });
+
+      renderGlossary("");
+    })();
+  </script>
+</body>
+</html>

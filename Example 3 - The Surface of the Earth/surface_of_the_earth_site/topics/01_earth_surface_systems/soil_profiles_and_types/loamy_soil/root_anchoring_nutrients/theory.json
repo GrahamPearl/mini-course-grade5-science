@@ -1,0 +1,30 @@
+{
+  "nodeId": "root_anchoring_nutrients",
+  "title": "Root Anchoring & Nutrients — Theory",
+  "sections": [
+    {
+      "heading": "Root Binding and Erosion Prevention",
+      "body": "When rain falls on bare earth, soil particles are easily dislodged and washed away. In healthy grasslands, grass roots form an intricate mesh that anchors topsoil tightly, protecting landscapes from wind and water erosion."
+    },
+    {
+      "heading": "Living Soil and Nutrient Cycling",
+      "body": "Soil is not dead dirt; it is a living ecosystem. Earthworms burrow through loamy soil, creating aeration channels for root respiration and water infiltration, while decomposing plant matter to release vital minerals."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_anchoring_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "How do plant roots directly protect topsoil on a hillside?",
+      "options": [
+        "They weave an underground net that anchors soil against erosion",
+        "They turn the soil into solid rock instantly",
+        "They stop all rainwater from ever reaching the ground",
+        "They dissolve loose soil particles into water"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plant roots bind loose soil crumbs together, forming a natural mesh that holds topsoil against wind and runoff."
+    }
+  ]
+}

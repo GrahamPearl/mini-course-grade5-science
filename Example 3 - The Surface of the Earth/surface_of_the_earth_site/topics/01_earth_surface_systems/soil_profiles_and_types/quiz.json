@@ -1,0 +1,48 @@
+{
+  "nodeId": "soil_profiles_and_types",
+  "title": "Soil Profiles & Types — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_soil_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "Which layer of a soil profile contains the most humus and plant roots?",
+      "options": [
+        "Topsoil",
+        "Subsoil",
+        "Bedrock",
+        "Sandstone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Topsoil is the uppermost layer where decayed organic matter (humus) and plant roots are concentrated."
+    },
+    {
+      "id": "q_soil_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "Which soil type holds the most water and feels sticky when wet because of its tiny particles?",
+      "options": [
+        "Sandy soil",
+        "Clayey soil",
+        "Loamy soil",
+        "Gravel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Clayey soil has microscopic particles that pack tightly together, slowing drainage and holding water tightly."
+    },
+    {
+      "id": "q_soil_03",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "Why is loamy soil considered the best type for growing most garden plants?",
+      "options": [
+        "It drains all water immediately so roots stay completely dry",
+        "It is made purely of solid bedrock fragments",
+        "It mixes sand, silt, clay, and humus for balanced water, air, and nutrients",
+        "It prevents earthworms and microbes from living in it"
+      ],
+      "correctIndex": 2,
+      "explanation": "Loam combines the drainage of sand with the moisture-holding capacity of clay plus nutrient-rich humus."
+    }
+  ]
+}

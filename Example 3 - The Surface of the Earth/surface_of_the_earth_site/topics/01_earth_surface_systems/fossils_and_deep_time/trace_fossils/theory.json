@@ -1,0 +1,30 @@
+{
+  "nodeId": "trace_fossils",
+  "title": "Trace Fossils — Theory",
+  "sections": [
+    {
+      "heading": "Beyond Skeletons",
+      "body": "A skeleton tells you what an animal looked like, while a trace fossil shows what it did—such as digging a shelter or crossing a tidal flat."
+    },
+    {
+      "heading": "How Tracks Survive",
+      "body": "Soft mud or wet sand must hold the impression long enough for a gentle new layer of sediment to cover and protect it before erosion erases it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_trace_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "What do trace fossils mainly record?",
+      "options": [
+        "Ancient behaviour or movement, such as footprints or burrows",
+        "Only the chemical colour of living skin",
+        "Modern factory tools",
+        "Volcanic gas bubbles"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trace fossils preserve signs of activity (tracks, burrows, nests) rather than body parts."
+    }
+  ]
+}

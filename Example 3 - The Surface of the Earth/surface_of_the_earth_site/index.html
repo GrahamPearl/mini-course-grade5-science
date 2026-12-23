@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Surface of the Earth — Topic Explorer</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="topic">
+  <header class="topbar">
+    <div class="brand">
+      <span class="badge">CAPS Gr 5 NST</span>
+      <h1 id="site-title">The Surface of the Earth</h1>
+    </div>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a id="nav-topic" href="index.html" class="active">Explorer</a>
+      <a id="nav-glossary" href="glossary.html">Glossary</a>
+      <a id="nav-theory" href="theory.html">Theory</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Topic Tree">
+      <h2>Topic Tree</h2>
+      <div id="topic-tree"></div>
+    </aside>
+
+    <main class="content">
+      <nav id="breadcrumbs" class="breadcrumbs" aria-label="Breadcrumb"></nav>
+
+      <section class="page-header">
+        <span id="node-depth" class="depth-pill">Level 1</span>
+        <h2 id="node-title">Loading topic...</h2>
+        <p id="node-subtitle" class="subtitle"></p>
+      </section>
+
+      <section class="stage-card">
+        <div class="image-stage" id="image-stage">
+          <img id="topic-image" src="" alt="" />
+          <div id="hotspot-layer" class="hotspot-layer"></div>
+        </div>
+        <p id="node-summary" class="summary"></p>
+      </section>
+
+      <section id="content-blocks" class="cards-grid"></section>
+
+      <section class="subtopics-bar" id="subtopics-section" hidden>
+        <h3>Explore Deeper</h3>
+        <div id="subtopics-list" class="subtopics-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

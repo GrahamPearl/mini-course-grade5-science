@@ -1,0 +1,23 @@
+{
+  "nodeId": "grain_size_drainage",
+  "terms": [
+    {
+      "id": "drainage",
+      "term": "Drainage",
+      "definition": "How quickly water moves downward through the spaces in a soil.",
+      "example": "Sandy soil has fast drainage because its large grains leave wide gaps."
+    },
+    {
+      "id": "permeability",
+      "term": "Permeability",
+      "definition": "The ability of soil or rock to allow water and air to pass through its pore spaces.",
+      "example": "Coarse sand has high permeability compared to tightly packed clay."
+    },
+    {
+      "id": "water_retention",
+      "term": "Water Retention",
+      "definition": "The ability of soil to hold onto moisture inside its pore spaces instead of letting it drain away.",
+      "example": "Clayey soil has high water retention because its tiny particles trap water tightly."
+    }
+  ]
+}

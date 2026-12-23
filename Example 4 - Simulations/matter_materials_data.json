@@ -1,0 +1,299 @@
+{
+  "simulation_id": "sim_2_metals_non_metals",
+  "title": "Metals & Non-Metals Physical Properties Testing Rig",
+  "grade": 5,
+  "caps_alignment": "Matter and Materials: Properties of Metals and Non-metals (Malleability, Conductivity of Heat & Electricity, Magnetism, Surface Appearance/Lustre, Brittleness)",
+  "lab_context": {
+    "location": "South African Materials Laboratory",
+    "description": "Investigate physical differences between metals and non-metals using mechanical, thermal, electrical, and magnetic test instruments.",
+    "tools": [
+      {
+        "id": "tool_mallet",
+        "name": "Heavy Mallet Test",
+        "property_tested": "Malleability vs. Brittleness",
+        "interaction_type": "impact",
+        "description": "Strike sample with a mallet. Metals bend/flatten; brittle non-metals shatter or crack."
+      },
+      {
+        "id": "tool_circuit",
+        "name": "Electric Circuit Tester",
+        "property_tested": "Electrical Conductivity",
+        "interaction_type": "electrical_contact",
+        "description": "Attach circuit probes. Light bulb glows if the material conducts electricity."
+      },
+      {
+        "id": "tool_heater",
+        "name": "Heat Conduction Probe",
+        "property_tested": "Thermal Conductivity",
+        "interaction_type": "thermal_heating",
+        "description": "Heat one end and measure temperature rise at the other. Metals conduct heat rapidly."
+      },
+      {
+        "id": "tool_magnet",
+        "name": "Magnetic Attraction Bar",
+        "property_tested": "Magnetism",
+        "interaction_type": "magnetic_pull",
+        "description": "Bring a permanent magnet close. Tests for ferromagnetic attraction (iron/steel)."
+      },
+      {
+        "id": "tool_magnifier",
+        "name": "Surface Magnifier",
+        "property_tested": "Lustre & Texture",
+        "interaction_type": "visual_inspect",
+        "description": "Inspect under direct light. Shiny/metallic lustre vs. dull/matte surface."
+      }
+    ]
+  },
+  "materials": [
+    {
+      "id": "copper_wire",
+      "name": "Copper Wire",
+      "common_use": "Electrical cables, Eskom wiring, South African electronics",
+      "classification": "metal",
+      "image_url": "assets/images/materials/copper_wire.jpg",
+      "properties": {
+        "lustre": "Shiny reddish-gold metallic sheen",
+        "malleability": "malleable",
+        "malleability_detail": "Bends and flattens without breaking when struck.",
+        "electrical_conductivity": "high",
+        "electrical_conductivity_detail": "Bulb glows brightly. Excellent electrical conductor.",
+        "thermal_conductivity": "high",
+        "thermal_conductivity_detail": "Heats up very rapidly (390°C response).",
+        "magnetism": "non_magnetic",
+        "magnetism_detail": "No attraction. Copper is non-magnetic."
+      },
+      "facts": [
+        "Copper is mined extensively in Phalaborwa, Limpopo.",
+        "It is chosen for power cables because electricity flows through it easily."
+      ]
+    },
+    {
+      "id": "iron_nail",
+      "name": "Iron Nail",
+      "common_use": "Construction, fasteners, building frames",
+      "classification": "metal",
+      "image_url": "assets/images/materials/iron_nail.jpg",
+      "properties": {
+        "lustre": "Grey metallic sheen, slightly dull unpolished",
+        "malleability": "malleable",
+        "malleability_detail": "Dents and flattens under heavy impact without cracking.",
+        "electrical_conductivity": "high",
+        "electrical_conductivity_detail": "Bulb glows. Good electrical conductor.",
+        "thermal_conductivity": "high",
+        "thermal_conductivity_detail": "Heats up quickly.",
+        "magnetism": "magnetic",
+        "magnetism_detail": "Strongly attracted to the magnet!"
+      },
+      "facts": [
+        "Iron is mined in Thabazimbi and Sishen in South Africa.",
+        "It is magnetic and becomes stronger when alloyed into steel."
+      ]
+    },
+    {
+      "id": "gold_ore",
+      "name": "Gold Ore Sample",
+      "common_use": "Jewellery, electronics, monetary reserve",
+      "classification": "metal",
+      "image_url": "assets/images/materials/gold_ore.jpg",
+      "properties": {
+        "lustre": "Bright glittering yellow metallic shine",
+        "malleability": "malleable",
+        "malleability_detail": "Extremely soft and easily flattened/shaped.",
+        "electrical_conductivity": "high",
+        "electrical_conductivity_detail": "Bulb glows brightly.",
+        "thermal_conductivity": "high",
+        "thermal_conductivity_detail": "Conducts heat swiftly.",
+        "magnetism": "non_magnetic",
+        "magnetism_detail": "Gold is non-magnetic."
+      },
+      "facts": [
+        "South Africa has some of the deepest gold mines in the world, in the Witwatersrand Basin.",
+        "Pure gold is the most malleable metal known."
+      ]
+    },
+    {
+      "id": "coal_lump",
+      "name": "Coal Lump",
+      "common_use": "Eskom power stations, domestic heating",
+      "classification": "non_metal",
+      "image_url": "assets/images/materials/coal_lump.jpg",
+      "properties": {
+        "lustre": "Dull, rough black matte surface",
+        "malleability": "brittle",
+        "malleability_detail": "Shatters immediately into small black crumbs.",
+        "electrical_conductivity": "insulator",
+        "electrical_conductivity_detail": "Bulb stays dark. Carbon coal does not conduct electricity.",
+        "thermal_conductivity": "low",
+        "thermal_conductivity_detail": "Remains cool at test end; poor heat conductor.",
+        "magnetism": "non_magnetic",
+        "magnetism_detail": "No magnetic attraction."
+      },
+      "facts": [
+        "Coal is non-metal carbon mined heavily in Mpumalanga.",
+        "Because it is brittle, coal is crushed into powder for power station furnaces."
+      ]
+    },
+    {
+      "id": "wood_block",
+      "name": "Pine Wood Block",
+      "common_use": "Building structures, furniture, utility poles",
+      "classification": "non_metal",
+      "image_url": "assets/images/materials/wood_block.jpg",
+      "properties": {
+        "lustre": "Dull, fibrous, natural grain",
+        "malleability": "brittle",
+        "malleability_detail": "Splits or splinters under heavy strike; doesn't flatten.",
+        "electrical_conductivity": "insulator",
+        "electrical_conductivity_detail": "Bulb stays dark. Wood is an electrical insulator.",
+        "thermal_conductivity": "low",
+        "thermal_conductivity_detail": "Insulates heat; stays safe to touch.",
+        "magnetism": "non_magnetic",
+        "magnetism_detail": "No magnetic attraction."
+      },
+      "facts": [
+        "Wood comes from living trees and consists of organic plant cells.",
+        "It is used for cooking spoon handles because it resists heat transfer."
+      ]
+    },
+    {
+      "id": "plastic_pipe",
+      "name": "PVC Plastic Pipe Piece",
+      "common_use": "Water plumbing, wire insulation, containers",
+      "classification": "non_metal",
+      "image_url": "assets/images/materials/plastic_pipe.jpg",
+      "properties": {
+        "lustre": "Dull or smooth synthetic surface",
+        "malleability": "flexible_brittle",
+        "malleability_detail": "Cracks or snaps when struck hard; non-malleable.",
+        "electrical_conductivity": "insulator",
+        "electrical_conductivity_detail": "Bulb stays dark. Excellent electrical insulator.",
+        "thermal_conductivity": "low",
+        "thermal_conductivity_detail": "Poor conductor of heat.",
+        "magnetism": "non_magnetic",
+        "magnetism_detail": "No magnetic attraction."
+      },
+      "facts": [
+        "Plastic is a synthetic non-metal made from processed oil.",
+        "Its insulating properties make it ideal for coating copper electrical cables."
+      ]
+    },
+    {
+      "id": "glass_rod",
+      "name": "Glass Rod",
+      "common_use": "Windows, bottles, scientific lab equipment",
+      "classification": "non_metal",
+      "image_url": "assets/images/materials/glass_rod.jpg",
+      "properties": {
+        "lustre": "Smooth transparent shine (not metallic)",
+        "malleability": "brittle",
+        "malleability_detail": "Shatters instantly on heavy impact.",
+        "electrical_conductivity": "insulator",
+        "electrical_conductivity_detail": "Does not conduct; bulb stays dark.",
+        "thermal_conductivity": "low",
+        "thermal_conductivity_detail": "Heats very slowly; non-conductive.",
+        "magnetism": "non_magnetic",
+        "magnetism_detail": "No magnetic attraction."
+      },
+      "facts": [
+        "Glass is made from melted silica sand.",
+        "Being completely brittle, it cannot bend or dent, breaking immediately when dropped."
+      ]
+    },
+    {
+      "id": "slate_stone",
+      "name": "Slate Stone",
+      "common_use": "Roofing tiles, pathways, natural stone masonry",
+      "classification": "non_metal",
+      "image_url": "assets/images/materials/slate_stone.jpg",
+      "properties": {
+        "lustre": "Dull, layered earth texture",
+        "malleability": "brittle",
+        "malleability_detail": "Flakes and fractures into layered chips.",
+        "electrical_conductivity": "insulator",
+        "electrical_conductivity_detail": "Bulb stays dark.",
+        "thermal_conductivity": "low",
+        "thermal_conductivity_detail": "Poor heat conductor.",
+        "magnetism": "non_magnetic",
+        "magnetism_detail": "No magnetic attraction."
+      },
+      "facts": [
+        "Slate is a metamorphic rock formed from clay and shale.",
+        "It is completely non-metallic and brittle, splitting along natural layers."
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "task_1_electrical_sorting",
+      "title": "Task 1: Discover Electrical Conductors",
+      "prompt_text": "Test the materials on the circuit rig. Place 3 materials that conduct electricity (metals) in the 'Conductors' bin, and 3 insulators in the 'Insulators' bin.",
+      "bins": [
+        {
+          "id": "conductors",
+          "label": "Electrical Conductors (Bulb Glows)",
+          "expected_ids": ["copper_wire", "iron_nail", "gold_ore"]
+        },
+        {
+          "id": "insulators",
+          "label": "Electrical Insulators (Bulb Dark)",
+          "expected_ids": ["coal_lump", "wood_block", "plastic_pipe", "glass_rod", "slate_stone"]
+        }
+      ],
+      "required_correct_count": 6,
+      "hints": [
+        "Connect each material to the circuit probes and watch the test bulb.",
+        "Materials that let electricity flow are conductors. These are usually metals!",
+        "Non-metals like wood, coal, and plastic keep the bulb dark."
+      ],
+      "success_message": "Correct! You identified that metals like copper, iron, and gold conduct electricity, while non-metals act as insulators."
+    },
+    {
+      "task_id": "task_2_malleability_test",
+      "title": "Task 2: Malleable vs. Brittle",
+      "prompt_text": "Test materials with the impact mallet. Sort 3 materials that flatten/bend without breaking into 'Malleable', and 3 that shatter or split into 'Brittle'.",
+      "bins": [
+        {
+          "id": "malleable",
+          "label": "Malleable (Flatten / Dent)",
+          "expected_ids": ["copper_wire", "iron_nail", "gold_ore"]
+        },
+        {
+          "id": "brittle",
+          "label": "Brittle (Shatter / Break)",
+          "expected_ids": ["coal_lump", "wood_block", "glass_rod", "slate_stone"]
+        }
+      ],
+      "required_correct_count": 6,
+      "hints": [
+        "Strike the material with the heavy mallet tool.",
+        "Metals change shape without breaking apart (malleable).",
+        "Non-metals like coal, glass, and stone break or shatter (brittle)."
+      ],
+      "success_message": "Brilliant! You proved that metals are malleable (can be hammered into shape) while non-metals are brittle."
+    },
+    {
+      "task_id": "task_3_magnetic_metallic",
+      "title": "Task 3: Isolate Magnetic Metals",
+      "prompt_text": "Not all metals are magnetic! Test with the magnetic bar and find the specific metal attracted to magnets, then sort into 'Magnetic' vs 'Non-Magnetic'.",
+      "bins": [
+        {
+          "id": "magnetic",
+          "label": "Magnetic Material",
+          "expected_ids": ["iron_nail"]
+        },
+        {
+          "id": "non_magnetic",
+          "label": "Non-Magnetic",
+          "expected_ids": ["copper_wire", "gold_ore", "coal_lump", "wood_block", "plastic_pipe", "glass_rod", "slate_stone"]
+        }
+      ],
+      "required_correct_count": 1,
+      "hints": [
+        "Bring the magnetic bar close to the copper, gold, and iron.",
+        "Only one material in this lab exhibits strong magnetic attraction.",
+        "Remember: Iron and steel are magnetic; gold and copper are not!"
+      ],
+      "success_message": "Excellent! Iron is magnetic, while metals like copper and gold, and all non-metals, are non-magnetic."
+    }
+  ]
+}

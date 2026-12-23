@@ -1,0 +1,30 @@
+{
+  "nodeId": "layer_order_principle",
+  "title": "Oldest at the Bottom — Theory",
+  "sections": [
+    {
+      "heading": "The Principle of Superposition",
+      "body": "In geological science, the law of superposition states that in any undisturbed sequence of rocks deposited in layers, the youngest layer is on top and the oldest is on the bottom, with each layer being younger than the one beneath it."
+    },
+    {
+      "heading": "How Geologists Use It",
+      "body": "By studying the sequence of layers, scientists can build a timeline of past events and determine relative age—knowing which creatures lived first, even before exact dates in years are known."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_order_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "If you look at an undisturbed stack of four rock layers, where is the oldest layer located?",
+      "options": [
+        "At the very bottom (Layer 1)",
+        "At the very top (Layer 4)",
+        "Exactly in the middle",
+        "Layer age has no connection to position"
+      ],
+      "correctIndex": 0,
+      "explanation": "Because each new layer settles on top of existing layers, the bottom layer was deposited first and is the oldest."
+    }
+  ]
+}

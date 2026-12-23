@@ -1,0 +1,190 @@
+{
+  "simulation_id": "sim_3_electric_circuits",
+  "title": "Simple Circuits & Conductors Laboratory",
+  "grade": 5,
+  "caps_alignment": "Energy and Change: Electric Circuits (Cells/Batteries, Wire, Switch, Output Devices like Bulb/Buzzer, Complete/Incomplete Circuits, Conductors and Insulators)",
+  "circuit_context": {
+    "location": "Grade 5 Natural Sciences Laboratory, South Africa",
+    "description": "Construct complete electrical circuits, explore energy transfer from stored chemical energy in cells to light and sound, and test materials for electrical conductivity.",
+    "circuit_principles": [
+      {
+        "concept": "Complete Circuit",
+        "explanation": "An unbroken path of conductors that allows electrical current to flow from the positive to the negative terminal of the energy source."
+      },
+      {
+        "concept": "Energy Transfer",
+        "explanation": "Stored chemical energy in a cell is transferred into electrical energy, then converted to light energy in a bulb or sound energy in a buzzer."
+      },
+      {
+        "concept": "Switch Function",
+        "explanation": "Controls current by opening (breaking) or closing (completing) the circuit."
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "cell_battery",
+      "name": "1.5V Electrical Cell",
+      "type": "energy_source",
+      "caps_category": "Source of Energy (Cell)",
+      "image_url": "assets/images/circuit_components/cell_battery.jpg",
+      "terminal_positive": true,
+      "terminal_negative": true,
+      "energy_output_volts": 1.5,
+      "description": "Stores chemical energy. Provides the electrical push (voltage) needed for current to flow.",
+      "facts": [
+        "A single battery is scientifically called an electrical cell.",
+        "Chemical energy inside the cell is changed into electrical energy when connected in a complete loop."
+      ]
+    },
+    {
+      "id": "insulated_wire",
+      "name": "Connecting Wire",
+      "type": "conductor",
+      "caps_category": "Connecting Wire",
+      "image_url": "assets/images/circuit_components/insulated_wire.jpg",
+      "resistance": "low",
+      "description": "Copper wire covered in plastic insulation that conducts electrical current safely between components.",
+      "facts": [
+        "Copper inside the wire is an excellent electrical conductor.",
+        "The outer plastic coat is an insulator that prevents the current from escaping or causing short circuits."
+      ]
+    },
+    {
+      "id": "switch_open",
+      "name": "Knife Switch",
+      "type": "control",
+      "caps_category": "Switch",
+      "image_url": "assets/images/circuit_components/switch_open.jpg",
+      "state_default": "open",
+      "description": "A device used to break (open) or complete (close) an electrical circuit.",
+      "facts": [
+        "When open, there is an air gap so electricity cannot cross; the circuit is incomplete.",
+        "When closed, metal touches metal to complete the circuit path."
+      ]
+    },
+    {
+      "id": "light_bulb",
+      "name": "Light Bulb (in socket)",
+      "type": "output_device",
+      "caps_category": "Output Device (Light)",
+      "image_url": "assets/images/circuit_components/light_bulb.jpg",
+      "requires_volts": 1.5,
+      "output_type": "light",
+      "description": "An incandescent miniature lamp that converts electrical energy into light and heat.",
+      "facts": [
+        "Current flows through the thin metal filament inside, causing it to heat up and glow.",
+        "An output device transfers electrical energy into useful forms of energy (light)."
+      ]
+    },
+    {
+      "id": "electric_buzzer",
+      "name": "Electrical Buzzer",
+      "type": "output_device",
+      "caps_category": "Output Device (Sound)",
+      "image_url": "assets/images/circuit_components/electric_buzzer.jpg",
+      "requires_volts": 1.5,
+      "output_type": "sound",
+      "description": "An audio indicator that converts electrical energy into vibrating sound energy.",
+      "facts": [
+        "Makes a buzzing sound when a complete circuit delivers current through its internal electromagnet.",
+        "Demonstrates electrical energy converting into sound energy."
+      ]
+    },
+    {
+      "id": "steel_paperclip",
+      "name": "Steel Paperclip",
+      "type": "test_material",
+      "caps_category": "Conductor Test Item",
+      "image_url": "assets/images/circuit_components/steel_paperclip.jpg",
+      "is_conductor": true,
+      "material_type": "metal",
+      "description": "A plain steel paperclip used to test circuit continuity.",
+      "facts": [
+        "Steel is an alloy made mostly of iron, which is a metallic conductor.",
+        "Placing it across a gap completes the circuit and allows current to flow."
+      ]
+    },
+    {
+      "id": "plastic_ruler",
+      "name": "Plastic Ruler Fragment",
+      "type": "test_material",
+      "caps_category": "Insulator Test Item",
+      "image_url": "assets/images/circuit_components/plastic_ruler.jpg",
+      "is_conductor": false,
+      "material_type": "plastic",
+      "description": "A piece of clear or colored school plastic ruler.",
+      "facts": [
+        "Plastic does not have free moving electric charges, making it an insulator.",
+        "Placing it in a circuit gap prevents current from flowing, leaving output devices off."
+      ]
+    },
+    {
+      "id": "wooden_skewer",
+      "name": "Wooden Skewer Piece",
+      "type": "test_material",
+      "caps_category": "Insulator Test Item",
+      "image_url": "assets/images/circuit_components/wooden_skewer.jpg",
+      "is_conductor": false,
+      "material_type": "wood",
+      "description": "A natural dry wooden stick used to test conductivity.",
+      "facts": [
+        "Dry wood is an electrical insulator.",
+        "Electricity cannot pass through dry wood, so the circuit remains incomplete."
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "task_1_basic_light_circuit",
+      "title": "Task 1: Build a Basic Working Light Circuit",
+      "prompt_text": "Connect the essential components in a continuous loop to make the light bulb shine: Energy Source → Wire → Output Device → Wire back to Source.",
+      "slots_required": 4,
+      "slot_labels": ["Cell (Energy Source)", "Connecting Wire", "Light Bulb (Output)", "Return Wire"],
+      "expected_types": ["energy_source", "conductor", "output_device", "conductor"],
+      "valid_combinations": [
+        ["cell_battery", "insulated_wire", "light_bulb", "insulated_wire"]
+      ],
+      "hints": [
+        "Every circuit must have an energy source to push electricity through the loop.",
+        "You need a wire to carry the current to the light bulb.",
+        "Electricity must travel in a complete loop; add a return wire back to the cell!"
+      ],
+      "success_message": "Superb! Current flows from the cell, through the wire, lights up the bulb filament, and returns to the cell in a complete unbroken loop."
+    },
+    {
+      "task_id": "task_2_controlled_buzzer",
+      "title": "Task 2: Circuit with a Control Switch",
+      "prompt_text": "Add a switch to control the electric buzzer: Cell → Wire → Switch → Wire → Buzzer → Return Wire to Cell.",
+      "slots_required": 6,
+      "slot_labels": ["Cell", "Wire", "Switch", "Wire", "Buzzer", "Return Wire"],
+      "expected_types": ["energy_source", "conductor", "control", "conductor", "output_device", "conductor"],
+      "valid_combinations": [
+        ["cell_battery", "insulated_wire", "switch_open", "insulated_wire", "electric_buzzer", "insulated_wire"]
+      ],
+      "hints": [
+        "Begin with the 1.5V Cell and a connecting wire.",
+        "Place the Switch after the first wire to give user control.",
+        "Use another wire to connect the switch to the Buzzer, then close the loop back to the battery!"
+      ],
+      "success_message": "Brilliant! You added a switch control. Closing the switch completes the circuit, transferring electrical energy into sound energy!"
+    },
+    {
+      "task_id": "task_3_conductor_test_gap",
+      "title": "Task 3: Test and Complete with a Conductor",
+      "prompt_text": "The circuit has a gap between two wire ends. Place a conducting material in slot 3 to make the light bulb glow: Cell → Wire → [Test Item] → Wire → Light Bulb → Return Wire.",
+      "slots_required": 6,
+      "slot_labels": ["Cell", "Wire", "Conductive Item", "Wire", "Light Bulb", "Return Wire"],
+      "expected_types": ["energy_source", "conductor", "test_material", "conductor", "output_device", "conductor"],
+      "valid_combinations": [
+        ["cell_battery", "insulated_wire", "steel_paperclip", "insulated_wire", "light_bulb", "insulated_wire"]
+      ],
+      "hints": [
+        "Examine your test materials: steel paperclip, plastic ruler, wooden skewer.",
+        "Which material allows electric current to flow? Think about metals vs non-metals!",
+        "Steel is metal; it conducts electricity and bridges the gap to complete the circuit."
+      ],
+      "success_message": "Success! Steel is a metal and an electrical conductor. It allows electricity to bridge the gap and light the bulb."
+    }
+  ]
+}

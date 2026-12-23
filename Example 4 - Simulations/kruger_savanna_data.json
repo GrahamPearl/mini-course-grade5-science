@@ -1,0 +1,231 @@
+{
+  "simulation_id": "sim_1_kruger_food_chain",
+  "title": "Kruger National Park Savanna Food Chain Builder",
+  "grade": 5,
+  "caps_alignment": "Life and Living: Food Chains (Producers, Consumers, Decomposers, Herbivores, Carnivores, Omnivores)",
+  "environment": {
+    "biome": "Savanna",
+    "location": "Kruger National Park, South Africa",
+    "description": "A semi-arid grassy woodland with distinct wet and dry seasons, home to iconic African wildlife, indigenous acacias, and complex food webs.",
+    "ambient_parameters": [
+      {
+        "id": "sunlight",
+        "label": "Sunlight (Solar Energy Input)",
+        "default": 80,
+        "unit": "%",
+        "impact": "Controls primary producer energy production rate"
+      },
+      {
+        "id": "rainfall",
+        "label": "Rainfall Season",
+        "default": 50,
+        "unit": "%",
+        "impact": "Controls grass and acacia leaf biomass growth"
+      },
+      {
+        "id": "herbivore_pop",
+        "label": "Herbivore Population Pressure",
+        "default": 50,
+        "unit": "%",
+        "impact": "Controls consumption rate on producers"
+      }
+    ]
+  },
+  "organisms": [
+    {
+      "id": "sun",
+      "name": "The Sun",
+      "scientific_name": "Solar Energy Source",
+      "trophic_role": "energy_source",
+      "caps_category": "Source of Energy",
+      "diet_type": "none",
+      "energy_value": 10000,
+      "description": "The primary source of light and heat energy driving all food chains.",
+      "image_url": "assets/images/organisms/sun.jpg",
+      "audio_fact_url": "assets/audio/sun_fact.mp3",
+      "facts": [
+        "Provides solar energy for plants to make food through photosynthesis.",
+        "Without sunlight, plants cannot grow, causing the food chain to collapse."
+      ]
+    },
+    {
+      "id": "red_grass",
+      "name": "Red Grass (Themeda triandra)",
+      "scientific_name": "Themeda triandra",
+      "trophic_role": "producer",
+      "caps_category": "Producer",
+      "diet_type": "autotroph",
+      "energy_value": 1000,
+      "description": "Indigenous South African grass that captures sunlight to produce its own food.",
+      "image_url": "assets/images/organisms/red_grass.jpg",
+      "audio_fact_url": "assets/audio/red_grass_fact.mp3",
+      "facts": [
+        "Produces food using sunlight, water, and carbon dioxide.",
+        "A staple food for grazing herbivores like impala, zebra, and wildebeest."
+      ],
+      "eaten_by": ["impala"]
+    },
+    {
+      "id": "umbrella_acacia",
+      "name": "Umbrella Thorn Acacia",
+      "scientific_name": "Vachellia tortilis",
+      "trophic_role": "producer",
+      "caps_category": "Producer",
+      "diet_type": "autotroph",
+      "energy_value": 1200,
+      "description": "Thorny savanna tree providing leaves, pods, and shade.",
+      "image_url": "assets/images/organisms/umbrella_acacia.jpg",
+      "audio_fact_url": "assets/audio/acacia_fact.mp3",
+      "facts": [
+        "Uses deep roots to survive Kruger's dry winter season.",
+        "Leaves and seed pods are nutritious food for browsers like impala and giraffes."
+      ],
+      "eaten_by": ["impala"]
+    },
+    {
+      "id": "impala",
+      "name": "Impala",
+      "scientific_name": "Aepyceros melampus",
+      "trophic_role": "primary_consumer",
+      "caps_category": "Herbivore (Primary Consumer)",
+      "diet_type": "herbivore",
+      "energy_value": 100,
+      "description": "Abundant antelope that both grazes on grass and browses on acacia leaves.",
+      "image_url": "assets/images/organisms/impala.jpg",
+      "audio_fact_url": "assets/audio/impala_fact.mp3",
+      "facts": [
+        "An herbivore that eats plants (grasses and leaves).",
+        "Provides critical energy for savanna predators like leopards and lions."
+      ],
+      "eaten_by": ["leopard", "lion"]
+    },
+    {
+      "id": "leopard",
+      "name": "African Leopard",
+      "scientific_name": "Panthera pardus",
+      "trophic_role": "secondary_consumer",
+      "caps_category": "Carnivore (Secondary Consumer / Predator)",
+      "diet_type": "carnivore",
+      "energy_value": 10,
+      "description": "Solitary predator expert at hunting impala and dragging prey into trees.",
+      "image_url": "assets/images/organisms/leopard.jpg",
+      "audio_fact_url": "assets/audio/leopard_fact.mp3",
+      "facts": [
+        "A carnivore that hunts and eats primary consumers like impala.",
+        "Helps control herbivore numbers so plants aren't overgrazed."
+      ],
+      "eaten_by": []
+    },
+    {
+      "id": "lion",
+      "name": "African Lion",
+      "scientific_name": "Panthera leo",
+      "trophic_role": "tertiary_consumer",
+      "caps_category": "Apex Carnivore (Tertiary Consumer)",
+      "diet_type": "carnivore",
+      "energy_value": 10,
+      "description": "Pride-living apex predator hunting large and medium savanna herbivores.",
+      "image_url": "assets/images/organisms/lion.jpg",
+      "audio_fact_url": "assets/audio/lion_fact.mp3",
+      "facts": [
+        "An apex predator at the top of the food chain.",
+        "Saves leftover prey carcass parts which sustain scavengers."
+      ],
+      "eaten_by": []
+    },
+    {
+      "id": "white_backed_vulture",
+      "name": "White-backed Vulture",
+      "scientific_name": "Gyps africanus",
+      "trophic_role": "scavenger",
+      "caps_category": "Scavenger",
+      "diet_type": "carnivore",
+      "energy_value": 5,
+      "description": "Large bird of prey that cleans the savanna by feeding on dead animal remains.",
+      "image_url": "assets/images/organisms/vulture.jpg",
+      "audio_fact_url": "assets/audio/vulture_fact.mp3",
+      "facts": [
+        "A scavenger that eats dead animal remains left behind by predators.",
+        "Keeps the savanna ecosystem clean and prevents the spread of diseases."
+      ],
+      "eaten_by": []
+    },
+    {
+      "id": "dung_beetle",
+      "name": "South African Dung Beetle",
+      "scientific_name": "Scarabaeus viettei",
+      "trophic_role": "decomposer",
+      "caps_category": "Decomposer",
+      "diet_type": "detritivore",
+      "energy_value": 1,
+      "description": "Invertebrate that rolls, buries, and consumes animal dung, recycling nutrients into soil.",
+      "image_url": "assets/images/organisms/dung_beetle.jpg",
+      "audio_fact_url": "assets/audio/dung_beetle_fact.mp3",
+      "facts": [
+        "Decomposes waste and dead matter, returning nutrients to the soil.",
+        "Nutrients returned to soil help new grasses and acacia trees grow."
+      ],
+      "eaten_by": []
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "task_1_simple_chain",
+      "title": "Task 1: Build a 3-Link Herbivore Food Chain",
+      "prompt_text": "Connect the primary energy source, a producer, and a primary consumer (herbivore) in the correct order.",
+      "slots_required": 3,
+      "slot_labels": ["Energy Source", "Producer", "Primary Consumer"],
+      "expected_roles": ["energy_source", "producer", "primary_consumer"],
+      "valid_combinations": [
+        ["sun", "red_grass", "impala"],
+        ["sun", "umbrella_acacia", "impala"]
+      ],
+      "hints": [
+        "Every food chain begins with the ultimate source of energy: the Sun.",
+        "Next, find a plant (producer) that makes its own food using sunlight.",
+        "Finally, add an herbivore that eats that plant."
+      ],
+      "success_message": "Excellent! Solar energy enters the Red Grass/Acacia, and is eaten by the Impala. 10% of the energy is passed to the herbivore."
+    },
+    {
+      "task_id": "task_2_predator_chain",
+      "title": "Task 2: Build a 4-Link Predator Food Chain",
+      "prompt_text": "Construct a full chain leading up to a Kruger predator: Energy Source → Producer → Herbivore → Carnivore.",
+      "slots_required": 4,
+      "slot_labels": ["Energy Source", "Producer", "Primary Consumer", "Secondary Consumer"],
+      "expected_roles": ["energy_source", "producer", "primary_consumer", "secondary_consumer"],
+      "valid_combinations": [
+        ["sun", "red_grass", "impala", "leopard"],
+        ["sun", "umbrella_acacia", "impala", "leopard"],
+        ["sun", "red_grass", "impala", "lion"],
+        ["sun", "umbrella_acacia", "impala", "lion"]
+      ],
+      "hints": [
+        "Start with the Sun and an indigenous plant.",
+        "Place the plant-eater (impala) in the third slot.",
+        "Which Kruger predator hunts impalas? Place them in the final carnivore slot."
+      ],
+      "success_message": "Fantastic! Energy flows from Sun → Plant → Impala → Leopard/Lion. You built a complete Kruger predator food chain!"
+    },
+    {
+      "task_id": "task_3_full_cycle",
+      "title": "Task 3: Complete the Circle of Life (Decomposer)",
+      "prompt_text": "Complete the cycle by adding a decomposer to recycle nutrients back into the soil for producers: Sun → Producer → Consumer → Carnivore → Decomposer.",
+      "slots_required": 5,
+      "slot_labels": ["Energy Source", "Producer", "Herbivore", "Carnivore", "Decomposer"],
+      "expected_roles": ["energy_source", "producer", "primary_consumer", "secondary_consumer", "decomposer"],
+      "valid_combinations": [
+        ["sun", "red_grass", "impala", "leopard", "dung_beetle"],
+        ["sun", "umbrella_acacia", "impala", "leopard", "dung_beetle"],
+        ["sun", "red_grass", "impala", "lion", "dung_beetle"],
+        ["sun", "umbrella_acacia", "impala", "lion", "dung_beetle"]
+      ],
+      "hints": [
+        "Rebuild your predator chain first.",
+        "Who breaks down waste and return nutrients to the soil for plants to grow again?",
+        "Look for the hard-working savanna insect."
+      ],
+      "success_message": "Outstanding! The Dung Beetle returns essential nutrients to the savanna soil, helping new plants grow and closing the cycle."
+    }
+  ]
+}

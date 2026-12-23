@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theory: The Water Cycle — Okavango Delta (CAPS Gr. 5)</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .theory-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .theory-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      scroll-margin-top: 84px;
+    }
+
+    .stage-pill {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+      background: var(--accent-strong);
+      padding: 0.22rem 0.55rem;
+      border-radius: 999px;
+    }
+
+    .theory-card h2 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+
+    .theory-card p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .theory-list {
+      margin: 0;
+      padding-left: 1.2rem;
+      font-size: 0.92rem;
+    }
+
+    .callout-box {
+      background: var(--surface-alt);
+      border-left: 4px solid var(--accent-strong);
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+      font-size: 0.9rem;
+    }
+
+    .misconception-box {
+      background: #fff7ed;
+      border: 1px solid #fdba74;
+      border-left: 4px solid #c2410c;
+      border-radius: 8px;
+      padding: 0.7rem 0.9rem;
+      font-size: 0.88rem;
+      color: #431407;
+    }
+
+    .goals-panel,
+    .compare-panel {
+      margin-top: 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.1rem;
+    }
+
+    .goals-panel h2,
+    .compare-panel h2 {
+      margin: 0 0 0.45rem;
+      font-size: 1.1rem;
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      margin-top: 0.65rem;
+    }
+
+    .compare-table th,
+    .compare-table td {
+      text-align: left;
+      padding: 0.6rem 0.7rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .compare-table th {
+      color: var(--accent-strong);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .page-actions {
+      display: flex;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+      margin: 1rem 0 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand" href="./index.html">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <path d="M12 2.5C12 2.5 5 10.6 5 15.2C5 19.1 8.1 22 12 22C15.9 22 19 19.1 19 15.2C19 10.6 12 2.5 12 2.5Z" fill="#0f6b78" />
+          <path d="M9.5 15.5C9.5 17.1 10.6 18.3 12.2 18.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span>Okavango Water Cycle (CAPS Gr. 5)</span>
+      </a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="./index.html">Home / Explore</a></li>
+          <li><a href="./theory.html" aria-current="page">Theory</a></li>
+          <li><a href="./glossary.html">Glossary</a></li>
+        </ul>
+        <div class="region-bar" aria-label="Region switcher">
+          <a class="region-pill" href="../index.html">Map</a>
+          <a class="region-pill" href="../kzn/index.html">KZN</a>
+          <a class="region-pill" href="../cape/index.html">Cape</a>
+          <a class="region-pill" href="../vaal/index.html">Vaal</a>
+          <a class="region-pill" href="../orange/index.html">Orange</a>
+          <a class="region-pill" href="./index.html" aria-current="true">Okavango</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-head">
+      <h1>Theory: Closing the Water Cycle Without an Ocean</h1>
+      <p>How seasonal floodwaters from Angola spread into Botswana's Kalahari sands, returning to the sky through evaporation and plant transpiration.</p>
+      <div class="page-actions">
+        <a class="btn btn-primary" href="./index.html">&larr; Back to Okavango Explorer</a>
+        <a class="btn" href="./glossary.html">Open Okavango Glossary</a>
+        <a class="btn" href="../index.html">Southern Africa Map</a>
+      </div>
+    </header>
+
+    <section class="goals-panel" aria-label="Learner goals">
+      <h2>What You Should Be Able to Do</h2>
+      <ul id="learnerGoals" class="theory-list"></ul>
+    </section>
+
+    <section id="theoryCards" class="theory-grid" aria-label="Core water cycle stages in the Okavango Delta"></section>
+
+    <section class="compare-panel" aria-label="Open vs inland basin comparison">
+      <h2>Spotlight: Open Coastal Basin vs. Inland Delta</h2>
+      <p class="muted">Many learners assume every river must end at the sea. The Okavango Delta shows another way the water cycle stays closed.</p>
+      <div style="overflow-x:auto;">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Question</th>
+              <th>Open Basin (e.g., Orange–Senqu)</th>
+              <th>Inland Basin (Okavango Delta)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Where does the river end?</strong></td>
+              <td>Enters the Atlantic Ocean at Alexander Bay</td>
+              <td>Spreads out over flat Kalahari sand inside Botswana</td>
+            </tr>
+            <tr>
+              <td><strong>Main water storage</strong></td>
+              <td>Concrete dams (Gariep Dam) and river channels</td>
+              <td>Natural lagoons, reed beds, and porous underground sand</td>
+            </tr>
+            <tr>
+              <td><strong>How water returns to the sky</strong></td>
+              <td>Evaporation from rivers, dams, and the ocean</td>
+              <td>Evaporation and plant transpiration across the wetland</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout-box" style="margin-top:0.85rem;">
+        <strong>Delayed Floods:</strong> Heavy summer rain in Angola takes months to travel south along flat channels, so the Okavango Delta reaches its highest flood during Botswana's dry winter—the exact opposite timing of local rain! Compare this with <a href="../orange/theory.html">Orange–Senqu snowmelt</a> and <a href="../cape/theory.html">Cape winter fronts</a>.
+      </div>
+    </section>
+  </main>
+
+  <script src="./data.js"></script>
+  <script>
+    (function () {
+      const data = window.OKAVANGO_WATER_CYCLE_DATA;
+      if (!data) return;
+
+      const goalsList = document.getElementById("learnerGoals");
+      (data.learnerGoals || []).forEach((goal) => {
+        const li = document.createElement("li");
+        li.textContent = goal;
+        goalsList.appendChild(li);
+      });
+
+      const container = document.getElementById("theoryCards");
+      (data.theory || []).forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "theory-card";
+        card.id = item.id;
+        const points = Array.isArray(item.keyPoints)
+          ? `<ul class="theory-list">${item.keyPoints.map((p) => `<li>${p}</li>`).join("")}</ul>`
+          : "";
+        card.innerHTML = `
+          <span class="stage-pill">${item.id}</span>
+          <h2>${item.title}</h2>
+          <p>${item.summary}</p>
+          ${points}
+          ${item.kznExample ? `<div class="callout-box"><strong>Regional Link:</strong> ${item.kznExample}</div>` : ""}
+          ${item.misconception ? `<div class="misconception-box"><strong>Watch Out!</strong> ${item.misconception}</div>` : ""}
+        `;
+        container.appendChild(card);
+      });
+    })();
+  </script>
+</body>
+</html>

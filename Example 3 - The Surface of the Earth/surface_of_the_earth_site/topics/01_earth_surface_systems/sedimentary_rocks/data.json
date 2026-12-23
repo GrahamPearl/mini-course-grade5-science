@@ -1,0 +1,44 @@
+{
+  "nodeId": "sedimentary_rocks",
+  "depth": 2,
+  "title": "Sedimentary Rocks",
+  "subtitle": "Layered rocks formed from compressed sediments over millions of years",
+  "summary": "Sedimentary rocks such as sandstone, shale, and limestone form when broken rock pieces, sand, mud, or shells settle in layers and are pressed and cemented together.",
+  "imageFile": "image.jpg",
+  "imageAlt": "Layered sedimentary rock cliff face showing distinct horizontal strata of tan sandstone, grey shale, and pale limestone",
+  "hotspots": [
+    {
+      "targetNodeId": "deposition_process",
+      "label": "Deposition in Layers",
+      "xPercent": 35,
+      "yPercent": 42
+    },
+    {
+      "targetNodeId": "compaction_cementation",
+      "label": "Compaction & Cementation",
+      "xPercent": 68,
+      "yPercent": 64
+    }
+  ],
+  "contentBlocks": [
+    {
+      "type": "keyConcept",
+      "heading": "Built Layer by Layer",
+      "body": "When rivers, wind, or ocean waves slow down, they drop carried sediment in flat horizontal sheets called strata. New layers continually bury older ones beneath them."
+    },
+    {
+      "type": "callout",
+      "heading": "Common Sedimentary Rocks",
+      "body": "Sandstone forms from cemented sand grains, shale forms from fine compressed mud and clay, and limestone often forms from compacted shells and marine sediments."
+    }
+  ],
+  "glossaryRefs": [
+    "sediment",
+    "strata",
+    "sandstone"
+  ],
+  "quizRefs": [
+    "q_rock_01",
+    "q_rock_02"
+  ]
+}

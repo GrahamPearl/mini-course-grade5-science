@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glossary: The Water Cycle — Zambezi River Basin (CAPS Gr. 5)</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .glossary-toolbar {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      margin: 1rem 0;
+    }
+
+    .glossary-search {
+      flex: 1 1 240px;
+      max-width: 420px;
+      padding: 0.55rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font: inherit;
+    }
+
+    .glossary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .term-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .term-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .term-card h2 {
+      margin: 0;
+      font-size: 1.1rem;
+    }
+
+    .pronunciation {
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .tag {
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: var(--surface-alt);
+      color: var(--accent-strong);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.18rem 0.55rem;
+    }
+
+    .meaning {
+      margin: 0;
+      font-weight: 600;
+      font-size: 0.94rem;
+    }
+
+    .definition {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .page-actions {
+      display: flex;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+      margin-top: 0.85rem;
+    }
+  </style>
+</head>
+<body data-region-id="zambezi">
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand" href="./index.html">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none">
+          <path d="M12 2.5C12 2.5 5 10.6 5 15.2C5 19.1 8.1 22 12 22C15.9 22 19 19.1 19 15.2C19 10.6 12 2.5 12 2.5Z" fill="#0f6b78" />
+          <path d="M9.5 15.5C9.5 17.1 10.6 18.3 12.2 18.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span>Zambezi Water Cycle (CAPS Gr. 5)</span>
+      </a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="./index.html">Home / Explore</a></li>
+          <li><a href="./theory.html">Theory</a></li>
+          <li><a href="./glossary.html" aria-current="page">Glossary</a></li>
+        </ul>
+        <div
+          id="regionNavBar"
+          class="region-bar"
+          aria-label="Region switcher"
+          data-root-prefix="../"
+          data-active-region="zambezi"
+        ></div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-head">
+      <h1>Glossary — Zambezi River Basin</h1>
+      <p>Vocabulary for waterfall spray plumes, basalt gorges, reservoir storage, and hydroelectric flow regulation.</p>
+      <div class="page-actions">
+        <a class="btn btn-primary" href="./index.html">&larr; Back to Zambezi Explorer</a>
+        <a class="btn" href="./theory.html">Read Zambezi Theory</a>
+        <a class="btn" href="../index.html">Southern Africa Map</a>
+      </div>
+    </header>
+
+    <div class="glossary-toolbar">
+      <input id="glossarySearch" class="glossary-search" type="search" placeholder="Filter Zambezi terms (e.g., gorge, spray, hydropower)..." aria-label="Filter glossary terms" />
+      <span id="termCount" class="muted"></span>
+    </div>
+
+    <section id="glossaryGrid" class="glossary-grid" aria-label="Zambezi glossary terms"></section>
+  </main>
+
+  <script src="../data.js"></script>
+  <script src="../nav.js"></script>
+  <script src="./data.js"></script>
+  <script>
+    (function () {
+      const data = window.ZAMBEZI_WATER_CYCLE_DATA;
+      const baseTerms = [
+        {
+          word: "Reservoir",
+          pronunciation: "REZ-er-vwahr",
+          tag: "Collection",
+          meaning: "A large artificial or natural lake used to store water.",
+          definition: "Holds seasonal river inflows so water can be released steadily across dry months."
+        },
+        {
+          word: "Mist",
+          pronunciation: "MIST",
+          tag: "Condensation",
+          meaning: "Tiny liquid water droplets suspended near the ground or falls.",
+          definition: "Creates humid microclimates around plunging waterfalls and riverine forests."
+        },
+        {
+          word: "Discharge",
+          pronunciation: "DIS-charj",
+          tag: "Flow",
+          meaning: "The volume of water passing a point in a river over time.",
+          definition: "Rises sharply after upstream rains and drops during extended dry spells."
+        }
+      ];
+
+      const addons = (data && Array.isArray(data.glossaryAddons) ? data.glossaryAddons : []).map((t) => ({
+        tag: "Zambezi Add-on",
+        ...t
+      }));
+
+      const allTerms = [...baseTerms, ...addons];
+      const grid = document.getElementById("glossaryGrid");
+      const search = document.getElementById("glossarySearch");
+      const countEl = document.getElementById("termCount");
+
+      function render(filterText) {
+        const q = (filterText || "").trim().toLowerCase();
+        const matches = allTerms.filter((item) =>
+          [item.word, item.tag, item.meaning, item.definition]
+            .filter(Boolean)
+            .some((field) => field.toLowerCase().includes(q))
+        );
+
+        grid.innerHTML = matches.length
+          ? matches.map((item) => `
+              <article class="term-card">
+                <div class="term-top">
+                  <h2>${item.word}</h2>
+                  ${item.pronunciation ? `<span class="pronunciation">[${item.pronunciation}]</span>` : ""}
+                </div>
+                ${item.tag ? `<span class="tag">${item.tag}</span>` : ""}
+                <p class="meaning">${item.meaning}</p>
+                <p class="definition">${item.definition}</p>
+              </article>
+            `).join("")
+          : `<p class="muted">No glossary terms match "${filterText}".</p>`;
+
+        countEl.textContent = `${matches.length} of ${allTerms.length} terms`;
+      }
+
+      search.addEventListener("input", () => render(search.value));
+      render("");
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "nodeId": "grain_size_drainage",
+  "title": "Grain Size & Water Flow — Topic Quiz",
+  "questions": [
+    {
+      "id": "q_grain_01",
+      "type": "multiple_choice",
+      "difficulty": "foundation",
+      "prompt": "In a drainage test with equal amounts of soil and water, which soil will let the MOST water pass through in one minute?",
+      "options": [
+        "Sandy soil",
+        "Loamy soil",
+        "Clayey soil",
+        "All three will drain the exact same amount"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sandy soil has the largest grains and widest pore spaces, so water drains through it fastest."
+    },
+    {
+      "id": "q_grain_02",
+      "type": "multiple_choice",
+      "difficulty": "application",
+      "prompt": "Why does clayey soil retain more water than sandy soil?",
+      "options": [
+        "Its microscopic particles pack tightly, creating tiny pores that hold water back",
+        "Its large round grains push water downward quickly",
+        "It contains no mineral particles at all",
+        "Gravity does not pull water through clay"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tiny clay particles leave very small pore spaces, slowing drainage and increasing water retention."
+    }
+  ]
+}

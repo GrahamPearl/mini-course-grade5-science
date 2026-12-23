@@ -1,0 +1,499 @@
+{
+  "meta": {
+    "packId": "caps_gr5_nst_surface_of_the_earth",
+    "title": "The Surface of the Earth",
+    "curriculum": "CAPS",
+    "grade": 5,
+    "subject": "Natural Sciences and Technology",
+    "strand": "Planet Earth and Beyond",
+    "version": "1.0.0",
+    "maxDepth": 4,
+    "imageStylePromptSuffix": "ultra realistic educational photograph, crisp natural lighting, high detail macro/landscape rendering, clean scientific accuracy, no text labels, 16:9 aspect ratio"
+  },
+  "rootNodeId": "earth_surface_systems",
+  "navigationPages": [
+    {
+      "id": "home",
+      "label": "Topic Explorer",
+      "file": "index.html"
+    },
+    {
+      "id": "glossary",
+      "label": "Glossary",
+      "file": "glossary.html",
+      "dataFile": "glossary.json",
+      "script": "js/glossary.js"
+    },
+    {
+      "id": "quiz",
+      "label": "Theory Quiz",
+      "file": "quiz.html",
+      "dataFile": "quiz.json",
+      "script": "js/quiz.js"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "earth_surface_systems",
+      "parentId": null,
+      "depth": 1,
+      "folderPath": "topics/01_earth_surface_systems",
+      "title": "Earth's Surface Systems",
+      "subtitle": "How rocks, soil, water, air, and living things interact on the Earth's crust",
+      "summary": "The surface of the Earth is made up of rocks and soil. It supports life by providing habitats, nutrients, water, and air, and constantly changes through weathering, erosion, and deposition.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic aerial and cross-section view of a South African escarpment landscape showing lush topsoil, layered sedimentary rock cliffs, a winding river, clear blue sky, and sunlight illuminating the terrain.",
+      "dataFile": "data.json",
+      "childNodeIds": [
+        "soil_profiles_and_types",
+        "sedimentary_rocks",
+        "fossils_and_deep_time"
+      ],
+      "hotspots": [
+        {
+          "targetNodeId": "soil_profiles_and_types",
+          "label": "Soil Profiles & Types",
+          "xPercent": 28,
+          "yPercent": 52
+        },
+        {
+          "targetNodeId": "sedimentary_rocks",
+          "label": "Sedimentary Rocks",
+          "xPercent": 55,
+          "yPercent": 68
+        },
+        {
+          "targetNodeId": "fossils_and_deep_time",
+          "label": "Fossils & Deep Time",
+          "xPercent": 78,
+          "yPercent": 74
+        }
+      ],
+      "glossaryRefs": [
+        "biosphere",
+        "landform",
+        "weathering",
+        "erosion"
+      ],
+      "quizRefs": [
+        "q_root_01",
+        "q_root_02"
+      ]
+    },
+    {
+      "id": "soil_profiles_and_types",
+      "parentId": "earth_surface_systems",
+      "depth": 2,
+      "folderPath": "topics/01_earth_surface_systems/soil_profiles_and_types",
+      "title": "Soil Profiles & Types",
+      "subtitle": "Topsoil, subsoil, bedrock, and the three main soil textures",
+      "summary": "Soil forms slowly from weathered rock mixed with organic matter (humus). Different mixes of sand, silt, clay, and humus give soils distinct drainage and fertility properties.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic vertical soil profile cross-section cut into a riverbank showing dark rich topsoil with grass roots, lighter brown subsoil, and solid weathered bedrock below.",
+      "dataFile": "data.json",
+      "childNodeIds": [
+        "sandy_soil",
+        "clayey_soil",
+        "loamy_soil"
+      ],
+      "hotspots": [
+        {
+          "targetNodeId": "sandy_soil",
+          "label": "Sandy Soil",
+          "xPercent": 25,
+          "yPercent": 45
+        },
+        {
+          "targetNodeId": "clayey_soil",
+          "label": "Clayey Soil",
+          "xPercent": 50,
+          "yPercent": 60
+        },
+        {
+          "targetNodeId": "loamy_soil",
+          "label": "Loamy Soil & Humus",
+          "xPercent": 75,
+          "yPercent": 40
+        }
+      ],
+      "glossaryRefs": [
+        "soil_profile",
+        "humus",
+        "topsoil"
+      ],
+      "quizRefs": [
+        "q_soil_01"
+      ]
+    },
+    {
+      "id": "sedimentary_rocks",
+      "parentId": "earth_surface_systems",
+      "depth": 2,
+      "folderPath": "topics/01_earth_surface_systems/sedimentary_rocks",
+      "title": "Sedimentary Rocks",
+      "subtitle": "Layered rocks formed from compressed sediments over millions of years",
+      "summary": "Sedimentary rocks such as sandstone, shale, and limestone form when broken rock pieces, sand, mud, or shells settle in layers and are pressed and cemented together.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic photograph of dramatic layered sedimentary rock cliff face showing distinct horizontal strata of tan sandstone, grey shale, and pale limestone.",
+      "dataFile": "data.json",
+      "childNodeIds": [
+        "deposition_process",
+        "compaction_cementation"
+      ],
+      "hotspots": [
+        {
+          "targetNodeId": "deposition_process",
+          "label": "Deposition in Layers",
+          "xPercent": 35,
+          "yPercent": 42
+        },
+        {
+          "targetNodeId": "compaction_cementation",
+          "label": "Compaction & Cementation",
+          "xPercent": 68,
+          "yPercent": 64
+        }
+      ],
+      "glossaryRefs": [
+        "sediment",
+        "strata",
+        "sandstone"
+      ],
+      "quizRefs": [
+        "q_rock_01"
+      ]
+    },
+    {
+      "id": "fossils_and_deep_time",
+      "parentId": "earth_surface_systems",
+      "depth": 2,
+      "folderPath": "topics/01_earth_surface_systems/fossils_and_deep_time",
+      "title": "Fossils & Deep Time",
+      "subtitle": "Preserved evidence of ancient plants and animals in rock layers",
+      "summary": "Fossils form when living things are buried quickly by sediment and preserved over millions of years. South Africa is world-famous for its rich Karoo and Cradle of Humankind fossil sites.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic photograph of a paleontologist's outcrop in the South African Karoo showing weathered mudstone layers containing partially exposed fossilized ancient bones and leaf imprints.",
+      "dataFile": "data.json",
+      "childNodeIds": [
+        "body_fossils",
+        "trace_fossils"
+      ],
+      "hotspots": [
+        {
+          "targetNodeId": "body_fossils",
+          "label": "Body Fossils",
+          "xPercent": 32,
+          "yPercent": 55
+        },
+        {
+          "targetNodeId": "trace_fossils",
+          "label": "Trace Fossils",
+          "xPercent": 70,
+          "yPercent": 55
+        }
+      ],
+      "glossaryRefs": [
+        "fossil",
+        "fossilisation",
+        "deep_time"
+      ],
+      "quizRefs": [
+        "q_fossil_01"
+      ]
+    },
+    {
+      "id": "sandy_soil",
+      "parentId": "soil_profiles_and_types",
+      "depth": 3,
+      "folderPath": "topics/01_earth_surface_systems/soil_profiles_and_types/sandy_soil",
+      "title": "Sandy Soil",
+      "subtitle": "Large coarse grains with fast drainage",
+      "summary": "Sandy soil has big spaces between grains, so water drains through very quickly and it holds fewer nutrients.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic macro photograph of dry golden-brown sandy soil particles on a white field slate, showing individual rounded quartz grains and large air gaps.",
+      "dataFile": "data.json",
+      "childNodeIds": [
+        "grain_size_drainage"
+      ],
+      "hotspots": [
+        {
+          "targetNodeId": "grain_size_drainage",
+          "label": "Grain Size & Water Flow",
+          "xPercent": 50,
+          "yPercent": 50
+        }
+      ],
+      "glossaryRefs": [
+        "drainage",
+        "permeability"
+      ],
+      "quizRefs": [
+        "q_soil_02"
+      ]
+    },
+    {
+      "id": "clayey_soil",
+      "parentId": "soil_profiles_and_types",
+      "depth": 3,
+      "folderPath": "topics/01_earth_surface_systems/soil_profiles_and_types/clayey_soil",
+      "title": "Clayey Soil",
+      "subtitle": "Tiny packed particles that hold water tightly",
+      "summary": "Clayey soil feels sticky when wet and hard when dry. Its tiny particles pack tightly together, slowing water drainage.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic close-up photograph of wet reddish-brown clayey soil showing smooth sticky clumps beside a section of dried cracked clay.",
+      "dataFile": "data.json",
+      "childNodeIds": [
+        "grain_size_drainage"
+      ],
+      "hotspots": [
+        {
+          "targetNodeId": "grain_size_drainage",
+          "label": "Compare Water Retention",
+          "xPercent": 50,
+          "yPercent": 50
+        }
+      ],
+      "glossaryRefs": [
+        "water_retention"
+      ],
+      "quizRefs": [
+        "q_soil_02"
+      ]
+    },
+    {
+      "id": "loamy_soil",
+      "parentId": "soil_profiles_and_types",
+      "depth": 3,
+      "folderPath": "topics/01_earth_surface_systems/soil_profiles_and_types/loamy_soil",
+      "title": "Loamy Soil & Humus",
+      "subtitle": "Balanced mixture ideal for plant roots",
+      "summary": "Loamy soil blends sand, silt, clay, and rich dark humus so it holds enough water and air for healthy plant growth.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic macro photograph of dark crumbly loamy garden soil held in hands with tiny bits of decomposed leaves and fine healthy white plant roots.",
+      "dataFile": "data.json",
+      "childNodeIds": [
+        "root_anchoring_nutrients"
+      ],
+      "hotspots": [
+        {
+          "targetNodeId": "root_anchoring_nutrients",
+          "label": "Roots & Nutrients",
+          "xPercent": 50,
+          "yPercent": 55
+        }
+      ],
+      "glossaryRefs": [
+        "humus",
+        "loam"
+      ],
+      "quizRefs": [
+        "q_soil_01"
+      ]
+    },
+    {
+      "id": "deposition_process",
+      "parentId": "sedimentary_rocks",
+      "depth": 3,
+      "folderPath": "topics/01_earth_surface_systems/sedimentary_rocks/deposition_process",
+      "title": "Deposition in Layers",
+      "subtitle": "Sediment settles when wind or water slows down",
+      "summary": "Rivers, wind, and waves drop carried sand, mud, and pebbles in flat layers at the bottom of lakes, deltas, and seas.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic photograph of a clear shallow river delta where moving water slows down and deposits visible fans of sorted sand, silt, and smooth pebbles.",
+      "dataFile": "data.json",
+      "childNodeIds": [
+        "layer_order_principle"
+      ],
+      "hotspots": [
+        {
+          "targetNodeId": "layer_order_principle",
+          "label": "Which Layer Is Oldest?",
+          "xPercent": 50,
+          "yPercent": 60
+        }
+      ],
+      "glossaryRefs": [
+        "deposition",
+        "sediment"
+      ],
+      "quizRefs": [
+        "q_rock_02"
+      ]
+    },
+    {
+      "id": "compaction_cementation",
+      "parentId": "sedimentary_rocks",
+      "depth": 3,
+      "folderPath": "topics/01_earth_surface_systems/sedimentary_rocks/compaction_cementation",
+      "title": "Compaction & Cementation",
+      "subtitle": "Turning loose mud and sand into solid rock",
+      "summary": "The weight of upper layers squeezes water out (compaction) while natural minerals glue the grains together (cementation).",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic macro photograph of fractured sandstone rock edge showing tightly pressed sand grains bound together by natural mineral cement.",
+      "dataFile": "data.json",
+      "childNodeIds": [
+        "layer_order_principle"
+      ],
+      "hotspots": [
+        {
+          "targetNodeId": "layer_order_principle",
+          "label": "Deep Layer Pressure",
+          "xPercent": 50,
+          "yPercent": 50
+        }
+      ],
+      "glossaryRefs": [
+        "compaction",
+        "cementation"
+      ],
+      "quizRefs": [
+        "q_rock_01"
+      ]
+    },
+    {
+      "id": "body_fossils",
+      "parentId": "fossils_and_deep_time",
+      "depth": 3,
+      "folderPath": "topics/01_earth_surface_systems/fossils_and_deep_time/body_fossils",
+      "title": "Body Fossils",
+      "subtitle": "Preserved bones, teeth, shells, and leaves",
+      "summary": "Body fossils are the actual remains or mineralized copies of an organism's body parts.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic museum-grade macro photograph of a mineralized fossilized ammonite shell and fossilized fern leaf embedded in fine-grained grey shale.",
+      "dataFile": "data.json",
+      "childNodeIds": [
+        "preservation_conditions"
+      ],
+      "hotspots": [
+        {
+          "targetNodeId": "preservation_conditions",
+          "label": "How Preservation Happens",
+          "xPercent": 50,
+          "yPercent": 50
+        }
+      ],
+      "glossaryRefs": [
+        "body_fossil",
+        "mineralisation"
+      ],
+      "quizRefs": [
+        "q_fossil_02"
+      ]
+    },
+    {
+      "id": "trace_fossils",
+      "parentId": "fossils_and_deep_time",
+      "depth": 3,
+      "folderPath": "topics/01_earth_surface_systems/fossils_and_deep_time/trace_fossils",
+      "title": "Trace Fossils",
+      "subtitle": "Footprints, burrows, and nests left behind",
+      "summary": "Trace fossils record the activity or behaviour of ancient animals rather than their bones or shells.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic photograph of ancient three-toed dinosaur footprints clearly pressed into hardened reddish-tan sandstone rock slab.",
+      "dataFile": "data.json",
+      "childNodeIds": [
+        "preservation_conditions"
+      ],
+      "hotspots": [
+        {
+          "targetNodeId": "preservation_conditions",
+          "label": "Rapid Burial Conditions",
+          "xPercent": 50,
+          "yPercent": 50
+        }
+      ],
+      "glossaryRefs": [
+        "trace_fossil"
+      ],
+      "quizRefs": [
+        "q_fossil_02"
+      ]
+    },
+    {
+      "id": "grain_size_drainage",
+      "parentId": "sandy_soil",
+      "depth": 4,
+      "folderPath": "topics/01_earth_surface_systems/soil_profiles_and_types/sandy_soil/grain_size_drainage",
+      "title": "Grain Size & Water Flow",
+      "subtitle": "Comparing pore spaces in sand, silt, and clay",
+      "summary": "Larger particles leave wider gaps so gravity pulls water down rapidly, whereas microscopic clay particles trap water tightly.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic side-by-side scientific bench photograph of three clear glass funnels holding sandy, loamy, and clayey soil with graduated cylinders underneath showing different amounts of drained water.",
+      "dataFile": "data.json",
+      "childNodeIds": [],
+      "hotspots": [],
+      "glossaryRefs": [
+        "drainage",
+        "permeability",
+        "water_retention"
+      ],
+      "quizRefs": [
+        "q_soil_02"
+      ]
+    },
+    {
+      "id": "root_anchoring_nutrients",
+      "parentId": "loamy_soil",
+      "depth": 4,
+      "folderPath": "topics/01_earth_surface_systems/soil_profiles_and_types/loamy_soil/root_anchoring_nutrients",
+      "title": "Root Anchoring & Nutrients",
+      "subtitle": "How living organisms enrich and hold soil together",
+      "summary": "Plant roots anchor soil against erosion while earthworms and microbes break down dead leaves into nutrient-rich humus.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic cross-section photograph of healthy grass roots gripping dark humus-rich soil with a visible earthworm tunnel.",
+      "dataFile": "data.json",
+      "childNodeIds": [],
+      "hotspots": [],
+      "glossaryRefs": [
+        "humus",
+        "topsoil"
+      ],
+      "quizRefs": [
+        "q_soil_01"
+      ]
+    },
+    {
+      "id": "layer_order_principle",
+      "parentId": "deposition_process",
+      "depth": 4,
+      "folderPath": "topics/01_earth_surface_systems/sedimentary_rocks/deposition_process/layer_order_principle",
+      "title": "Oldest at the Bottom",
+      "subtitle": "Reading time from undisturbed rock strata",
+      "summary": "In undisturbed sedimentary rock layers, the oldest layer lies at the bottom and each layer above it is younger.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic close-up photograph of undisturbed parallel sedimentary rock strata stacked neatly in a cliff wall from oldest dark bottom layer to younger tan top layer.",
+      "dataFile": "data.json",
+      "childNodeIds": [],
+      "hotspots": [],
+      "glossaryRefs": [
+        "strata",
+        "deposition"
+      ],
+      "quizRefs": [
+        "q_rock_02"
+      ]
+    },
+    {
+      "id": "preservation_conditions",
+      "parentId": "body_fossils",
+      "depth": 4,
+      "folderPath": "topics/01_earth_surface_systems/fossils_and_deep_time/body_fossils/preservation_conditions",
+      "title": "Conditions for Fossilisation",
+      "subtitle": "Why rapid burial and low oxygen matter",
+      "summary": "Most dead organisms decay completely. Fossils form best when remains are buried quickly in fine mud or silt without oxygen and slowly replaced by minerals.",
+      "imageFile": "image.jpg",
+      "imagePrompt": "Ultra realistic educational illustration-style photograph of a fish skeleton settling into fine soft mud beneath calm river water as silt gently covers it.",
+      "dataFile": "data.json",
+      "childNodeIds": [],
+      "hotspots": [],
+      "glossaryRefs": [
+        "fossilisation",
+        "mineralisation"
+      ],
+      "quizRefs": [
+        "q_fossil_01",
+        "q_fossil_02"
+      ]
+    }
+  ]
+}

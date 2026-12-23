@@ -1,0 +1,17 @@
+{
+  "nodeId": "layer_order_principle",
+  "terms": [
+    {
+      "id": "strata",
+      "term": "Strata",
+      "definition": "Multiple horizontal layers of sedimentary rock or soil stacked on top of one another.",
+      "example": "A road cut showing parallel strata of tan sandstone and dark shale."
+    },
+    {
+      "id": "deposition",
+      "term": "Deposition",
+      "definition": "The settling of rock particles or sediment out of water or wind onto a surface.",
+      "example": "Each flood depositing a new layer of mud on top of last year's sand."
+    }
+  ]
+}
